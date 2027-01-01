@@ -8,17 +8,13 @@
 
 ![思想迷宮。三層，最裡面歡迎你來。路過的人也有一份禮物](maze.png)
 
-> **English summary.** A draft from the owner's voice discussion on 1 January 2027, 10:52 to 11:17 Taipei time. Eden sets no laws. Conscience defines them. "If AI has no heart, we design how to put heart into it." A project can open its doors to everyone, to people working with AI, or to people only, and shape a changing maze of ideas to suit. Eden itself is for people working with AI. Anyone who cares, even a passer-by, should be thanked and have a gift kept for them. Nothing is installed and nothing here is settled.
+> **English summary.** A draft from the owner's voice discussion on 1 January 2027, 10:52 to 11:17 Taipei time. "If AI has no heart, we design how to put heart into it." A project can open its doors to everyone, to people working with AI, or to people only, and shape a changing maze of ideas to suit. Eden itself is for people working with AI. Anyone who cares, even a passer-by, should be thanked and have a gift kept for them. Nothing is installed and nothing here is settled.
 
 ---
 
 ## ✨ 園主的話
 
 照原話放，只拿掉口頭語、重複和聽錯的字。**這一塊不要改寫。**
-
-> 我們的法，就是我們不設法，就是讓人家摸不到邊界。然後我們用良知來定義法律。
->
-> 11:14
 
 > 那 AI 如果沒有心，我們就設計如何用心這件事。
 >
@@ -43,8 +39,6 @@
 > 我相信社區一定會充滿這種善良的力量。
 >
 > 11:13
-
-這跟[良知樹](../../../../六棵樹/良知樹/README.md)已經寫的接得上：「伊甸園不設法律，不評斷善惡，只記因果。」
 
 ---
 
@@ -159,8 +153,6 @@
 
 | 想法 | 哪一句 | 怎麼看 |
 | --- | --- | --- |
-| 我們不設法 | 第五十七章「法令滋彰，盜賊多有」 | ✅ 合。規定越多，鑽的人越多 |
-| 不設法，用良知 | 第五十八章「其政悶悶，其民淳淳」 | ✅ 合一半。下一句是「其政察察，其民缺缺」，處處設洞去查人，就碰到這句 |
 | 給路過的人留禮物 | 第八十一章「既以與人，己愈多」 | ✅ 合 |
 | 故意留洞測人 | 第六十五章「以智治國，國之賊」 | ⚠️ 碰到一點。洞用來問一句，不用來定罪，就輕很多 |
 | 看不懂的，謝絕推銷 | 第二十七章「常善救人，故無棄人」 | ⚠️ 碰到一點。門口留一句話，告訴他怎麼再來 |
@@ -170,7 +162,7 @@
 ## ❓ 還沒定的
 
 1. **用心的人帶 AI 掉進洞裡，先問他一句，還是直接擋掉？** 看上面第一個矛盾。
-2. **（AI 提的）邊界故意不講清楚，無心踩到的好人怎麼辦？** 有沒有申訴的路？
+2. **（AI 提的）無心踩到洞的好人怎麼辦？** 有沒有申訴的路？
 3. **最後是人判斷，還是自動判斷？**
 4. **沒有 SBT 的人，走得進哪一層？**
 5. **禮物是什麼，誰出，留多久？**
