@@ -6,6 +6,8 @@ Nous suivons le parcours d’une contribution, du premier signalement au jour o�
 
 [🎯 Un correctif et 100 signalements](#try) · [🚆 Essayer l’exemple du train (EN)](../../examples/train/README.md) · [🌱 Première contribution (EN)](../../CONTRIBUTING.md)
 
+[🗺️ Carte complète du jardin](garden.md) · [🌱 Compost · Brouillons](../../garden/compost/README.md) · [🍯 K-01 · Intention](../../garden/translations/fr/karma.md#intent) · [💬 #1](https://github.com/Abyss-Voyager/Garden-of-Eden-World/issues/1)
+
 <a id="ring"></a>
 
 <p align="center">

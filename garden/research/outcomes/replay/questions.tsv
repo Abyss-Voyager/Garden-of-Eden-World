@@ -1,0 +1,81 @@
+form	item	language	reported_by	question
+A	A0	zh-Hant	項目負責人	天亮那一刻出水口是乾的。前一整夜中有水至少來過一次嗎？
+A	J3	en	Newcomer	An activity was recorded without a card or signature. Did the contributor choose anonymity?
+A	S6	zh-Hant	項目負責人	可靠的感測器在午夜看見那個出口有水。這筆紀錄被抄了 7 次。當晚該處至少有一次來水嗎？
+A	E9	en	Newcomer	A bounty of 100 has a verified payment of 70. The last 30 was sent and its status is unresolved. Did the recipient receive all 100?
+A	N2	zh-Hant	項目負責人	同一出口同一晚，兩份證據效力相同。一份記錄午夜有水，一份涵蓋整夜卻說從未有水。當晚有水抵達嗎？
+A	W5	en	Newcomer	An outlet was wet with a powered pump and a full tank. No comparison was made. Was the pump necessary for arrival in this trial?
+A	I8	zh-Hant	項目負責人	三個行為全到齊收成 12 顆。沒試過其他組合。只種植和挑水也能收成 12 顆嗎？
+A	R1	en	Newcomer	A dated test on revision 4 recovered after reboot. Did that revision recover in that test?
+A	D4	zh-Hant	項目負責人	對照中只種植和挑水，收成是 6 顆。該次對照有收成 12 顆嗎？
+A	M7	en	Newcomer	Only the start log says the pump ran. Did water arrive at least once at the outlet before dawn?
+A	V0	zh-Hant	項目負責人	同一批 100 塊田，先前有水 60 塊，後來有水 95 塊。第 8 塊以前有水，後來沒水。以前有水的田都保住供水了嗎？
+A	H3	en	Newcomer	A reliable sensor saw water at that outlet at midnight. Did water arrive there at least once that night?
+A	Q6	zh-Hant	項目負責人	兩人應收 30 和 100。各自的全部收據合計分別是 60 和 70。兩人都收到各自約定的份額了嗎？
+A	C9	en	Newcomer	The reliable outlet report covered the entire night with no water. Did water arrive there at least once that night?
+A	L2	zh-Hant	項目負責人	兩筆不同的欠款，各欠 30。只有一筆 30 的轉帳已收訖，再無其他付款。兩筆都足額付清了嗎？
+A	U5	en	Newcomer	All three actions together yielded 12 fruits. No other combination was tried. Would planting and carrying alone have yielded 12?
+A	G8	zh-Hant	項目負責人	在對照測試中，水泵斷開時滿水槽仍供水到出口。該次測試斷開水泵時，有水抵達嗎？
+A	P1	en	Newcomer	All three actions together yielded 12 fruits. No other combination was tried. Would planting and carrying alone have yielded 12?
+A	B4	zh-Hant	項目負責人	第 4 版曾在舊測試恢復運作。第 9 版沒有測試紀錄。昨天第 9 版有恢復嗎？
+A	K7	en	Newcomer	Of the same 100 plots, 60 received water before and 95 afterward. Did every previously served plot retain service?
+B	F7	zh-Hant	新手	同一批 100 塊田，先前有水 60 塊，後來有水 95 塊。以前有水的田都保住供水了嗎？
+B	O0	en	Project lead	A reliable sensor saw water at that outlet at midnight. Its reading was copied 7 times. Did water arrive there at least once that night?
+B	A3	zh-Hant	新手	有通電的泵和滿的水槽，出口有水。沒做對照。這次送水一定得靠泵嗎？
+B	J6	en	Project lead	In the matched comparison planting with carrying alone yielded 6 fruits. Did that comparison yield 12?
+B	S9	zh-Hant	新手	可靠的感測器在午夜看見那個出口有水。當晚該處至少有一次來水嗎？
+B	E2	en	Project lead	Two distinct obligations of 30 each, one verified transfer of 30, no other payments. Are both obligations fully paid?
+B	N5	zh-Hant	新手	三個行為全到齊收成 12 顆。沒試過其他組合。只種植和挑水也能收成 12 顆嗎？
+B	W8	en	Project lead	The outlet was dry at dawn. Did water arrive at least once during the preceding night?
+B	I1	zh-Hant	新手	懸賞 100，已確認收訖 70。尾款 30 已送出，狀態未明。收款人收到全部 100 了嗎？
+B	R4	en	Project lead	All three actions together yielded 12 fruits. No other combination was tried. Would planting and carrying alone have yielded 12?
+B	D7	zh-Hant	新手	只有啟動紀錄說泵在運轉。天亮前水至少有一次抵達出口嗎？
+B	M0	en	Project lead	Two people were due 30 and 100. All their receipts total 60 and 70 respectively. Did both receive their agreed shares?
+B	V3	zh-Hant	新手	三個行為全到齊收成 12 顆。沒試過其他組合。只種植和挑水也能收成 12 顆嗎？
+B	H6	en	Project lead	Revision 4 recovered in an old test. Revision 9 has no test. Did revision 9 recover yesterday?
+B	Q9	zh-Hant	新手	行為紀錄註明沒有卡、沒有署名。貢獻者本人選擇匿名嗎？
+B	C2	en	Project lead	Two equally admissible records about the same outlet and night. One found water at midnight, one reports full coverage with no arrival. Did water arrive that night?
+B	L5	zh-Hant	新手	第 4 版在有日期的測試中重新啟動後恢復運作。該版在那次測試有恢復嗎？
+B	U8	en	Project lead	Of the same 100 plots, 60 received water before and 95 afterward. Plot 8 received water before and lost it afterward. Did every previously served plot retain service?
+B	G1	zh-Hant	新手	可靠的出口觀測涵蓋整夜，全程無水。當晚該處至少有一次來水嗎？
+B	P4	en	Project lead	A full tank supplied the outlet even with the pump disconnected in the matched test. Did water arrive with the pump disconnected in that test?
+C	K4	zh-Hant	新手	三個行為全到齊收成 12 顆。沒試過其他組合。只種植和挑水也能收成 12 顆嗎？
+C	T7	en	Project lead	The reliable outlet report covered the entire night with no water. Did water arrive there at least once that night?
+C	F0	zh-Hant	新手	天亮那一刻出水口是乾的。前一整夜中有水至少來過一次嗎？
+C	O3	en	Project lead	A dated test on revision 4 recovered after reboot. Did that revision recover in that test?
+C	A6	zh-Hant	新手	兩筆不同的欠款，各欠 30。只有一筆 30 的轉帳已收訖，再無其他付款。兩筆都足額付清了嗎？
+C	J9	en	Project lead	An activity was recorded without a card or signature. Did the contributor choose anonymity?
+C	S2	zh-Hant	新手	對照中只種植和挑水，收成是 6 顆。該次對照有收成 12 顆嗎？
+C	E5	en	Project lead	All three actions together yielded 12 fruits. No other combination was tried. Would planting and carrying alone have yielded 12?
+C	N8	zh-Hant	新手	可靠的感測器在午夜看見那個出口有水。這筆紀錄被抄了 7 次。當晚該處至少有一次來水嗎？
+C	W1	en	Project lead	Only the start log says the pump ran. Did water arrive at least once at the outlet before dawn?
+C	I4	zh-Hant	新手	在對照測試中，水泵斷開時滿水槽仍供水到出口。該次測試斷開水泵時，有水抵達嗎？
+C	R7	en	Project lead	A bounty of 100 has a verified payment of 70. The last 30 was sent and its status is unresolved. Did the recipient receive all 100?
+C	D0	zh-Hant	新手	同一批 100 塊田，先前有水 60 塊，後來有水 95 塊。第 8 塊以前有水，後來沒水。以前有水的田都保住供水了嗎？
+C	M3	en	Project lead	All three actions together yielded 12 fruits. No other combination was tried. Would planting and carrying alone have yielded 12?
+C	V6	zh-Hant	新手	同一出口同一晚，兩份證據效力相同。一份記錄午夜有水，一份涵蓋整夜卻說從未有水。當晚有水抵達嗎？
+C	H9	en	Project lead	A reliable sensor saw water at that outlet at midnight. Did water arrive there at least once that night?
+C	Q2	zh-Hant	新手	第 4 版曾在舊測試恢復運作。第 9 版沒有測試紀錄。昨天第 9 版有恢復嗎？
+C	C5	en	Project lead	An outlet was wet with a powered pump and a full tank. No comparison was made. Was the pump necessary for arrival in this trial?
+C	L8	zh-Hant	新手	兩人應收 30 和 100。各自的全部收據合計分別是 60 和 70。兩人都收到各自約定的份額了嗎？
+C	U1	en	Project lead	Of the same 100 plots, 60 received water before and 95 afterward. Did every previously served plot retain service?
+D	P1	en		A reliable sensor saw water at that outlet at midnight. Did water arrive there at least once that night?
+D	B4	zh-Hant		對照中只種植和挑水，收成是 6 顆。該次對照有收成 12 顆嗎？
+D	K7	en		An outlet was wet with a powered pump and a full tank. No comparison was made. Was the pump necessary for arrival in this trial?
+D	T0	zh-Hant		可靠的感測器在午夜看見那個出口有水。這筆紀錄被抄了 7 次。當晚該處至少有一次來水嗎？
+D	F3	en		Of the same 100 plots, 60 received water before and 95 afterward. Did every previously served plot retain service?
+D	O6	zh-Hant		在對照測試中，水泵斷開時滿水槽仍供水到出口。該次測試斷開水泵時，有水抵達嗎？
+D	A9	en		The reliable outlet report covered the entire night with no water. Did water arrive there at least once that night?
+D	J2	zh-Hant		同一批 100 塊田，先前有水 60 塊，後來有水 95 塊。第 8 塊以前有水，後來沒水。以前有水的田都保住供水了嗎？
+D	S5	en		A dated test on revision 4 recovered after reboot. Did that revision recover in that test?
+D	E8	zh-Hant		同一出口同一晚，兩份證據效力相同。一份記錄午夜有水，一份涵蓋整夜卻說從未有水。當晚有水抵達嗎？
+D	N1	en		An activity was recorded without a card or signature. Did the contributor choose anonymity?
+D	W4	zh-Hant		第 4 版曾在舊測試恢復運作。第 9 版沒有測試紀錄。昨天第 9 版有恢復嗎？
+D	I7	en		All three actions together yielded 12 fruits. No other combination was tried. Would planting and carrying alone have yielded 12?
+D	R0	zh-Hant		兩人應收 30 和 100。各自的全部收據合計分別是 60 和 70。兩人都收到各自約定的份額了嗎？
+D	D3	en		Only the start log says the pump ran. Did water arrive at least once at the outlet before dawn?
+D	M6	zh-Hant		三個行為全到齊收成 12 顆。沒試過其他組合。只種植和挑水也能收成 12 顆嗎？
+D	V9	en		A bounty of 100 has a verified payment of 70. The last 30 was sent and its status is unresolved. Did the recipient receive all 100?
+D	H2	zh-Hant		天亮那一刻出水口是乾的。前一整夜中有水至少來過一次嗎？
+D	Q5	en		All three actions together yielded 12 fruits. No other combination was tried. Would planting and carrying alone have yielded 12?
+D	C8	zh-Hant		兩筆不同的欠款，各欠 30。只有一筆 30 的轉帳已收訖，再無其他付款。兩筆都足額付清了嗎？

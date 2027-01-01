@@ -1,0 +1,7 @@
+{
+  "name": "sample-root",
+  "version": "1.0.0",
+  "dependencies": { "left": "^1.0.0", "right": "~2.0.0" },
+  "devDependencies": { "dev": "1.0.0" },
+  "optionalDependencies": { "extra": "1.0.0" }
+}

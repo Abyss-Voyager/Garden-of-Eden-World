@@ -1,0 +1,11 @@
+network,transaction,position,fund,unit,recipient,amount,observed
+N1,TX1,0,Locked,DEMO,Map,30,received
+N1,TX2,0,Open,DEMO,Map,30,received
+N1,TX2,1,Open,DEMO,Find,30,received
+N2,TX2,0,Open,DEMO,Map,30,received
+N1,TX3,0,Open,DEMO,Map,30,unresolved
+N1,TX4,0,Open,OTHER,Map,30,received
+N1,TX5,0,Open,DEMO,Map,20,received
+N1,TX6,0,Open,DEMO,Map,10,received
+N1,TX7,0,Locked-1,DEMO,Map,30,received
+N1,TX8,0,Locked-2,DEMO,Map,30,received

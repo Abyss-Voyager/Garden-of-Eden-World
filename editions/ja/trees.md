@@ -8,9 +8,15 @@
 
 公開の返信 · 既存の話題には Comment（コメント）で返信できます。お好きな言語でどうぞ。個人情報や機密情報は書かないでください。
 
+[🗺️ 園の全体図](garden.md) · [🍯 K-01 · 意図](../../garden/translations/ja/karma.md#intent) · [💬 公開の議論に参加する](https://github.com/Abyss-Voyager/Garden-of-Eden-World/issues/1)
+
 <a id="philosophy"></a>
 
 ## 哲学の木
+
+[📖 木の全ページを読む · 哲学の木](../../garden/translations/ja/philosophy.md)
+
+[![リンディ効果 · 哲学 · 哲学 · 見方を変える · 水道管が破裂しなかった。誰かの手柄？ · 仮の例 · 同じ出来事を二つの角度から · 結果を見る · 破裂しなかった理由はまだ不明。 · 違いを探す · 水圧が同じでも、保護を外せば破裂する？ · どんな証拠があれば、考えが変わる？](../../garden/translations/ja/assets/p.png)](../../garden/translations/ja/philosophy.md)
 
 冬の間、水道管は破裂しませんでした。保護材が効いたのか、水圧が低かったのか。リンディ効果を手がかりに、長く残ったものを見直します。
 
@@ -22,6 +28,10 @@
 
 ## 数学の木
 
+[📖 木の全ページを読む · 数学の木](../../garden/translations/ja/mathematics.md)
+
+[![未定 · 数学 · 数学 · 条件を一つ変える · 水の届け方が変わると、実をどう分ける？ · 仮の例 · 三つの場合。どれも実は12個。 · 行動 · 植える · 水を引く · 水を運ぶ · 水路だけ · 6 · 6 · 0 · どちらでも可 · 8 · 2 · 2 · 両方必要 · 4 · 4 · 4 · 予備の水源が増えると、なぜ植える側の取り分が増える？](../../garden/translations/ja/assets/m.png)](../../garden/translations/ja/mathematics.md)
+
 12 個の実には、植え付けと水が必要です。配管でも水運びでも、片方だけで十分とします。三つの作業の全 6 順列で条件がそろうのは、植え付けが 4 回、配管と水運びが各 1 回。等しく重み付けすると 8、2、2 個です。
 
 ❓ **水運びだけで足りるか試していなければ、どこまで言えますか？**
@@ -31,6 +41,10 @@
 <a id="economy"></a>
 
 ## 経済の木
+
+[📖 木の全ページを読む · 経済の木](../../garden/translations/ja/economy.md)
+
+[![未定 · 経済 · 経済 · 実の行き先 · 身分証がない人の分はどこへ？ · 仮の例 · 実は12個。水を引いた人には身分証がない。 · 個人の分 · 8 · 公共財 · 4 · 確認中 · 0 · 身分証の有無を確認する間、どこに取っておく？](../../garden/translations/ja/assets/e.png)](../../garden/translations/ja/economy.md)
 
 別の例で、カードを持つ人に 8 個。もう一人がカードを持たないと確認できれば、残り 4 個は共有財に回ります。名簿が不完全なら保留です。
 
@@ -42,6 +56,10 @@
 
 ## 良心の木
 
+[📖 木の全ページを読む · 良心の木](../../garden/translations/ja/conscience.md)
+
+[![良心 · 良心 · 良心 · 因果を記す · 何が起きたかをどう残す？ · 仮の例 · 同じ管、同じ水圧で、保護だけを変える。 · 保護なし · バケツ4杯分が漏れた。 · 保護あり · 漏れは0杯。 · 水圧が変わっても同じ差が出る？](../../garden/translations/ja/assets/c.png)](../../garden/translations/ja/conscience.md)
+
 水圧が同じなら、保護材なしでバケツ 4 杯分が漏れ、ありでは漏れませんでした。天秤の左右に秩序と自由を置き、良心を支点にします。
 
 ❓ **水圧も変わったら、どこまでが保護材の効果でしょう？**
@@ -52,6 +70,10 @@
 
 ## 資源の木
 
+[📖 木の全ページを読む · 資源の木](../../garden/translations/ja/resources.md)
+
+[![資源 · ブロックチェーン資源図鑑 · 証明書があればポンプは動く？ · 仮の例 · 利用可能な資源 · ポンプはあと2時間使える · 利用権 · 誰が起動できる？ · 成果 · 水が届いた果樹園の数は？ · 計算資源を使った記録のほかに、何があれば貢献を示せる？](../../garden/translations/ja/assets/res.png)](../../garden/translations/ja/resources.md)
+
 利用券は 2 時間分、実際の稼働は 1 時間。使える時間、使った時間、できたことを別々に記録します。
 
 ❓ **止まっていたテストを初心者が最後まで実行できたと示す記録はどれですか？**
@@ -61,6 +83,12 @@
 <a id="karma"></a>
 
 ## 業の木
+
+[📖 木の全ページを読む · 業の木](../../garden/translations/ja/karma.md)
+
+[🍯 K-01 · 2 行を入れ替えた。意図までわかる？](../../garden/translations/ja/karma.md#intent) · [💬 公開の議論に参加する](https://github.com/Abyss-Voyager/Garden-of-Eden-World/issues/1)
+
+[![① A 4 + B 6 = 10　② A 6 + B 4 = 10](../../garden/compost/inbox/2027-01-01/intent/fruit.png)](../../garden/translations/ja/karma.md#intent)
 
 いったん見送られた修正が後の版で採用されました。二つの判断とその結果を残し、動機が不明なら空欄にします。
 

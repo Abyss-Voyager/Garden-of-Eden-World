@@ -1,0 +1,36 @@
+{
+  "study": "a fixed comparison after examining the four losses",
+  "baseline": "SPCV",
+  "input": "dictionary-inputs.csv",
+  "columns": "changes.csv",
+  "cases": {
+    "eligible": 117,
+    "aside": 88,
+    "earlierLosses": [
+      3,
+      17,
+      60,
+      113
+    ]
+  },
+  "selection": "The losses and the older phrases they contained were examined first. This check is exploratory.",
+  "variants": [
+    {
+      "id": "one",
+      "keys": "only the earlier STPhrases key 二极管, present in row 3"
+    },
+    {
+      "id": "all",
+      "keys": "all earlier STPhrases keys missing from the later STPhrases file"
+    }
+  ],
+  "placements": [
+    "S",
+    "P",
+    "SP"
+  ],
+  "keep": "Preserve all later keys and their values. Keep the other dictionaries, engine, answer text and case order fixed.",
+  "prediction": "Placing all missing keys at both stages restores all four earlier losses without losing any of the 90 matches in SPCV.",
+  "compare": "Against SPCV on 116 rows. Keep matches, gains, losses, changed misses and other misses separate. Report the train separately.",
+  "limit": "No independent test sample. No assertion about an upstream release or suitability of an edit."
+}

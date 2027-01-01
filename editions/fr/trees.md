@@ -8,9 +8,15 @@
 
 Réponses publiques · Pour répondre dans un fil, cliquez sur Comment (commenter). Écrivez dans votre langue. Évitez les données personnelles et confidentielles.
 
+[🗺️ Carte complète du jardin](garden.md) · [🍯 K-01 · Intention](../../garden/translations/fr/karma.md#intent) · [💬 Participer à la discussion publique](https://github.com/Abyss-Voyager/Garden-of-Eden-World/issues/1)
+
 <a id="philosophy"></a>
 
 ## Philosophie
+
+[📖 Lire la branche entière · Philosophie](../../garden/translations/fr/philosophy.md)
+
+[![Effet Lindy · Philosophie · Philosophie · Changer de regard · Le tuyau a tenu. À qui le mérite ? · Exemple · Un fait, deux questions · Le résultat · Il a tenu. On ignore encore pourquoi. · La comparaison · À pression égale, éclaterait-il sans protection ? · Quelle preuve vous ferait changer d’avis ?](../../garden/translations/fr/assets/p.png)](../../garden/translations/fr/philosophy.md)
 
 La conduite a tenu tout l’hiver. Peut-être grâce à la gaine, peut-être parce que la pression était faible. L’effet Lindy invite à observer ce qui dure.
 
@@ -22,6 +28,10 @@ La conduite a tenu tout l’hiver. Peut-être grâce à la gaine, peut-être par
 
 ## Mathématiques
 
+[📖 Lire la branche entière · Mathématiques](../../garden/translations/fr/mathematics.md)
+
+[![À définir · Maths · Maths · Changer une condition · Si le mode d’arrosage change, comment partager 12 fruits ? · Exemple · Trois cas, toujours 12 fruits. · Action · Planter · Par tuyau · Au seau · Tuyau seul · 6 · 6 · 0 · Un au choix · 8 · 2 · 2 · Les deux requis · 4 · 4 · 4 · Pourquoi la part de la plantation augmente-t-elle avec un moyen de secours ?](../../garden/translations/fr/assets/m.png)](../../garden/translations/fr/mathematics.md)
+
 Pour récolter 12 fruits, il faut planter et arroser. Le tuyau ou les seaux suffisent à eux seuls pour l’arrosage. Sur les six ordres possibles, planter réunit la dernière condition quatre fois et chaque mode d’arrosage une fois. À poids égal, cela donne 8, 2 et 2.
 
 ❓ **Quels chiffres peut-on défendre si personne n’a essayé d’arroser uniquement avec des seaux ?**
@@ -31,6 +41,10 @@ Pour récolter 12 fruits, il faut planter et arroser. Le tuyau ou les seaux suff
 <a id="economy"></a>
 
 ## Économie
+
+[📖 Lire la branche entière · Économie](../../garden/translations/fr/economy.md)
+
+[![À définir · Économie · Économie · Suivre les fruits · Où va la part de la personne sans carte ? · Exemple · 12 fruits. On a vérifié que la personne chargée du tuyau n’a pas de carte. · Individuel · 8 · Bien commun · 4 · En attente · 0 · Où garder sa part tant qu’on ignore si elle a une carte ?](../../garden/translations/fr/assets/e.png)](../../garden/translations/fr/economy.md)
 
 Dans un autre exemple, la personne qui a une carte reçoit 8 fruits. Si l’absence de carte de l’autre personne est confirmée, les 4 restants rejoignent les biens communs. Si le registre est incomplet, on les garde en attente.
 
@@ -42,6 +56,10 @@ Dans un autre exemple, la personne qui a une carte reçoit 8 fruits. Si l’abse
 
 ## Conscience
 
+[📖 Lire la branche entière · Conscience](../../garden/translations/fr/conscience.md)
+
+[![Conscience · Conscience · Conscience · Causes et effets · Comment consigner les faits ? · Exemple · Même tuyau et même pression. Seule la protection change. · Sans protection · Perte de quatre seaux d’eau. · Avec protection · Aucune fuite. · La différence serait-elle la même à une autre pression ?](../../garden/translations/fr/assets/c.png)](../../garden/translations/fr/conscience.md)
+
 À pression égale, quatre seaux d’eau fuient sans gaine et aucun avec la gaine. L’ordre et la liberté occupent les plateaux de la balance. La conscience en est le point d’appui.
 
 ❓ **Si la pression change aussi, que peut-on encore attribuer à la gaine ?**
@@ -52,6 +70,10 @@ Dans un autre exemple, la personne qui a une carte reçoit 8 fruits. Si l’abse
 
 ## Ressources
 
+[📖 Lire la branche entière · Ressources](../../garden/translations/fr/resources.md)
+
+[![Ressources · Ressources de la blockchain · Un certificat suffit-il à faire tourner la pompe ? · Exemple · Ressource · Encore deux heures de pompage · Accès · Qui peut la démarrer ? · Résultat · Combien de vergers ont reçu de l’eau ? · Un reçu indique les ressources de calcul utilisées. Comment prouver la contribution ?](../../garden/translations/fr/assets/res.png)](../../garden/translations/fr/resources.md)
+
 Un bon donne droit à deux heures de calcul. La machine fonctionne une heure. On distingue le temps disponible, le temps utilisé et le résultat obtenu.
 
 ❓ **Quelle trace montre qu’une personne qui débute a enfin pu terminer le test qui la bloquait ?**
@@ -61,6 +83,12 @@ Un bon donne droit à deux heures de calcul. La machine fonctionne une heure. On
 <a id="karma"></a>
 
 ## Karma
+
+[📖 Lire la branche entière · Karma](../../garden/translations/fr/karma.md)
+
+[🍯 K-01 · Deux lignes inversées. Que sait-on de l’intention ?](../../garden/translations/fr/karma.md#intent) · [💬 Participer à la discussion publique](https://github.com/Abyss-Voyager/Garden-of-Eden-World/issues/1)
+
+[![① A 4 + B 6 = 10　② A 6 + B 4 = 10](../../garden/compost/inbox/2027-01-01/intent/fruit.png)](../../garden/translations/fr/karma.md#intent)
 
 Une correction a été refusée, puis intégrée dans une version ultérieure. On conserve les deux décisions et leurs effets. Les intentions restent inconnues.
 

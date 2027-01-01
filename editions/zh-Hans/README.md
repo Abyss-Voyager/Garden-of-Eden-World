@@ -6,6 +6,8 @@
 
 [🎯 一次修复，100 份报告](#try) · [🚆 试跑列车案例 (EN)](../../examples/train/README.md) · [🌱 第一次参与 (EN)](../../CONTRIBUTING.md)
 
+[🗺️ 伊甸园全图](garden.md) · [🌱 肥料区 · 草稿](../../garden/compost/README.md) · [🍯 K-01 · 意图](../../garden/translations/zh-Hans/karma.md#intent) · [💬 #1](https://github.com/Abyss-Voyager/Garden-of-Eden-World/issues/1)
+
 <a id="ring"></a>
 
 <p align="center">

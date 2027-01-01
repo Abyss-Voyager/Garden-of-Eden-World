@@ -6,6 +6,8 @@
 
 [🎯 แก้ครั้งเดียว รายงาน 100 ฉบับ](#try) · [🚆 ลองตัวอย่างรถไฟ (EN)](../../examples/train/README.md) · [🌱 เริ่มมีส่วนร่วม (EN)](../../CONTRIBUTING.md)
 
+[🗺️ แผนที่ทั้งสวน](garden.md) · [🌱 กองปุ๋ยหมัก · ฉบับร่าง](../../garden/compost/README.md) · [🍯 K-01 · เจตนา](../../garden/translations/th/karma.md#intent) · [💬 #1](https://github.com/Abyss-Voyager/Garden-of-Eden-World/issues/1)
+
 <a id="ring"></a>
 
 <p align="center">

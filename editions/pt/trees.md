@@ -8,9 +8,15 @@
 
 Respostas públicas · Para responder em uma conversa, use Comment (comentar). Escreva no seu idioma. Omita dados pessoais e sigilosos.
 
+[🗺️ Mapa completo do jardim](garden.md) · [🍯 K-01 · Intenção](../../garden/translations/pt/karma.md#intent) · [💬 Participar do debate público](https://github.com/Abyss-Voyager/Garden-of-Eden-World/issues/1)
+
 <a id="philosophy"></a>
 
 ## Filosofia
+
+[📖 Ler o ramo completo · Filosofia](../../garden/translations/pt/philosophy.md)
+
+[![Efeito Lindy · Filosofia · Filosofia · Outro olhar · O cano resistiu. De quem é o mérito? · Exemplo · Um fato, duas perguntas · O resultado · Resistiu. Ainda não sabemos por quê. · A comparação · Com a mesma pressão, o cano estouraria sem proteção? · Que evidência faria você mudar de ideia?](../../garden/translations/pt/assets/p.png)](../../garden/translations/pt/philosophy.md)
 
 O cano resistiu ao inverno. Talvez a proteção tenha funcionado ou a pressão tenha sido baixa. O efeito Lindy nos convida a observar o que resiste ao tempo.
 
@@ -22,6 +28,10 @@ O cano resistiu ao inverno. Talvez a proteção tenha funcionado ou a pressão t
 
 ## Matemática
 
+[📖 Ler o ramo completo · Matemática](../../garden/translations/pt/mathematics.md)
+
+[![Em aberto · Matemática · Matemática · Mude uma condição · Como dividir 12 frutos se a forma de regar mudar? · Exemplo · Três cenários, sempre 12 frutos. · Ação · Plantar · Canalizar · Carregar · Só o cano · 6 · 6 · 0 · Basta uma · 8 · 2 · 2 · As duas são necessárias · 4 · 4 · 4 · Por que quem planta ganha mais se há outra forma de regar?](../../garden/translations/pt/assets/m.png)](../../garden/translations/pt/mathematics.md)
+
 Para colher 12 frutos, é preciso plantar e regar. Basta usar o cano ou os baldes. Nas seis ordens possíveis, o plantio completa as condições quatro vezes e cada forma de irrigação uma vez. Com pesos iguais, temos 8, 2 e 2.
 
 ❓ **O que podemos afirmar se ninguém testou a irrigação só com baldes?**
@@ -31,6 +41,10 @@ Para colher 12 frutos, é preciso plantar e regar. Basta usar o cano ou os balde
 <a id="economy"></a>
 
 ## Economia
+
+[📖 Ler o ramo completo · Economia](../../garden/translations/pt/economy.md)
+
+[![Em aberto · Economia · Economia · Siga os frutos · Para onde vai a parte de quem não tem cartão? · Exemplo · 12 frutos. Foi confirmado que quem levou água pelo cano não tem cartão. · Individual · 8 · Bem comum · 4 · Pendente · 0 · Onde guardar a parte enquanto não se sabe se a pessoa tem cartão?](../../garden/translations/pt/assets/e.png)](../../garden/translations/pt/economy.md)
 
 Em outro exemplo, a pessoa com cartão recebe 8 frutos. Se for confirmado que a outra não tem cartão, os 4 restantes vão para o fundo comum. Se o cadastro estiver incompleto, ficam pendentes.
 
@@ -42,6 +56,10 @@ Em outro exemplo, a pessoa com cartão recebe 8 frutos. Se for confirmado que a 
 
 ## Consciência
 
+[📖 Ler o ramo completo · Consciência](../../garden/translations/pt/conscience.md)
+
+[![Consciência · Consciência · Consciência · Causa e efeito · Como registrar o que aconteceu? · Exemplo · Mesmo cano, mesma pressão. Só a proteção muda. · Sem proteção · Vazaram quatro baldes de água. · Com proteção · Não houve vazamento. · A diferença seria a mesma com outra pressão?](../../garden/translations/pt/assets/c.png)](../../garden/translations/pt/conscience.md)
+
 Sob a mesma pressão, o cano perde quatro baldes de água sem a proteção e nenhum com ela. A consciência é o ponto de apoio da balança entre ordem e liberdade.
 
 ❓ **Se a pressão também mudou, o que podemos atribuir à proteção?**
@@ -52,6 +70,10 @@ Sob a mesma pressão, o cano perde quatro baldes de água sem a proteção e nen
 
 ## Recursos
 
+[📖 Ler o ramo completo · Recursos](../../garden/translations/pt/resources.md)
+
+[![Recursos · Recursos de blockchain · Um certificado garante que a bomba funcione? · Exemplo · Recurso · Restam duas horas de uso · Acesso · Quem pode ligar a bomba? · Resultado · A quantos pomares chegou água? · O recibo mostra o uso de recursos de computação. Como comprovar a contribuição?](../../garden/translations/pt/assets/res.png)](../../garden/translations/pt/resources.md)
+
 Um vale dá direito a duas horas de processamento. A máquina funciona durante uma. Registramos separadamente o tempo disponível, o tempo usado e o resultado.
 
 ❓ **Qual registro mostra que alguém que está começando conseguiu concluir um teste que estava bloqueado?**
@@ -61,6 +83,12 @@ Um vale dá direito a duas horas de processamento. A máquina funciona durante u
 <a id="karma"></a>
 
 ## Carma
+
+[📖 Ler o ramo completo · Carma](../../garden/translations/pt/karma.md)
+
+[🍯 K-01 · Duas linhas trocaram de lugar. O que sabemos sobre a intenção?](../../garden/translations/pt/karma.md#intent) · [💬 Participar do debate público](https://github.com/Abyss-Voyager/Garden-of-Eden-World/issues/1)
+
+[![① A 4 + B 6 = 10　② A 6 + B 4 = 10](../../garden/compost/inbox/2027-01-01/intent/fruit.png)](../../garden/translations/pt/karma.md#intent)
 
 Uma correção recusada foi incluída em uma versão posterior. Guardamos as duas decisões e suas consequências. Se desconhecemos a motivação, deixamos o campo em branco.
 

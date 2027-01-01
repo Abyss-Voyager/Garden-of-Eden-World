@@ -8,9 +8,15 @@
 
 Respuestas públicas · Para responder en un hilo, pulsa Comment (comentar). Escribe en tu idioma. Omite datos personales y secretos.
 
+[🗺️ Mapa completo del jardín](garden.md) · [🍯 K-01 · Intención](../../garden/translations/es/karma.md#intent) · [💬 Participar en el debate público](https://github.com/Abyss-Voyager/Garden-of-Eden-World/issues/1)
+
 <a id="philosophy"></a>
 
 ## Filosofía
+
+[📖 Leer la rama completa · Filosofía](../../garden/translations/es/philosophy.md)
+
+[![Efecto Lindy · Filosofía · Filosofía · Otra mirada · La tubería resistió. ¿De quién es el mérito? · Ejemplo · Un hecho, dos preguntas · El resultado · Resistió. Falta saber por qué. · La comparación · Con la misma presión, ¿se rompería sin protección? · ¿Qué prueba te haría cambiar de opinión?](../../garden/translations/es/assets/p.png)](../../garden/translations/es/philosophy.md)
 
 La tubería resistió todo el invierno. Tal vez ayudó el protector o quizá la presión era baja. El efecto Lindy invita a observar lo que perdura.
 
@@ -22,6 +28,10 @@ La tubería resistió todo el invierno. Tal vez ayudó el protector o quizá la 
 
 ## Matemáticas
 
+[📖 Leer la rama completa · Matemáticas](../../garden/translations/es/mathematics.md)
+
+[![Por definir · Matemáticas · Matemáticas · Cambia una condición · Si cambia la forma de regar, ¿cómo repartimos 12 frutos? · Ejemplo · Tres casos, siempre 12 frutos. · Acción · Plantar · Canalizar · Acarrear · Solo tubería · 6 · 6 · 0 · Basta una · 8 · 2 · 2 · Hacen falta ambas · 4 · 4 · 4 · ¿Por qué recibe más quien planta si hay otra forma de regar?](../../garden/translations/es/assets/m.png)](../../garden/translations/es/mathematics.md)
+
 Para cosechar 12 frutos hacen falta siembra y agua. Suponemos que basta con la tubería o con los cubos. En los seis órdenes posibles, la siembra completa los requisitos cuatro veces y cada método de riego una vez. Con el mismo peso para cada orden, salen 8, 2 y 2.
 
 ❓ **¿Qué cifras podemos defender si nunca se probó el riego solo con cubos?**
@@ -31,6 +41,10 @@ Para cosechar 12 frutos hacen falta siembra y agua. Suponemos que basta con la t
 <a id="economy"></a>
 
 ## Economía
+
+[📖 Leer la rama completa · Economía](../../garden/translations/es/economy.md)
+
+[![Por definir · Economía · Economía · Sigue el fruto · ¿Adónde va la parte de quien no tiene tarjeta? · Ejemplo · 12 frutos. Se confirmó que quien canalizó el agua no tiene tarjeta. · Individual · 8 · Bien común · 4 · Pendiente · 0 · Mientras averiguamos si tiene tarjeta, ¿dónde guardamos su parte?](../../garden/translations/es/assets/e.png)](../../garden/translations/es/economy.md)
 
 En otro ejemplo, quien tiene tarjeta recibe 8 frutos. Si se confirma que la otra persona no tiene tarjeta, los 4 restantes pasan al fondo común. Si el registro está incompleto, quedan pendientes.
 
@@ -42,6 +56,10 @@ En otro ejemplo, quien tiene tarjeta recibe 8 frutos. Si se confirma que la otra
 
 ## Conciencia
 
+[📖 Leer la rama completa · Conciencia](../../garden/translations/es/conscience.md)
+
+[![Conciencia · Conciencia · Conciencia · Causa y efecto · ¿Cómo registramos lo ocurrido? · Ejemplo · Misma tubería y presión. Solo cambia la protección. · Sin protección · Se perdieron cuatro baldes de agua. · Con protección · No hubo fugas. · ¿Se mantendría la diferencia con otra presión?](../../garden/translations/es/assets/c.png)](../../garden/translations/es/conscience.md)
+
 Con la misma presión, la tubería pierde cuatro cubos de agua sin protector y ninguno con él. La conciencia es el punto de apoyo de la balanza entre orden y libertad.
 
 ❓ **Si también cambió la presión, ¿qué efecto podemos atribuir al protector?**
@@ -52,6 +70,10 @@ Con la misma presión, la tubería pierde cuatro cubos de agua sin protector y n
 
 ## Recursos
 
+[📖 Leer la rama completa · Recursos](../../garden/translations/es/resources.md)
+
+[![Recursos · Recursos de la cadena de bloques · ¿Un certificado garantiza que la bomba funcione? · Ejemplo · Recurso · Quedan dos horas de bombeo · Acceso · ¿Quién puede encenderla? · Resultado · ¿A cuántos huertos llegó el agua? · El recibo indica cuánto cómputo se usó. ¿Cómo se demuestra el aporte?](../../garden/translations/es/assets/res.png)](../../garden/translations/es/resources.md)
+
 Un vale permite usar una máquina dos horas. La máquina funciona una. Anotamos por separado el tiempo disponible, el tiempo usado y lo que se logró.
 
 ❓ **¿Qué registro demuestra que una persona recién llegada pudo terminar la prueba que tenía bloqueada?**
@@ -61,6 +83,12 @@ Un vale permite usar una máquina dos horas. La máquina funciona una. Anotamos 
 <a id="karma"></a>
 
 ## Karma
+
+[📖 Leer la rama completa · Karma](../../garden/translations/es/karma.md)
+
+[🍯 K-01 · Dos filas cambiaron de lugar. ¿Qué sabemos de la intención?](../../garden/translations/es/karma.md#intent) · [💬 Participar en el debate público](https://github.com/Abyss-Voyager/Garden-of-Eden-World/issues/1)
+
+[![① A 4 + B 6 = 10　② A 6 + B 4 = 10](../../garden/compost/inbox/2027-01-01/intent/fruit.png)](../../garden/translations/es/karma.md#intent)
 
 Una persona encargada del proyecto rechazó una corrección. Otra versión la incorporó después. Conservamos ambas decisiones y sus efectos. Si desconocemos los motivos, dejamos ese espacio en blanco.
 

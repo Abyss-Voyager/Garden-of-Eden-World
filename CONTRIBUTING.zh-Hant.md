@@ -1,5 +1,9 @@
 # 第一次參與
 
+[🧰 GitHub 第一課](garden/學習筆記/我的%20GitHub%20學習筆記.md) · [🗺️ 全圖](editions/zh-Hant/garden.md) · [📚 全部檔案](garden/INDEX.md) · [🍯 留言討論](https://github.com/Abyss-Voyager/Garden-of-Eden-World/issues/1)
+
+想改樹頁、譯文、研究或帳本，請看[園內參與說明](garden/translations/zh-Hant/CONTRIBUTING.md)。在根目錄執行 `bun test ./examples` 可檢查兩個入門範例，`bun test ./garden` 可檢查園內範例。園內頁面上的指令從 garden 資料夾執行。
+
 [伊甸園](README.zh-Hant.md) · [English](CONTRIBUTING.md) · [15 種語言](LANGUAGES.md)
 
 **帶兩句你熟悉的話來。** 用紙筆就能完成，不用錢包、不用身分卡，也不用寫程式。
@@ -51,3 +55,5 @@
 範例採用 TypeScript（程式語言）及 Bun（執行與測試工具）。有 Bun 就可以在倉庫最上層跑 `bun test`（執行全部離線測試），不用加裝套件、登入或連網。只有加上 `--fetch`（讀取公開資料）的示範會去讀指定的公開檔案。
 
 [火車練習](examples/train/README.zh-Hant.md) · [貢獻名冊](examples/roles/README.zh-Hant.md) · [六個問題](editions/zh-Hant/trees.md)
+
+[送審範本](.github/PULL_REQUEST_TEMPLATE.md) · [意見箱範本](.github/ISSUE_TEMPLATE.md)

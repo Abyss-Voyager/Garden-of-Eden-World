@@ -6,6 +6,8 @@
 
 [🎯 一つの修正と 100 件の報告](#try) · [🚆 列車の例を試す (EN)](../../examples/train/README.md) · [🌱 初めての参加 (EN)](../../CONTRIBUTING.md)
 
+[🗺️ 園の全体図](garden.md) · [🌱 堆肥置き場・草案](../../garden/compost/README.md) · [🍯 K-01 · 意図](../../garden/translations/ja/karma.md#intent) · [💬 #1](https://github.com/Abyss-Voyager/Garden-of-Eden-World/issues/1)
+
 <a id="ring"></a>
 
 <p align="center">

@@ -1,0 +1,17 @@
+{
+  "bomFormat": "CycloneDX",
+  "specVersion": "1.2",
+  "version": 1,
+  "metadata": {
+    "component": { "bom-ref": "root", "type": "application", "name": "sample-root", "version": "1.0.0" }
+  },
+  "components": [
+    { "bom-ref": "v1", "type": "library", "name": "widget", "version": "1.0.0" },
+    { "bom-ref": "v2", "type": "library", "name": "widget", "version": "2.0.0" }
+  ],
+  "dependencies": [
+    { "ref": "root", "dependsOn": ["v1"] },
+    { "ref": "v1", "dependsOn": ["v2"] },
+    { "ref": "v2" }
+  ]
+}

@@ -1,0 +1,20 @@
+Entry,Share ID,Amount,Unit,Wallet,From,To,Date,Category,Related entry,Purpose
+L01,,600,demo units,In,Sponsor A,Project wallet,2026-11-01,Sponsorship,,Support for the map tool
+L02,,300,demo units,Pending,Sponsor B,Project wallet,2026-11-02,Pledge,,Sponsorship promised but not received
+L03,,2,devices,No change,Testing community,Development team,2026-11-03,Equipment,,Two test devices on loan
+L04,,12,machine hours,No change,Self-funded developer,Testing,2026-11-04,Compute,L03,Ran tests
+L05,,1,report,No change,New contributor,Project,2026-11-05,Work,,Identified a gap in the instructions
+L06,,1,license,No change,Icon creator,Map tool,2026-11-07,License,,Granted permission to use icons
+L07,,80,demo units,Out,Project wallet,Testing platform,2026-11-09,Expense,,Testing service charge
+L08,,400,demo units,In,Partner community,Project wallet,2026-11-11,Service income,,Income from maintaining the tool
+L09,,10,demo units,Out,Project wallet,Payment platform,2026-11-12,Fee,L08,Platform fee recorded separately
+L10,,8,people,No change,Map tool,Newcomers in trial,2026-11-14,Social impact,L05,Eight of ten trial participants finished
+A15,,30,demo units,No change,Project,Problem finder,2026-11-15,Agreed share,,Confirmed the agreed share
+A16,,100,demo units,No change,Project,Map improver,2026-11-15,Agreed share,,Confirmed the agreed share
+L11,A15,30,demo units,Out,Project wallet,Problem finder,2026-11-17,Contributor payment,L05,Payment for a reproducible problem report
+L16,,40,demo units,Out,Project wallet,Founder,2026-11-17,Leader payment,,Recorded amount received by the leader
+L12,A16,70,demo units,Out,Project wallet,Map improver,2026-11-19,Contributor payment,L10,Payment for helping solve the problem
+L17,,1,recognition,No change,Community,Test contributor,2026-11-20,Honor,,Chose recognition alone
+L13,,50,demo units,Out,Project wallet,Maintainers,2026-11-22,Further development,L10,Testing the next version
+L14,,120,demo units,Out,Project wallet,Commons,2026-11-26,Contribution to the commons,,Transferred to the commons
+L15,,1,set,No change,Shared learning materials,Trial team,2026-11-29,Use of public goods,,Team used the shared materials

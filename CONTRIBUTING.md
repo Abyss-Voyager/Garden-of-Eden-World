@@ -1,5 +1,9 @@
 # Your first contribution
 
+[🗺️ Map](editions/en/garden.md) · [📚 All files](garden/INDEX.md) · [🌱 Working drafts](garden/compost/README.md) · [🍯 Discuss K-01](https://github.com/Abyss-Voyager/Garden-of-Eden-World/issues/1)
+
+For a change to a tree, translation, study or ledger, follow the [garden guide](garden/CONTRIBUTING.md). From the repository root, run `bun test ./examples` for the two introductory examples or `bun test ./garden` for the full collection. Run commands printed inside the garden from that directory.
+
 [Garden of Eden](README.md) · [繁體中文](CONTRIBUTING.zh-Hant.md) · [15 languages](LANGUAGES.md)
 
 **Bring two sentences in a language you know.** You can do the whole exercise on paper. No wallet, identity card or code is needed.
@@ -49,3 +53,5 @@ The examples are research exercises. Merging a change does not trigger payment, 
 We use TypeScript and Bun for these small examples. Bun runs both the source and the tests directly. With Bun installed, run `bun test` from the repository root. No additional packages, accounts or network access are needed for those tests. Only the optional `--fetch` examples read fixed public datasets.
 
 [Train replay](examples/train/README.md) · [Recognition table](examples/roles/README.md) · [Six questions](editions/en/trees.md)
+
+[Pull request template](.github/PULL_REQUEST_TEMPLATE.md) · [Issue template](.github/ISSUE_TEMPLATE.md)

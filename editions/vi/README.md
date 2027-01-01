@@ -6,6 +6,8 @@ Chúng ta lần theo một đóng góp từ ngày đầu phát hiện vấn đ�
 
 [🎯 Một lần sửa và 100 báo cáo](#try) · [🚆 Thử ví dụ về tàu hỏa (EN)](../../examples/train/README.md) · [🌱 Đóng góp lần đầu (EN)](../../CONTRIBUTING.md)
 
+[🗺️ Bản đồ toàn khu vườn](garden.md) · [🌱 Khu ủ phân · Bản nháp](../../garden/compost/README.md) · [🍯 K-01 · Ý định](../../garden/translations/vi/karma.md#intent) · [💬 #1](https://github.com/Abyss-Voyager/Garden-of-Eden-World/issues/1)
+
 <a id="ring"></a>
 
 <p align="center">

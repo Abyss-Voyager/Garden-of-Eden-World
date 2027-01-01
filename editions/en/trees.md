@@ -8,9 +8,15 @@
 
 Public replies · Use Comment to join an existing thread. Write in your language. Leave out personal details and secrets.
 
+[🗺️ Full garden map](garden.md) · [🍯 K-01 · Intent](../../garden/translations/en/karma.md#intent) · [💬 Join the public discussion](https://github.com/Abyss-Voyager/Garden-of-Eden-World/issues/1)
+
 <a id="philosophy"></a>
 
 ## Philosophy
+
+[📖 Read the full branch · Philosophy](../../garden/translations/en/philosophy.md)
+
+[![Philosophy tree. The pipe never burst. Does anyone get credit? All we can see is that it held. The reason is unclear. At the same pressure, would it burst with the guard removed? What evidence would change your mind?](../../garden/translations/en/assets/p.png)](../../garden/translations/en/philosophy.md)
 
 The pipe held all winter. Maybe the guard worked. Maybe the pressure was low. The Lindy effect asks what has endured.
 
@@ -22,6 +28,10 @@ The pipe held all winter. Maybe the guard worked. Maybe the pressure was low. Th
 
 ## Mathematics
 
+[📖 Read the full branch · Mathematics](../../garden/translations/en/mathematics.md)
+
+[![Math tree. A fictional calculation with 12 fruits in all. In the order planting, piping and carrying water, the shares are 6, 6 and 0 when only the pipe works, 8, 2 and 2 when either source works, and 4, 4 and 4 when both are needed.](../../garden/translations/en/assets/m.png)](../../garden/translations/en/mathematics.md)
+
 Growing 12 fruits requires planting and water. In this model either a pipe or a bucket can supply all the water. Across all six orders of the three actions, planting completes the requirements four times, piping once and carrying once. Give each order equal weight and the shares are 8, 2 and 2.
 
 ❓ **Which shares can we still justify if nobody has tested the bucket on its own?**
@@ -31,6 +41,10 @@ Growing 12 fruits requires planting and water. In this model either a pipe or a 
 <a id="economy"></a>
 
 ## Economy
+
+[📖 Read the full branch · Economy](../../garden/translations/en/economy.md)
+
+[![Economy tree. A fictional harvest of 12 fruits. Individuals can claim 8, 4 go to the commons because the contributor is confirmed to have no card, and 0 are pending. While we are still checking for a card, where should the fruit be kept?](../../garden/translations/en/assets/e.png)](../../garden/translations/en/economy.md)
 
 In a separate example, 8 fruits go to a contributor with a card. The other 4 go to the commons if the second contributor is confirmed to have no card. An incomplete search leaves the 4 pending.
 
@@ -42,6 +56,10 @@ In a separate example, 8 fruits go to a contributor with a card. The other 4 go 
 
 ## Conscience
 
+[📖 Read the full branch · Conscience](../../garden/translations/en/conscience.md)
+
+[![Conscience tree. A fictional comparison at the same water pressure. Without a guard, 4 buckets leak. With a guard, none do. At a different pressure, would the difference still be there?](../../garden/translations/en/assets/c.png)](../../garden/translations/en/conscience.md)
+
 Under the same pressure a pipe loses four buckets of water without the guard and none with it. Order and freedom sit on the two sides of the scales. Conscience is the fulcrum.
 
 ❓ **If the pressure changed too, what could you still say about the guard?**
@@ -52,6 +70,10 @@ Under the same pressure a pipe loses four buckets of water without the guard and
 
 ## Resources
 
+[📖 Read the full branch · Resources](../../garden/translations/en/resources.md)
+
+[![Resources tree. A usable resource is like a pump. The right to use it is like the key that starts the pump. For the outcome, look at where the water ended up.](../../garden/translations/en/assets/res.png)](../../garden/translations/en/resources.md)
+
 A voucher offers two hours of computing time. The machine runs for one. The booking, the time used and what the user managed to do are three separate facts.
 
 ❓ **Which record would show that the user finally ran a blocked test?**
@@ -61,6 +83,12 @@ A voucher offers two hours of computing time. The machine runs for one. The book
 <a id="karma"></a>
 
 ## Karma
+
+[📖 Read the full branch · Karma](../../garden/translations/en/karma.md)
+
+[🍯 K-01 · Two rows changed. What can we tell about intent?](../../garden/translations/en/karma.md#intent) · [💬 Join the public discussion](https://github.com/Abyss-Voyager/Garden-of-Eden-World/issues/1)
+
+[![① A 4 + B 6 = 10　② A 6 + B 4 = 10](../../garden/compost/inbox/2027-01-01/intent/fruit.png)](../../garden/translations/en/karma.md#intent)
 
 A maintainer turned down a correction. A later release restored it. Both decisions can be recorded, together with their consequences. Motive remains unknown.
 

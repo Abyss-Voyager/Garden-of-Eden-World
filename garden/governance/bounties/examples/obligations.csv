@@ -1,0 +1,9 @@
+book,share,fund,network,unit,beneficiary,due
+Project,P1,Open,N1,DEMO,Map,30
+Bounty,P1,Locked,N1,DEMO,Map,30
+Project,Research,Open,N1,DEMO,Map,10
+Project,Review,Open,N1,DEMO,Map,20
+Project,Finding,Open,N1,DEMO,Find,30
+Project,OtherNetwork,Open,N2,DEMO,Map,30
+First,Final,Locked-1,N1,DEMO,Map,30
+Second,Final,Locked-2,N1,DEMO,Map,30

@@ -6,6 +6,8 @@ Wir verfolgen einen Beitrag von der ersten Fehlermeldung bis zu dem Tag, an dem 
 
 [🎯 Eine Korrektur und 100 Meldungen](#try) · [🚆 Zugbeispiel ausprobieren (EN)](../../examples/train/README.md) · [🌱 Erster Beitrag (EN)](../../CONTRIBUTING.md)
 
+[🗺️ Gesamtkarte des Gartens](garden.md) · [🌱 Kompost · Entwürfe](../../garden/compost/README.md) · [🍯 K-01 · Absicht](../../garden/translations/de/karma.md#intent) · [💬 #1](https://github.com/Abyss-Voyager/Garden-of-Eden-World/issues/1)
+
 <a id="ring"></a>
 
 <p align="center">

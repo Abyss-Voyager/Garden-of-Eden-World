@@ -1,0 +1,12 @@
+case,transaction,position,source,recipient,received,state,permitted
+S1,Split,0,Free,Map,30,confirmed,One.X+One.Y
+S2,Bundle,0,Free,Map,30,confirmed,One.X
+S2,Bundle,1,Free,Find,30,confirmed,One.Y
+S3,First,0,Free,Map,30,confirmed,One.X
+S3,Second,0,Free,Find,30,confirmed,One.Y
+S4,Half,0,Free,Map,5,confirmed,One.X
+S5,Twice,0,Free,Map,30,confirmed,One.X+Two.X
+S6,Copy,0,Free,Map,10,confirmed,One.X
+S7,First,0,Free,Find,30,confirmed,One.X
+S7,Second,0,Free,Map,30,confirmed,One.Y
+S8,Other,0,Locked,Map,30,confirmed,One.X

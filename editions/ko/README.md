@@ -6,6 +6,8 @@
 
 [🎯 한 번의 수정과 100건의 보고](#try) · [🚆 열차 예제 실행하기 (EN)](../../examples/train/README.md) · [🌱 처음 참여하기 (EN)](../../CONTRIBUTING.md)
 
+[🗺️ 정원 전체 지도](garden.md) · [🌱 퇴비장 · 초안](../../garden/compost/README.md) · [🍯 K-01 · 의도](../../garden/translations/ko/karma.md#intent) · [💬 #1](https://github.com/Abyss-Voyager/Garden-of-Eden-World/issues/1)
+
 <a id="ring"></a>
 
 <p align="center">

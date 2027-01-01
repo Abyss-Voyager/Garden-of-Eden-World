@@ -1,0 +1,9 @@
+item	expected	reason
+1	U	No outlet observation
+2	Y	One arrival during the night is enough
+3	C	The two reports disagree for the same period
+4	N	The two amounts do not match their individual targets
+5	U	A transfer of 30 is still unresolved
+6	U	No stated preference
+7	Y	One verified fix
+8	N	One previously served plot lost water

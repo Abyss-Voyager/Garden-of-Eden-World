@@ -6,6 +6,8 @@
 
 [🎯 Одно исправление и 100 отчётов](#try) · [🚆 Попробовать пример с поездом (EN)](../../examples/train/README.md) · [🌱 Первый вклад (EN)](../../CONTRIBUTING.md)
 
+[🗺️ Карта всего сада](garden.md) · [🌱 Компост · Черновики](../../garden/compost/README.md) · [🍯 K-01 · Намерение](../../garden/translations/ru/karma.md#intent) · [💬 #1](https://github.com/Abyss-Voyager/Garden-of-Eden-World/issues/1)
+
 <a id="ring"></a>
 
 <p align="center">

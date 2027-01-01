@@ -6,6 +6,8 @@ Trace an open-source fix. Who spotted the problem, who solved it and who made su
 
 [🎯 One repair, 100 reports](#try) · [🚆 Run the train example](examples/train/README.md) · [🔍 Who gets missed?](examples/roles/README.md) · [🌱 First contribution](CONTRIBUTING.md)
 
+[🗺️ Full garden map](editions/en/garden.md) · [🌱 Compost · Drafts](garden/compost/README.md) · [🍯 K-01 · Intent](garden/translations/en/karma.md#intent) · [💬 #1](https://github.com/Abyss-Voyager/Garden-of-Eden-World/issues/1)
+
 <a id="ring"></a>
 
 <p align="center">
@@ -65,3 +67,7 @@ Rain is computing power. Fruit is the reward. These are exercises. No rewards ar
 [Philosophy](editions/en/trees.md#philosophy) · [Mathematics](editions/en/trees.md#mathematics) · [Economy](editions/en/trees.md#economy) · [Conscience](editions/en/trees.md#conscience) · [Resources](editions/en/trees.md#resources) · [Karma](editions/en/trees.md#karma)
 
 [🌱 First contribution](CONTRIBUTING.md) · [🌐 15 languages](LANGUAGES.md)
+
+[🧱 28 ideas](garden/compost/inbox/2026-12-31/idea-blocks/blocks.md) · [👣 PR activity](garden/compost/inbox/2027-01-01/contribution-ledger/pr-ledger.md) · [🪪 SBT](garden/compost/inbox/2027-01-01/soul-ledger/README.md) · [🗓️ Settlement cycle](garden/compost/inbox/2027-01-01/settlement-cycle/README.md)　(繁中)
+
+[📚 All 1,269 garden files](garden/INDEX.md) · [🏡 Full collection](garden/README.md) · [🗓️ Source notes](garden/EDITION.md)

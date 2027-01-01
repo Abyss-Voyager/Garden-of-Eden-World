@@ -6,6 +6,8 @@ Kami menelusuri satu kontribusi sejak masalah pertama kali dilaporkan sampai sol
 
 [🎯 Satu perbaikan dan 100 laporan](#try) · [🚆 Coba contoh kereta (EN)](../../examples/train/README.md) · [🌱 Kontribusi pertama (EN)](../../CONTRIBUTING.md)
 
+[🗺️ Peta lengkap taman](garden.md) · [🌱 Kompos · Draf](../../garden/compost/README.md) · [🍯 K-01 · Niat](../../garden/translations/id/karma.md#intent) · [💬 #1](https://github.com/Abyss-Voyager/Garden-of-Eden-World/issues/1)
+
 <a id="ring"></a>
 
 <p align="center">

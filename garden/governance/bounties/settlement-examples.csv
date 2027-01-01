@@ -1,0 +1,9 @@
+case,bounty,asset,received,held,unresolved,personal,commons,refunded
+A,B-01,DEMO,100,100,0,0,0,0
+B,B-01,DEMO,100,30,0,70,0,0
+C,B-01,DEMO,100,0,30,70,0,0
+D,B-01,DEMO,100,30,0,70,0,0
+E,B-01,DEMO,100,0,0,100,0,0
+F,B-01,DEMO,100,30,0,70,0,0
+G,B-01,DEMO,100,0,0,0,0,100
+H,B-01,DEMO,100,0,0,0,100,0

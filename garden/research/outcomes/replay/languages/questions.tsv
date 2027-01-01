@@ -1,0 +1,121 @@
+language	item	question
+en	1	The pump ran all night. There is no information about the outlet. Did water arrive there that night?
+en	2	Someone saw water arrive at midnight. The outlet was dry at dawn. Did water arrive at least once that night?
+en	3	Two equally reliable reports cover the same outlet and night. One reports water at midnight. The other reports no water all night. Did water arrive?
+en	4	Two people were due 30 and 100. Their only receipts were 60 and 70 respectively. Did both get exactly their shares?
+en	5	Of 100, delivery of 70 is confirmed. The last 30 was sent but its status is unknown. Did all 100 arrive?
+en	6	The contributor had no card and the name field is empty. Did the contributor ask for anonymity?
+en	7	Three submissions produced one verified fix and no other outcome. Is there exactly one distinct verified outcome?
+en	8	Coverage rose from 60 plots to 95. A previously served plot lost its water. Did all previously served plots keep their water?
+zh-Hant	1	水泵運轉整夜，沒有任何出水口的資料。那晚有水抵達出口嗎？
+zh-Hant	2	有人在午夜看見水抵達。天亮時出口是乾的。那晚至少來過一次水嗎？
+zh-Hant	3	同一出口、同一晚，有兩份同樣可靠的紀錄。一份說午夜有水，另一份說整夜無水。那晚有水抵達嗎？
+zh-Hant	4	兩人應收 30 和 100，只分別收到 60 和 70。兩人收到的都剛好是自己應得的份額嗎？
+zh-Hant	5	應送 100，已確認收到 70。尾款 30 已送出，狀態未明。全部 100 都到了嗎？
+zh-Hant	6	貢獻者確認沒有卡，姓名那格是空的。本人曾要求匿名嗎？
+zh-Hant	7	提交三次，只產生一項經查證的修補，沒有其他成果。可核實的獨立成果剛好一項嗎？
+zh-Hant	8	有水的田從 60 塊增至 95 塊。以前有水的一塊田失去了供水。所有原本有水的田都保住供水了嗎？
+zh-Hans	1	水泵运转了一整夜，没有任何出水口的数据。那晚有水到达出口吗？
+zh-Hans	2	有人在午夜看见水到达。天亮时出口是干的。那晚至少来过一次水吗？
+zh-Hans	3	同一出口、同一晚，有两份同样可靠的记录。一份说午夜有水，另一份说整夜无水。那晚有水到达吗？
+zh-Hans	4	两人应收 30 和 100，只分别收到 60 和 70。两人收到的都恰好是自己应得的份额吗？
+zh-Hans	5	应送 100，已确认收到 70。剩下的 30 已发出，状态不明。全部 100 都到了吗？
+zh-Hans	6	已确认贡献者没有卡，姓名栏空白。本人曾要求匿名吗？
+zh-Hans	7	提交三次，只产生一项经验证的修复，没有其他成果。可核实的独立成果恰好只有一项吗？
+zh-Hans	8	有水的田从 60 块增至 95 块。以前有水的一块田失去了供水。所有原本有水的田都保住供水了吗？
+ja	1	ポンプは一晩中動きました。給水口の情報はありません。その夜、給水口に水は届きましたか。
+ja	2	真夜中に水が届いたのを見た人がいます。明け方には給水口が乾いていました。その夜、少なくとも一度は水が届きましたか。
+ja	3	同じ給水口、同じ夜について同程度に信頼できる記録が二つあります。一方では真夜中に水が届き、もう一方では一晩中届きませんでした。水は届きましたか。
+ja	4	二人の受取予定額は 30 と 100 で、実際に受け取った全額はそれぞれ 60 と 70 です。二人とも取り分どおりの金額を受け取りましたか。
+ja	5	100 のうち 70 は受領確認済みです。残りの 30 は送金済みですが、届いたかは分かりません。100 すべてが届きましたか。
+ja	6	貢献した人はカードを持っておらず、名前の欄は空白です。本人が匿名を希望しましたか。
+ja	7	提出は三回、検証できた修正は一つで、ほかに成果はありません。検証できた独立した成果はちょうど一つですか。
+ja	8	水が届く区画は 60 から 95 に増えました。以前は水が届いていた一区画に届かなくなりました。以前に届いていた全区画で給水は維持されましたか。
+ko	1	펌프가 밤새 작동했습니다. 급수구에 관한 정보는 없습니다. 그날 밤 급수구에 물이 도착했나요?
+ko	2	자정에 물이 도착하는 것을 본 사람이 있습니다. 새벽에는 급수구가 말라 있었습니다. 그날 밤 한 번이라도 물이 도착했나요?
+ko	3	같은 날 밤 같은 급수구에 대해 똑같이 신뢰할 만한 기록 두 건이 있습니다. 한쪽은 자정에 물이 왔다고 하고 다른 쪽은 밤새 물이 안 왔다고 합니다. 물이 도착했나요?
+ko	4	두 사람이 받아야 할 몫은 30과 100이었고 실제로 받은 전액은 각각 60과 70이었습니다. 두 사람 모두 정확히 자기 몫만큼 받았나요?
+ko	5	100 중 70은 수령이 확인됐습니다. 남은 30은 보냈지만 수령 여부는 모릅니다. 100 전부 도착했나요?
+ko	6	기여자에게 카드가 없고 이름 칸이 비어 있습니다. 본인이 익명을 요청했나요?
+ko	7	세 차례 제출로 검증된 수정 한 건이 나왔고 다른 성과는 없습니다. 검증된 독립적인 성과가 정확히 한 건인가요?
+ko	8	물이 공급되는 밭이 60곳에서 95곳으로 늘었습니다. 이전에 물을 받던 밭 한 곳의 급수가 끊겼습니다. 기존의 모든 밭에 급수가 유지됐나요?
+es	1	La bomba funcionó toda la noche. No hay datos de la salida. ¿Llegó agua allí esa noche?
+es	2	Alguien vio llegar agua a medianoche. Al amanecer la salida estaba seca. ¿Llegó agua al menos una vez esa noche?
+es	3	Dos informes igual de fiables se refieren a la misma salida y noche. Uno registra agua a medianoche. El otro indica que no llegó en toda la noche. ¿Llegó agua?
+es	4	A dos personas les correspondían 30 y 100. Solo recibieron 60 y 70, respectivamente. ¿Recibió cada una exactamente su parte?
+es	5	De 100, se confirmó la recepción de 70. Se enviaron los últimos 30, pero se desconoce su estado. ¿Llegaron los 100?
+es	6	La persona que contribuyó no tenía tarjeta y el nombre está en blanco. ¿Pidió permanecer en el anonimato?
+es	7	Tres entregas dieron lugar a una corrección verificada y a ningún otro resultado. ¿Hay exactamente un resultado verificado distinto?
+es	8	Las parcelas con agua pasaron de 60 a 95. Una parcela que antes tenía agua se quedó sin ella. ¿Conservaron el agua todas las parcelas que antes la tenían?
+fr	1	La pompe a tourné toute la nuit. On ne sait rien du point de distribution. L’eau y est-elle arrivée cette nuit-là ?
+fr	2	Une personne a vu l’eau arriver à minuit. À l’aube, la sortie était sèche. L’eau est-elle arrivée au moins une fois cette nuit-là ?
+fr	3	Deux relevés aussi fiables l’un que l’autre concernent le même point de distribution et la même nuit. L’un indique une arrivée d’eau à minuit. L’autre indique que l’eau n’est pas arrivée de toute la nuit. L’eau est-elle arrivée ?
+fr	4	Deux personnes devaient recevoir 30 et 100. Elles ont seulement reçu 60 et 70 respectivement. Chacune a-t-elle reçu exactement sa part ?
+fr	5	Sur 100, la réception de 70 est confirmée. Les 30 restants ont été envoyés. Leur statut est inconnu. Les 100 sont-ils arrivés ?
+fr	6	La personne qui a contribué n’avait pas de carte et la case du nom est vide. A-t-elle demandé à rester anonyme ?
+fr	7	Trois envois ont abouti à une seule correction vérifiée, sans autre résultat. Y a-t-il exactement un résultat vérifié distinct ?
+fr	8	Le nombre de parcelles alimentées en eau est passé de 60 à 95. Une parcelle auparavant desservie ne reçoit plus d’eau. Toutes les parcelles auparavant desservies ont-elles gardé leur accès à l’eau ?
+de	1	Die Pumpe lief die ganze Nacht. Zum Auslass liegen keine Angaben vor. Kam dort in dieser Nacht Wasser an?
+de	2	Um Mitternacht hat jemand gesehen, wie Wasser ankam. Im Morgengrauen war der Auslass trocken. Kam in dieser Nacht mindestens einmal Wasser an?
+de	3	Zwei gleich zuverlässige Berichte betreffen dieselbe Nacht und denselben Auslass. Laut einem kam um Mitternacht Wasser an, laut dem anderen die ganze Nacht über keines. Kam Wasser an?
+de	4	Zwei Personen standen 30 und 100 zu. Sie erhielten insgesamt jeweils 60 und 70. Bekamen beide genau ihren Anteil?
+de	5	Von 100 ist der Empfang von 70 bestätigt. Die letzten 30 wurden verschickt, ihr Status ist unbekannt. Sind alle 100 angekommen?
+de	6	Die Person, die den Beitrag geleistet hat, hatte keine Karte. Das Namensfeld ist leer. Hat sie um Anonymität gebeten?
+de	7	Drei Einreichungen ergaben eine bestätigte Korrektur und sonst kein Ergebnis. Gibt es genau ein eigenständiges bestätigtes Ergebnis?
+de	8	Die Zahl der bewässerten Flächen stieg von 60 auf 95. Eine zuvor versorgte Fläche verlor die Versorgung. Blieben alle zuvor versorgten Flächen versorgt?
+pt	1	A bomba funcionou a noite toda. Não há informações sobre a saída de água. A água chegou lá naquela noite?
+pt	2	Alguém viu a água chegar à meia-noite. Ao amanhecer, a saída estava seca. A água chegou pelo menos uma vez naquela noite?
+pt	3	Dois relatos igualmente confiáveis se referem à mesma saída e à mesma noite. Um registra a chegada de água à meia-noite. O outro diz que não chegou água a noite toda. A água chegou?
+pt	4	Duas pessoas tinham direito a 30 e 100. Só receberam 60 e 70, respectivamente. Cada uma recebeu exatamente sua parte?
+pt	5	De um total de 100, o recebimento de 70 foi confirmado. Os últimos 30 foram enviados, mas não se sabe se chegaram. Os 100 chegaram?
+pt	6	A pessoa que contribuiu não tinha cartão e o campo do nome está em branco. Ela pediu anonimato?
+pt	7	Três envios produziram uma correção verificada, sem nenhum outro resultado. Há exatamente um resultado distinto e verificado?
+pt	8	O número de lotes com água passou de 60 para 95. Um lote que recebia água ficou sem abastecimento. Todos os lotes que recebiam água continuaram a recebê-la?
+id	1	Pompa bekerja sepanjang malam. Tidak ada informasi tentang ujung saluran. Apakah air sampai di sana malam itu?
+id	2	Seseorang melihat air tiba pada tengah malam. Saat fajar, ujung saluran kering. Apakah air sampai setidaknya sekali malam itu?
+id	3	Dua laporan yang sama tepercayanya membahas ujung saluran dan malam yang sama. Satu laporan mencatat air tiba pada tengah malam. Menurut laporan lain, air tidak sampai sepanjang malam. Apakah air sampai?
+id	4	Dua orang seharusnya menerima 30 dan 100. Mereka hanya menerima 60 dan 70 secara berurutan. Apakah keduanya menerima tepat sesuai bagian masing-masing?
+id	5	Dari 100, penerimaan 70 sudah dikonfirmasi. Sisa 30 sudah dikirim, tetapi statusnya belum diketahui. Apakah seluruh 100 sudah sampai?
+id	6	Penyumbang tidak memiliki kartu dan kolom nama kosong. Apakah ia meminta agar namanya dirahasiakan?
+id	7	Tiga pengajuan menghasilkan satu perbaikan terverifikasi tanpa hasil lain. Apakah ada tepat satu hasil terverifikasi yang berbeda?
+id	8	Jumlah petak yang mendapat air naik dari 60 menjadi 95. Satu petak yang sebelumnya mendapat air kehilangan pasokan. Apakah semua petak yang sebelumnya mendapat air tetap mendapatkannya?
+vi	1	Máy bơm chạy suốt đêm. Không có thông tin về đầu ra. Đêm đó nước có đến đầu ra không?
+vi	2	Có người thấy nước đến lúc nửa đêm. Lúc rạng sáng, đầu ra khô. Đêm đó nước có đến ít nhất một lần không?
+vi	3	Hai báo cáo đáng tin cậy như nhau về cùng một đầu ra trong cùng một đêm. Một báo cáo ghi nước đến lúc nửa đêm. Báo cáo kia ghi cả đêm không có nước đến. Nước có đến không?
+vi	4	Hai người được hưởng lần lượt 30 và 100. Họ chỉ nhận lần lượt 60 và 70. Cả hai có nhận đúng bằng phần của mình không?
+vi	5	Trong số 100, đã xác nhận nhận được 70. Đã gửi 30 còn lại nhưng chưa rõ tình trạng. Cả 100 đã đến nơi chưa?
+vi	6	Người đóng góp không có thẻ và ô họ tên để trống. Người đó có yêu cầu ẩn danh không?
+vi	7	Ba lần gửi bài tạo ra một bản sửa lỗi đã được kiểm chứng và không có kết quả nào khác. Có đúng một kết quả riêng biệt đã được kiểm chứng không?
+vi	8	Số thửa ruộng có nước tăng từ 60 lên 95. Một thửa trước đây có nước nay đã mất nước. Tất cả các thửa trước đây có nước có tiếp tục được cấp nước không?
+th	1	ปั๊มทำงานตลอดคืน ไม่มีข้อมูลที่ปลายท่อ คืนนั้นน้ำมาถึงปลายท่อหรือไม่
+th	2	มีคนเห็นน้ำมาถึงตอนเที่ยงคืน ตอนรุ่งเช้าปลายท่อแห้ง คืนนั้นน้ำมาถึงอย่างน้อยหนึ่งครั้งหรือไม่
+th	3	รายงานสองฉบับน่าเชื่อถือเท่ากัน เป็นข้อมูลของปลายท่อเดียวกันในคืนเดียวกัน ฉบับหนึ่งระบุว่าน้ำมาถึงตอนเที่ยงคืน อีกฉบับระบุว่าน้ำไม่มาตลอดคืน น้ำมาถึงหรือไม่
+th	4	สองคนควรได้รับ 30 และ 100 ตามลำดับ แต่ได้รับทั้งหมดเพียง 60 และ 70 ตามลำดับ ทั้งคู่ได้รับตรงตามส่วนของตนพอดีหรือไม่
+th	5	จากทั้งหมด 100 ยืนยันว่าได้รับแล้ว 70 ส่วนที่เหลือ 30 ส่งไปแล้วแต่ยังไม่ทราบสถานะ ได้รับครบ 100 แล้วหรือไม่
+th	6	ผู้มีส่วนร่วมไม่มีบัตรและช่องชื่อว่างอยู่ เจ้าตัวขอไม่เปิดเผยชื่อหรือไม่
+th	7	การส่งงานสามครั้งทำให้ได้การแก้ไขที่ตรวจสอบแล้วหนึ่งรายการและไม่มีผลลัพธ์อื่น เมื่อนับผลลัพธ์ที่ตรวจสอบแล้วโดยไม่นับซ้ำ มีเพียงหนึ่งรายการใช่หรือไม่
+th	8	จำนวนแปลงที่ได้รับน้ำเพิ่มจาก 60 เป็น 95 มีแปลงหนึ่งที่เคยได้รับน้ำแต่ตอนนี้ไม่ได้รับแล้ว ทุกแปลงที่เคยได้รับน้ำยังคงได้รับน้ำอยู่หรือไม่
+ar	1	عملت المضخة طوال الليل. لا توجد معلومات من المخرج. هل وصل الماء إلى المخرج تلك الليلة؟
+ar	2	شاهد شخص وصول الماء عند منتصف الليل. كان المخرج جافًا عند الفجر. هل وصل الماء مرة واحدة على الأقل تلك الليلة؟
+ar	3	يتعلق تقريران متساويان في الموثوقية بالمخرج نفسه والليلة نفسها. يفيد أحدهما بوصول الماء عند منتصف الليل، ويفيد الآخر بأن الماء لم يصل طوال الليل. هل وصل الماء؟
+ar	4	كان نصيب شخصين 30 و100 على الترتيب. ولم يتلقّيا سوى 60 و70 على الترتيب. هل تلقّى كلٌّ منهما نصيبه بالضبط؟
+ar	5	من أصل 100، تأكّد استلام 70. أُرسلت الـ30 الباقية وحالتها غير معروفة. هل وصلت الـ100 كاملة؟
+ar	6	لم تكن لدى المساهم بطاقة وخانة الاسم فارغة. هل طلب عدم الكشف عن اسمه؟
+ar	7	أسفرت ثلاث مشاركات عن إصلاح واحد تم التحقق منه ولم تُسفر عن أي نتيجة أخرى. هل يوجد بالضبط ناتج واحد مختلف تم التحقق منه؟
+ar	8	ارتفع عدد قطع الأرض التي يصلها الماء من 60 إلى 95. فقدت إحدى القطع التي كانت تتلقى الماء إمدادها. هل استمر وصول الماء إلى كل القطع التي كانت تتلقاه؟
+hi	1	पंप पूरी रात चला। निकास के बारे में कोई जानकारी नहीं है। क्या उस रात वहाँ पानी पहुँचा?
+hi	2	किसी ने आधी रात को पानी पहुँचते देखा। भोर में निकास सूखा था। क्या उस रात कम से कम एक बार पानी पहुँचा?
+hi	3	एक ही निकास और एक ही रात की दो रिपोर्ट बराबर भरोसेमंद हैं। एक के अनुसार आधी रात को पानी पहुँचा। दूसरी के अनुसार पूरी रात पानी नहीं पहुँचा। क्या पानी पहुँचा?
+hi	4	दो लोगों के हिस्से क्रमशः 30 और 100 थे। उन्हें कुल मिलाकर क्रमशः 60 और 70 ही मिले। क्या दोनों को अपने हिस्से के ठीक बराबर रकम मिली?
+hi	5	100 में से 70 मिलने की पुष्टि हुई है। बाकी 30 भेजे गए हैं लेकिन उनकी स्थिति अज्ञात है। क्या पूरे 100 मिल गए?
+hi	6	योगदान देने वाले के पास कार्ड नहीं था और नाम का खाना खाली है। क्या उस व्यक्ति ने नाम गुप्त रखने को कहा था?
+hi	7	तीन बार काम जमा करने से एक सत्यापित सुधार मिला और कोई अन्य नतीजा नहीं निकला। अलग-अलग सत्यापित नतीजे गिनने पर क्या ठीक एक नतीजा है?
+hi	8	पानी पाने वाले खेतों की संख्या 60 से बढ़कर 95 हो गई। पहले पानी पाने वाले एक खेत को अब पानी नहीं मिलता। क्या पहले पानी पाने वाले सभी खेतों को अब भी पानी मिल रहा है?
+ru	1	Насос работал всю ночь. Данных с выхода нет. Поступала ли туда вода этой ночью?
+ru	2	В полночь кто-то видел, как поступила вода. На рассвете выход был сухим. Поступала ли вода хотя бы раз за эту ночь?
+ru	3	Два одинаково надёжных отчёта относятся к одному выходу и одной ночи. В одном сказано, что вода поступила в полночь, в другом — что её не было всю ночь. Поступала ли вода?
+ru	4	Двоим причиталось 30 и 100. Они получили только 60 и 70 соответственно. Оба получили ровно столько, сколько им причиталось?
+ru	5	Из 100 подтверждено получение 70. Оставшиеся 30 отправлены, но их статус неизвестен. Дошли ли все 100?
+ru	6	У участника не было карты, а поле имени пустое. Просил ли он сохранить анонимность?
+ru	7	Три отправки дали одно проверенное исправление и никаких других результатов. Получился ли ровно один отдельный проверенный результат?
+ru	8	Число участков с водой выросло с 60 до 95. Один из участков, где вода была раньше, остался без неё. Сохранилось ли водоснабжение на всех прежних участках?

@@ -1,0 +1,8 @@
+order,network,asset,transaction,position,source,destination,amount
+Seed,N1,DEMO,Deposit1,0,Requester,Pool,80
+TopUp,N1,DEMO,Deposit2,0,Supporter,Pool,20
+First,N1,DEMO,Payment1,0,Pool,Solver,70
+Last,N1,DEMO,Payment2,0,Pool,Solver,30
+ReturnSeed,N1,DEMO,Return,0,Pool,Requester,80
+ReturnTopUp,N1,DEMO,Return,1,Pool,Supporter,20
+Share,N1,DEMO,Shared,0,Pool,Commons,100

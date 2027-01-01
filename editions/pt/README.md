@@ -6,6 +6,8 @@ Acompanhamos uma contribuição desde o primeiro relato do problema até o dia e
 
 [🎯 Uma correção e 100 relatos](#try) · [🚆 Testar o exemplo do trem (EN)](../../examples/train/README.md) · [🌱 Primeira contribuição (EN)](../../CONTRIBUTING.md)
 
+[🗺️ Mapa completo do jardim](garden.md) · [🌱 Composto · Rascunhos](../../garden/compost/README.md) · [🍯 K-01 · Intenção](../../garden/translations/pt/karma.md#intent) · [💬 #1](https://github.com/Abyss-Voyager/Garden-of-Eden-World/issues/1)
+
 <a id="ring"></a>
 
 <p align="center">

@@ -1,0 +1,15 @@
+case,book,share,beneficiary,fund,due,transaction,position,source,recipient,received,assigned
+S1,One,X,Map,Free,10,Split,0,Free,Map,30,10
+S1,One,Y,Map,Free,20,Split,0,Free,Map,30,20
+S2,One,X,Map,Free,30,Bundle,0,Free,Map,30,30
+S2,One,Y,Find,Free,30,Bundle,1,Free,Find,30,30
+S3,One,X,Map,Free,30,First,0,Free,Map,30,30
+S3,One,Y,Find,Free,30,Second,0,Free,Find,30,30
+S4,One,X,Map,Free,10,Half,0,Free,Map,5,5
+S5,One,X,Map,Free,30,Twice,0,Free,Map,30,30
+S5,Two,X,Map,Free,30,Twice,0,Free,Map,30,30
+S6,One,X,Map,Free,10,Copy,0,Free,Map,10,5
+S6,One,X,Map,Free,10,Copy,0,Free,Map,10,5
+S7,One,X,Map,Free,30,First,0,Free,Find,30,30
+S7,One,Y,Find,Free,30,Second,0,Free,Map,30,30
+S8,One,X,Map,Free,30,Other,0,Locked,Map,30,30

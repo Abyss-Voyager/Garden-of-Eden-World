@@ -6,6 +6,8 @@
 
 [🎯 一次修補，100 份報告](#try) · [🚆 試跑火車案例](examples/train/README.zh-Hant.md) · [🔍 漏掉誰了？](examples/roles/README.zh-Hant.md) · [🌱 第一次參與](CONTRIBUTING.zh-Hant.md)
 
+[🗺️ 伊甸園全圖](editions/zh-Hant/garden.md) · [🌱 肥料區 · 草稿](garden/compost/README.md) · [🍯 K-01 · 意圖](garden/六棵樹/業力樹/README.md#intent) · [💬 #1](https://github.com/Abyss-Voyager/Garden-of-Eden-World/issues/1)
+
 <a id="ring"></a>
 
 <p align="center">
@@ -65,3 +67,7 @@
 [哲學樹](editions/zh-Hant/trees.md#philosophy) · [數學樹](editions/zh-Hant/trees.md#mathematics) · [經濟樹](editions/zh-Hant/trees.md#economy) · [良知樹](editions/zh-Hant/trees.md#conscience) · [資源樹](editions/zh-Hant/trees.md#resources) · [業力樹](editions/zh-Hant/trees.md#karma)
 
 [🌱 第一次參與](CONTRIBUTING.zh-Hant.md) · [🌐 15 種語言](LANGUAGES.md)
+
+[🧱 28 塊思想積木](garden/compost/inbox/2026-12-31/idea-blocks/blocks.md) · [👣 PR 行為帳](garden/compost/inbox/2027-01-01/contribution-ledger/pr-ledger.md) · [🪪 SBT 靈魂帳](garden/compost/inbox/2027-01-01/soul-ledger/README.md) · [🗓️ 結算週期](garden/compost/inbox/2027-01-01/settlement-cycle/README.md)
+
+[📚 全部 1,269 份園內檔案](garden/INDEX.md) · [🏡 繁中內容](garden/README.zh-Hant.md) · [🧰 GitHub 第一課](garden/學習筆記/我的%20GitHub%20學習筆記.md)

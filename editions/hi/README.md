@@ -6,6 +6,8 @@
 
 [🎯 एक सुधार और 100 रिपोर्ट](#try) · [🚆 रेल का उदाहरण आज़माएँ (EN)](../../examples/train/README.md) · [🌱 पहला योगदान (EN)](../../CONTRIBUTING.md)
 
+[🗺️ पूरे बगीचे का नक्शा](garden.md) · [🌱 खाद का ढेर · मसौदे](../../garden/compost/README.md) · [🍯 K-01 · इरादा](../../garden/translations/hi/karma.md#intent) · [💬 #1](https://github.com/Abyss-Voyager/Garden-of-Eden-World/issues/1)
+
 <a id="ring"></a>
 
 <p align="center">

@@ -8,9 +8,15 @@
 
 Phản hồi công khai · Chọn Comment (bình luận) để trả lời trong chủ đề có sẵn. Hãy viết bằng ngôn ngữ của bạn. Bỏ qua thông tin cá nhân và bí mật.
 
+[🗺️ Bản đồ toàn khu vườn](garden.md) · [🍯 K-01 · Ý định](../../garden/translations/vi/karma.md#intent) · [💬 Tham gia thảo luận công khai](https://github.com/Abyss-Voyager/Garden-of-Eden-World/issues/1)
+
 <a id="philosophy"></a>
 
 ## Triết học
+
+[📖 Đọc toàn bộ nhánh · Triết học](../../garden/translations/vi/philosophy.md)
+
+[![Hiệu ứng Lindy · Triết học · Triết học · Đổi góc nhìn · Ống không vỡ. Ai có công? · Ví dụ · Một sự việc, hai câu hỏi · Kết quả · Ống không vỡ. Lý do còn chưa rõ. · So sánh · Cùng áp suất, bỏ bộ bảo vệ thì ống có vỡ không? · Bằng chứng nào khiến bạn đổi ý?](../../garden/translations/vi/assets/p.png)](../../garden/translations/vi/philosophy.md)
 
 Ống nước không vỡ suốt mùa đông. Có thể nhờ lớp bảo vệ, cũng có thể do áp suất thấp. Hiệu ứng Lindy gợi ta xem điều gì bền vững qua thời gian.
 
@@ -22,6 +28,10 @@ Phản hồi công khai · Chọn Comment (bình luận) để trả lời trong
 
 ## Toán học
 
+[📖 Đọc toàn bộ nhánh · Toán học](../../garden/translations/vi/mathematics.md)
+
+[![Chưa xác định · Toán học · Toán học · Đổi một điều kiện · Đổi nguồn nước thì chia 12 quả thế nào? · Ví dụ · Ba trường hợp, mỗi lần 12 quả. · Việc làm · Trồng cây · Dẫn qua ống · Gánh nước · Chỉ dùng ống · 6 · 6 · 0 · Một cách là đủ · 8 · 2 · 2 · Cần cả hai · 4 · 4 · 4 · Vì sao có nguồn nước dự phòng thì người trồng lại được chia nhiều hơn?](../../garden/translations/vi/assets/m.png)](../../garden/translations/vi/mathematics.md)
+
 Để thu 12 quả, cần trồng cây và tưới nước. Giả sử dùng ống hoặc xách nước đều đủ để tưới. Trong sáu thứ tự có thể có, trồng cây hoàn tất điều kiện bốn lần, mỗi cách tưới một lần. Với trọng số bằng nhau, ta được 8, 2 và 2.
 
 ❓ **Nếu chưa bao giờ thử chỉ xách nước, ta còn chắc được những con số nào?**
@@ -31,6 +41,10 @@ Phản hồi công khai · Chọn Comment (bình luận) để trả lời trong
 <a id="economy"></a>
 
 ## Kinh tế
+
+[📖 Đọc toàn bộ nhánh · Kinh tế](../../garden/translations/vi/economy.md)
+
+[![Chưa xác định · Kinh tế · Kinh tế · Theo dấu quả · Phần của người không có thẻ đi đâu? · Ví dụ · Thu hoạch 12 quả. Đã xác nhận người dẫn nước qua ống không có thẻ. · Cá nhân · 8 · Của chung · 4 · Chờ xác minh · 0 · Để quả ở đâu trong lúc kiểm tra thẻ?](../../garden/translations/vi/assets/e.png)](../../garden/translations/vi/economy.md)
 
 Ở ví dụ khác, người có thẻ nhận 8 quả. Nếu xác nhận người còn lại không có thẻ, 4 quả còn lại thuộc về cộng đồng. Nếu danh sách chưa đầy đủ thì tạm giữ 4 quả ấy.
 
@@ -42,6 +56,10 @@ Phản hồi công khai · Chọn Comment (bình luận) để trả lời trong
 
 ## Lương tâm
 
+[📖 Đọc toàn bộ nhánh · Lương tâm](../../garden/translations/vi/conscience.md)
+
+[![Lương tâm · Lương tâm · Lương tâm · Nhân quả · Ghi lại sự việc thế nào? · Ví dụ · Cùng đường ống, cùng áp suất. Chỉ thay đổi bộ bảo vệ. · Không có bộ bảo vệ · Rò mất bốn xô nước. · Có bộ bảo vệ · Không rò nước. · Đổi áp suất thì chênh lệch còn như cũ không?](../../garden/translations/vi/assets/c.png)](../../garden/translations/vi/conscience.md)
+
 Cùng áp suất, ống không có lớp bảo vệ làm rò bốn xô nước. Có lớp bảo vệ thì không rò. Lương tâm là điểm tựa của cán cân giữa trật tự và tự do.
 
 ❓ **Nếu áp suất cũng thay đổi, ta còn có thể quy tác dụng nào cho lớp bảo vệ?**
@@ -52,6 +70,10 @@ Cùng áp suất, ống không có lớp bảo vệ làm rò bốn xô nước. 
 
 ## Tài nguyên
 
+[📖 Đọc toàn bộ nhánh · Tài nguyên](../../garden/translations/vi/resources.md)
+
+[![Tài nguyên · Tài nguyên blockchain · Có giấy chứng nhận thì chắc chắn máy bơm sẽ chạy sao? · Ví dụ · Tài nguyên · Còn 2 giờ dùng máy bơm · Quyền sử dụng · Ai được bật máy bơm? · Kết quả · Mấy vườn đã nhận nước? · Biên nhận cho biết lượng tài nguyên tính toán đã dùng. Điều gì chứng minh có đóng góp?](../../garden/translations/vi/assets/res.png)](../../garden/translations/vi/resources.md)
+
 Phiếu cho phép dùng máy hai giờ. Máy chạy một giờ. Thời gian được phép dùng, thời gian thực dùng và kết quả được ghi riêng.
 
 ❓ **Bản ghi nào cho thấy người mới đã hoàn thành được phép thử từng bị đình trệ?**
@@ -61,6 +83,12 @@ Phiếu cho phép dùng máy hai giờ. Máy chạy một giờ. Thời gian đ�
 <a id="karma"></a>
 
 ## Nghiệp
+
+[📖 Đọc toàn bộ nhánh · Nghiệp](../../garden/translations/vi/karma.md)
+
+[🍯 K-01 · Đổi chỗ hai dòng. Ta biết gì về ý định?](../../garden/translations/vi/karma.md#intent) · [💬 Tham gia thảo luận công khai](https://github.com/Abyss-Voyager/Garden-of-Eden-World/issues/1)
+
+[![① A 4 + B 6 = 10　② A 6 + B 4 = 10](../../garden/compost/inbox/2027-01-01/intent/fruit.png)](../../garden/translations/vi/karma.md#intent)
 
 Một bản sửa bị từ chối rồi được đưa vào phiên bản sau. Ta giữ lại cả hai quyết định và hệ quả của chúng. Nếu chưa biết động cơ thì để trống.
 

@@ -8,9 +8,15 @@
 
 Tanggapan publik · Gunakan Comment (komentar) untuk membalas topik yang ada. Gunakan bahasa Anda. Jangan cantumkan data pribadi atau rahasia.
 
+[🗺️ Peta lengkap taman](garden.md) · [🍯 K-01 · Niat](../../garden/translations/id/karma.md#intent) · [💬 Ikut diskusi terbuka](https://github.com/Abyss-Voyager/Garden-of-Eden-World/issues/1)
+
 <a id="philosophy"></a>
 
 ## Filsafat
+
+[📖 Baca seluruh cabang · Filsafat](../../garden/translations/id/philosophy.md)
+
+[![Efek Lindy · Filsafat · Filsafat · Sudut pandang baru · Pipa tak pecah. Siapa yang berjasa? · Contoh · Satu kejadian, dua pertanyaan · Hasilnya · Pipa tak pecah. Kita belum tahu sebabnya. · Pembanding · Pada tekanan yang sama, apakah pipa akan pecah tanpa pelindung? · Bukti apa yang bisa mengubah pendapatmu?](../../garden/translations/id/assets/p.png)](../../garden/translations/id/philosophy.md)
 
 Pipa bertahan sepanjang musim dingin. Mungkin pelindungnya bekerja, mungkin tekanannya rendah. Efek Lindy mengajak kita mengamati apa yang bertahan seiring waktu.
 
@@ -22,6 +28,10 @@ Pipa bertahan sepanjang musim dingin. Mungkin pelindungnya bekerja, mungkin teka
 
 ## Matematika
 
+[📖 Baca seluruh cabang · Matematika](../../garden/translations/id/mathematics.md)
+
+[![Belum pasti · Matematika · Matematika · Ubah satu syarat · Bagaimana membagi 12 buah jika sumber air berubah? · Contoh · Tiga keadaan, selalu 12 buah. · Tindakan · Menanam · Air lewat pipa · Angkut air · Hanya pipa · 6 · 6 · 0 · Salah satu cukup · 8 · 2 · 2 · Perlu keduanya · 4 · 4 · 4 · Mengapa bagian penanam bertambah saat ada sumber air cadangan?](../../garden/translations/id/assets/m.png)](../../garden/translations/id/mathematics.md)
+
 Untuk memanen 12 buah, kita perlu menanam dan menyiram. Pipa atau ember saja cukup untuk menyiram. Dari enam urutan yang mungkin, menanam melengkapi syarat empat kali dan masing-masing cara menyiram satu kali. Dengan bobot setara, hasilnya 8, 2, dan 2.
 
 ❓ **Apa yang dapat dipastikan jika menyiram hanya dengan ember belum pernah dicoba?**
@@ -31,6 +41,10 @@ Untuk memanen 12 buah, kita perlu menanam dan menyiram. Pipa atau ember saja cuk
 <a id="economy"></a>
 
 ## Ekonomi
+
+[📖 Baca seluruh cabang · Ekonomi](../../garden/translations/id/economy.md)
+
+[![Belum pasti · Ekonomi · Ekonomi · Ikuti buahnya · Ke mana bagian orang tanpa kartu? · Contoh · Panen 12 buah. Penyedia air lewat pipa dipastikan tidak punya kartu. · Pribadi · 8 · Milik bersama · 4 · Menunggu verifikasi · 0 · Di mana bagiannya disimpan saat kartu diperiksa?](../../garden/translations/id/assets/e.png)](../../garden/translations/id/economy.md)
 
 Dalam contoh lain, pemegang kartu mendapat 8 buah. Jika orang kedua dipastikan tidak memiliki kartu, 4 sisanya menjadi milik bersama. Jika daftar belum lengkap, 4 buah itu disisihkan dulu.
 
@@ -42,6 +56,10 @@ Dalam contoh lain, pemegang kartu mendapat 8 buah. Jika orang kedua dipastikan t
 
 ## Hati nurani
 
+[📖 Baca seluruh cabang · Hati nurani](../../garden/translations/id/conscience.md)
+
+[![Hati nurani · Hati nurani · Hati nurani · Sebab dan akibat · Bagaimana mencatat kejadian? · Contoh · Pipa dan tekanan sama. Hanya pelindung yang berubah. · Tanpa pelindung · Empat ember air bocor. · Dengan pelindung · Tak ada air yang bocor. · Apakah selisihnya sama jika tekanan berubah?](../../garden/translations/id/assets/c.png)](../../garden/translations/id/conscience.md)
+
 Pada tekanan yang sama, pipa tanpa pelindung kehilangan empat ember air. Dengan pelindung, air tidak bocor. Hati nurani menjadi titik tumpu antara ketertiban dan kebebasan.
 
 ❓ **Jika tekanan juga berubah, apa yang masih bisa dikaitkan dengan pelindung?**
@@ -52,6 +70,10 @@ Pada tekanan yang sama, pipa tanpa pelindung kehilangan empat ember air. Dengan 
 
 ## Sumber daya
 
+[📖 Baca seluruh cabang · Sumber daya](../../garden/translations/id/resources.md)
+
+[![Sumber daya · Sumber daya blockchain · Apakah sertifikat menjamin pompa bisa menyala? · Contoh · Sumber daya · Sisa waktu pakai 2 jam · Hak akses · Siapa boleh menyalakannya? · Hasil · Berapa kebun yang terairi? · Bukti pemakaian menunjukkan berapa banyak daya komputasi yang dipakai. Apa bukti kontribusinya?](../../garden/translations/id/assets/res.png)](../../garden/translations/id/resources.md)
+
 Kupon memberi hak memakai komputer selama dua jam. Mesin berjalan satu jam. Waktu yang tersedia, waktu terpakai, dan hasil dicatat terpisah.
 
 ❓ **Catatan mana yang menunjukkan bahwa pemula akhirnya dapat menyelesaikan pengujian yang sempat terhambat?**
@@ -61,6 +83,12 @@ Kupon memberi hak memakai komputer selama dua jam. Mesin berjalan satu jam. Wakt
 <a id="karma"></a>
 
 ## Karma
+
+[📖 Baca seluruh cabang · Karma](../../garden/translations/id/karma.md)
+
+[🍯 K-01 · Dua baris bertukar tempat. Apa yang kita tahu tentang niatnya?](../../garden/translations/id/karma.md#intent) · [💬 Ikut diskusi terbuka](https://github.com/Abyss-Voyager/Garden-of-Eden-World/issues/1)
+
+[![① A 4 + B 6 = 10　② A 6 + B 4 = 10](../../garden/compost/inbox/2027-01-01/intent/fruit.png)](../../garden/translations/id/karma.md#intent)
 
 Pengelola menolak perbaikan yang akhirnya dimasukkan dalam versi berikutnya. Kedua keputusan beserta akibatnya tetap tercatat. Motif yang tidak diketahui dibiarkan kosong.
 

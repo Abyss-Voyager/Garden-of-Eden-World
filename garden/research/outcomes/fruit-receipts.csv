@@ -1,0 +1,7 @@
+scenario,delivery,recipient,amount,observed
+InTransit,One,Plant,8,received
+InTransit,Two,Commons,4,unresolved
+AsAgreed,One,Plant,8,received
+AsAgreed,Two,Commons,4,received
+Misrouted,One,Plant,8,received
+Misrouted,Two,Plant,4,received

@@ -1,0 +1,14 @@
+{
+  "nodes": [
+    { "versionKey": { "system": "NPM", "name": "sample-root", "version": "1.0.0" }, "relation": "SELF" },
+    { "versionKey": { "system": "NPM", "name": "left", "version": "1.0.0" }, "relation": "DIRECT" },
+    { "versionKey": { "system": "NPM", "name": "right", "version": "1.0.0" }, "relation": "DIRECT" },
+    { "versionKey": { "system": "NPM", "name": "shared", "version": "1.0.0" }, "relation": "INDIRECT" }
+  ],
+  "edges": [
+    { "fromNode": 0, "toNode": 1 },
+    { "fromNode": 0, "toNode": 2 },
+    { "fromNode": 1, "toNode": 3 },
+    { "fromNode": 2, "toNode": 3 }
+  ]
+}

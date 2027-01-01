@@ -8,6 +8,8 @@
 
 [🎯 إصلاح واحد و100 بلاغ](#try) · [🚆 جرّب مثال القطار (EN)](../../examples/train/README.md) · [🌱 مساهمتك الأولى (EN)](../../CONTRIBUTING.md)
 
+[🗺️ خريطة الحديقة الكاملة](garden.md) · [🌱 السماد · مسودّات](../../garden/compost/README.md) · [🍯 K-01 · النيّة](../../garden/translations/ar/karma.md#intent) · [💬 #1](https://github.com/Abyss-Voyager/Garden-of-Eden-World/issues/1)
+
 <a id="ring"></a>
 
 <p align="center">
