@@ -1,6 +1,6 @@
 # 🗺️ Карта всего сада
 
-[🏡 Русский](README.md) · [🧭 Путеводитель](../../garden/translations/ru/guide.md) · [🌐 15](../../LANGUAGES.md) · [📚 1,286](../../garden/INDEX.md)
+[🏡 Русский](README.md) · [🧭 Путеводитель](../../garden/translations/ru/guide.md) · [🌐 15](../../LANGUAGES.md) · [📚 1,415](../../garden/INDEX.md)
 
 [🌳 Шесть деревьев](../../garden/translations/ru/garden.md) · [❓ Шесть деревьев, шесть открытых вопросов](../../garden/compost/inbox/2026-12-31/questions/ru.md)
 

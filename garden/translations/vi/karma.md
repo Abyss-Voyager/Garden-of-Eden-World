@@ -2,11 +2,31 @@
 
 [Vườn Địa Đàng](README.md) · [Sáu cây](garden.md) · [Sách trắng](preface.md) · [Mọi ngôn ngữ](../README.md)
 
+| Mở ra | Nói về điều gì |
+| --- | --- |
+| 👣 [**Để lại dấu vết**](#record) | Ai làm thì người đó nhận |
+| 🍯 [**Đổi chỗ hai dòng. Ý định là gì?**](#intent) | Mồi nhử thu lại ý định |
+| 🗣️ [**Đi ngược đồng thuận**](#dissent) | Người nói rằng ống sẽ vỡ |
+| 🚩 [**Đội đỏ không hề đăng ký**](#redteam) | Sau đó mới nói “tôi chỉ giúp thôi” |
+| 📒 [**Điều đã hẹn với nhau**](#agreed) | Giữ lời, quên, hoặc để quá lâu |
+
+<sub>Trong khung là lời nói của chính chủ vườn, dịch từ tiếng Trung, kèm giờ Đài Bắc lúc nói. Chỉ bỏ những tiếng đệm và chỗ lặp lại. Đoạn lược bớt được đánh dấu bằng …. “Còn bỏ ngỏ” nghĩa là chưa ai chốt. AI sắp xếp các lá, chủ vườn có thể đổi chỗ.</sub>
+
+---
+
+<a id="record"></a>
+
 ![Nghiệp · Nghiệp · Bản ghi · Hôm đó nhà vua quyết định gì? · Ví dụ · Lời hứa · Tìm ra chỗ rò được 300 · Quyết định · Cắt phần của người chất vấn · Kết quả · Thực nhận 0 · Việc mới có lá mới. Bản ghi này vẫn còn nguyên.](assets/k.png)
 
-**Việc đã làm không thể xóa đi. Điều này đúng với cả người lãnh đạo lẫn người tham gia.**
+**Vết khắc trên cây là dấu nung của linh hồn. Điều này đúng với cả người lãnh đạo lẫn người tham gia.**
 
 Cán cân trên cây Lương tâm giúp mỗi người tự soi mình. Cây Nghiệp ghi lại những gì đã nói, những gì đã làm và ai chịu ảnh hưởng. Khi thấy rõ hệ quả, cộng đồng có thể xem xét những lựa chọn ấy theo lương tâm. Việc làm về sau được ghi vào mục mới. Những quyết định trước đó và hệ quả của chúng vẫn còn nguyên.
+
+> Cái PR này là tôi gửi, nên tôi phải nhận phần nhân quả của nó.　<sub>12-31 13:38</sub>
+>
+> Muốn biết lịch sử thật thì đúng là phải phát minh ra cỗ máy thời gian mới biết lúc đó Hàn Tín nghĩ gì. Nhưng bây giờ mình không cần phát minh cỗ máy thời gian. Mấy chuyện này viết hết trên Git rồi. Chúng ta sẽ dùng mồi nhử để thử xem nhà vua nghĩ gì, vì nhà vua là người hưởng lợi nhiều nhất. Chúng ta tuyệt đối không để nhà vua viết lịch sử.　<sub>12-31 10:48</sub>
+
+<sub>Ghi chú: Hàn Tín là vị tướng đã giúp Lưu Bang giành ngôi và lập nên nhà Hán, cách đây hơn hai nghìn năm.</sub>
 
 <a id="intent"></a>
 
@@ -35,6 +55,17 @@ Cán cân trên cây Lương tâm giúp mỗi người tự soi mình. Cây Nghi
 
 [💬 Tham gia thảo luận công khai · #1](https://github.com/Abyss-Voyager/Garden-of-Eden-World/issues/1) · [🍯 K-01 · EN / 繁中](../../compost/inbox/2027-01-01/intent/README.md)
 
+<details>
+<summary>🍯 Mồi nhử thu lại điều gì?</summary>
+
+> Cái mà mồi nhử thu lại là ý định của con người. Còn nếu AI phạm lỗi thì mình có thể cho AI một biên độ sai sót.　<sub>12-31 13:36</sub>
+>
+> Lúc đầu thì cố gắng đừng để nghiệp khắt khe quá.　<sub>12-31 11:13</sub>
+
+❓ **Còn bỏ ngỏ:** cho AI biên độ sai sót bao nhiêu. Phân biệt những người rơi xuống hố thế nào là chuyện của quyền trượng (01-01 11:39).
+
+</details>
+
 ---
 
 ## Lá 1 · Nhà vua có nhớ thỏa thuận không?
@@ -44,6 +75,10 @@ Cán cân trên cây Lương tâm giúp mỗi người tự soi mình. Cây Nghi
 Nếu chỉ biết một người không được trả công, hãy để ngỏ lý do. Phần mềm có thể đối chiếu quyết định, kết quả nghiệm thu và phần được chia. Phần mềm không thể đọc được suy nghĩ.
 
 [Nhà vua tự kiềm chế](philosophy.md#king)
+
+---
+
+<a id="dissent"></a>
 
 ## Lá 2 · Ý kiến trái chiều
 
@@ -61,6 +96,10 @@ Nếu chỉ biết một người không được trả công, hãy để ngỏ 
 
 ❓ Nếu đa số sai, người lên tiếng phản đối đã bảo vệ ai?
 
+---
+
+<a id="redteam"></a>
+
 ## Lá 3 · Kiểm thử khi chưa đăng ký
 
 ![Nghiệp · Kiểm thử của đội đỏ · Họ nói mình kiểm thử để giúp đỡ. Thực tế đã xảy ra chuyện gì? · Ví dụ · Trước đó · Không đăng ký, không được phép · Hành động · Sửa bản ghi của người khác · Tác động · Phát hiện lỗi, gây thiệt hại · Khi đã thấy hệ quả, cộng đồng có thể đánh giá hành vi đó.](assets/red.png)
@@ -76,6 +115,39 @@ Nếu chỉ biết một người không được trả công, hãy để ngỏ 
 - **Tác động**　Cộng đồng xác nhận lỗi có thật. Một người đóng góp khác thực sự bị mất tên trong phần ghi công và phải mất thời gian để được ghi tên trở lại.
 
 Ghi lại cả việc phát hiện lỗi lẫn thiệt hại do vượt quá giới hạn. Việc khôi phục tên sau này không xóa đi quãng thời gian người đóng góp bị mất tên trong phần ghi công.
+
+<details>
+<summary>🚩 Còn những người có đăng ký thì sao?</summary>
+
+> Bạn muốn thử kiểu hacker mà lại không đăng ký đội đỏ, đợi bị bắt rồi mới nói là tôi đang thử kiểu hacker. Thì cũng vậy thôi.　<sub>12-31 11:36</sub>
+>
+> Đội đỏ kiểm thử thì không tính vào nghiệp.　<sub>12-31 12:59</sub>
+
+</details>
+
+---
+
+<a id="agreed"></a>
+
+## Lá 4 · Điều đã hẹn với nhau. Hết chu kỳ thì xem lại
+
+<p align="center">
+<img width="520" alt="Điều đã hẹn với nhau. Hết chu kỳ thì xem lại · Giữ lời, Gạch đi · Quên, Vẫn bù được · Để quá lâu, Không còn gì để bàn" src="assets/leaf-agreed.png">
+</p>
+
+> Nếu họ làm đúng giao ước thì gạch đi.　<sub>01-01 10:29</sub>
+
+<details>
+<summary>📒 Hai khối. Còn bỏ ngỏ điều gì?</summary>
+
+- **📅 Ngày tính sổ:** Ngày hợp nhất thì ghi vào sổ, đủ chu kỳ mới tính nghiệp. Mỗi người chịu trách nhiệm với PR của mình (01-01 09:24).
+  <br>❓ Còn bỏ ngỏ: vấn đề phát hiện sau khi hợp nhất thì ghi thế nào
+- **⏳ Bù lại và để quá lâu:** Lỡ quên một thời gian ngắn thì vẫn bù được. Để lâu đến mức vòng cỏ không còn nữa, người đời sau mới đến đòi, thì không còn gì để bàn (01-01 10:29).
+  <br>❓ Còn bỏ ngỏ: bao lâu thì coi là quá lâu
+
+</details>
+
+---
 
 <details>
 <summary>🍃 Lá tiếp theo</summary>

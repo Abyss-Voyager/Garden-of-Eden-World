@@ -71,7 +71,7 @@ Weder das Einreichen oder Übernehmen einer Änderung noch die Förderung oder d
 [![Ressourcen · Blockchain-Ressourcen · Reicht ein Zertifikat, um eine Ressource zu nutzen?](assets/go-r.png)](resources.md)
 
 - 🧰 [Ressourcen](water.md) · [Belege für Beiträge und Abhängigkeiten](software.md)
-- 🧾 [👑 Großzügigkeit in der Projektleitung beginnt mit offenen Büchern](ledger.md) · [Kann ein einziger Beleg zeigen, dass zwei Zusagen erfüllt wurden?](receipts.md)
+- 🧾 [🪄 Großzügigkeit in der Projektleitung beginnt mit offenen Büchern](ledger.md) · [Kann ein einziger Beleg zeigen, dass zwei Zusagen erfüllt wurden?](receipts.md)
 - 🔎 [Stimmt die Zahlung und ist der Restbetrag null?](recount.md)
 
 - 📒 [Was haben wir zugesagt?](promise.md)
@@ -101,7 +101,7 @@ Weder das Einreichen oder Übernehmen einer Änderung noch die Förderung oder d
 - 🔗 [Quellen und Grenzen](catalog.md)
 - 💬 [Ändert sich die Antwort mit der Sprache?](sheets.md) · [Wenn sich die Reihenfolge oder der Fragecode ändert](order.md)
 
-[![Karma · Karma · Geschehen ist geschehen · Macht eine gute Tat später das Geschehene ungeschehen?](assets/go-k.png)](karma.md)
+[![Karma · Karma · Die Kerben im Baum sind das Brandmal der Seele · Macht eine gute Tat später das Geschehene ungeschehen?](assets/go-k.png)](karma.md)
 
 - 🔬 [Sind die letzten 30 angekommen?](followup.md)
 

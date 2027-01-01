@@ -24,7 +24,7 @@ Cualquiera debería poder participar solo para probar. Si hoy se queda sin saber
 
 Cuando un proyecto se incorpora al Jardín, quien lo dirige abre un libro contable desde el inicio, gestiona la billetera del proyecto y decide cómo utilizar los fondos a su disposición. **La billetera recibe y envía fondos. El libro contable registra el origen y el destino de cada pago.** Un proyecto puede comenzar sin tener aún un solo patrocinador.
 
-[👑 La generosidad de quien lidera un proyecto empieza por mostrar las cuentas](ledger.md) · [Probar el libro contable en chino tradicional](../../governance/developer-rewards/伊甸園項目帳本.xlsx) · [Borrador original 0.1](../../governance/developer-rewards/archive/v0.1/README.md)
+[🪄 La generosidad de quien lidera un proyecto empieza por mostrar las cuentas](ledger.md) · [Probar el libro contable en chino tradicional](../../governance/developer-rewards/伊甸園項目帳本.xlsx) · [Borrador original 0.1](../../governance/developer-rewards/archive/v0.1/README.md)
 
 ### 🟡 Un ciclo del proyecto
 
@@ -113,7 +113,7 @@ Las pruebas anteriores ayudan al desarrollador a negociar las condiciones. Una d
 | A la hora de la cosecha | Examina por separado las pruebas, el compromiso original y el resultado real. Quien haya quedado fuera puede aportar pruebas y pedir otra revisión. |
 | Después de retirarte | Se puede seguir rastreando el trabajo anterior aunque alguien deje de mantener un proyecto o abra una rama. |
 
-## 👑 Bienes públicos y patrocinio personal destinado a quien dirige el proyecto
+## 🪄 Bienes públicos y patrocinio personal destinado a quien dirige el proyecto
 
 Los **bienes públicos** protegen a quienes participaron de buena fe y no recibieron una parte de la cosecha en esa ronda. Ni siquiera quien dirige el proyecto puede retirar recursos del fondo común. Para recibir una recompensa individual se necesita una tarjeta de identidad intransferible. Si se confirma que una persona que contribuyó no tiene tarjeta, su parte pasa al fondo común.
 

@@ -16,7 +16,7 @@
 
 [![Resources tree. A field guide to blockchain resources. Usable resources, the right to use them and actual outcomes.](assets/go-r.png)](resources.md)
 
-[![Karma tree. What’s done is done. The choices of leaders and participants, and what came of them.](assets/go-k.png)](karma.md)
+[![Karma tree. The marks on the tree are the brand of the soul. The choices of leaders and participants, and what came of them.](assets/go-k.png)](karma.md)
 
 Choose a tree and open a leaf. 🟡 marks an AI proposal or a fictional example. ❓ is left for the community to keep asking.
 

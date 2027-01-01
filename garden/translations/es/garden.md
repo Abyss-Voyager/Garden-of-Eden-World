@@ -21,7 +21,7 @@ Elige un árbol para leer sus hojas.
 | [![Efecto Lindy · Filosofía · Filosofía · Otra mirada · La tubería resistió. ¿De quién es el mérito?](assets/go-p.png)](philosophy.md) | [![Por definir · Matemáticas · Matemáticas · Cambia una condición · Si cambia la forma de regar, ¿cómo repartimos 12 frutos?](assets/go-m.png)](mathematics.md) |
 | --- | --- |
 | [![Por definir · Economía · Economía · Sigue el fruto · ¿Adónde va la parte de quien no tiene tarjeta?](assets/go-e.png)](economy.md) | [![Conciencia · Conciencia · Conciencia · Causa y efecto · ¿Cómo registramos lo ocurrido?](assets/go-c.png)](conscience.md) |
-| [![Recursos · Recursos de la cadena de bloques · ¿Basta un certificado para usar un recurso?](assets/go-r.png)](resources.md) | [![Karma · Karma · Lo hecho, hecho está · ¿Una buena acción borra lo que pasó antes?](assets/go-k.png)](karma.md) |
+| [![Recursos · Recursos de la cadena de bloques · ¿Basta un certificado para usar un recurso?](assets/go-r.png)](resources.md) | [![Karma · Karma · Las muescas del árbol son la marca a fuego del alma · ¿Una buena acción borra lo que pasó antes?](assets/go-k.png)](karma.md) |
 
 ## Resuelve el primer problema
 

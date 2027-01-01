@@ -2,7 +2,67 @@
 
 [Vườn Địa Đàng](README.md) · [Sáu cây](garden.md) · [Sách trắng](preface.md) · [Mọi ngôn ngữ](../README.md)
 
+| Mở ra | Nói về điều gì |
+| --- | --- |
+| 💧 [**Đổi một tài nguyên**](#swap) | Cái gì dùng được, ai được dùng, kết quả ra sao |
+| 🔭 [**Tìm hàng hóa công ở bên ngoài**](#outside) | Mượn cái đã có, rồi góp trả lại |
+| 🔄 [**Bàn giao và bậc thang**](#handover) | Ai tiếp nhận, mở dần ra thế nào |
+| 🗂️ [**Cẩm nang tài nguyên blockchain**](#fieldguide) | Năm loại, có kèm nguồn |
+
+<sub>Trong khung là lời nói của chính chủ vườn, dịch từ tiếng Trung, kèm giờ Đài Bắc lúc nói. Chỉ bỏ những tiếng đệm và chỗ lặp lại. Đoạn lược bớt được đánh dấu bằng …. “Còn bỏ ngỏ” nghĩa là chưa ai chốt. AI sắp xếp các lá, chủ vườn có thể đổi chỗ.</sub>
+
+---
+
+<a id="swap"></a>
+
 ![Tài nguyên · Tài nguyên blockchain · Có giấy chứng nhận thì chắc chắn máy bơm sẽ chạy sao? · Ví dụ · Tài nguyên · Còn 2 giờ dùng máy bơm · Quyền sử dụng · Ai được bật máy bơm? · Kết quả · Mấy vườn đã nhận nước? · Biên nhận cho biết lượng tài nguyên tính toán đã dùng. Điều gì chứng minh có đóng góp?](assets/res.png)
+
+---
+
+<a id="outside"></a>
+
+## Lá 2 · Tìm hàng hóa công ở bên ngoài
+
+> Đi khám phá hàng hóa công trên GitHub, rồi đem góp lại cho mấy cái cây này.　<sub>01-01 10:39</sub>
+
+<details>
+<summary>🔭 Mượn của ai? Bắt đầu từ đâu?</summary>
+
+> Thật ra phần mềm của chúng ta toàn là mượn từ mã nguồn mở.　<sub>01-01 09:05</sub>
+>
+> Thật ra Vườn Địa Đàng mọc lên trên nền tảng cốt lõi của cả GitHub.　<sub>12-31 13:32</sub>
+>
+> Mình gộp các dự án của họ lại, rồi tự mình dùng.　<sub>12-31 16:18</sub>
+>
+> Mình thử bằng coin thử nghiệm, khỏi cần bỏ tiền vào luôn.　<sub>12-31 16:18</sub>
+>
+> Cái gì gần mình nhất thì giải quyết trước.　<sub>12-31 13:22</sub>
+
+❓ **Còn bỏ ngỏ:** vòng đầu tiên nên mượn linh kiện của những ai.
+
+</details>
+
+---
+
+<a id="handover"></a>
+
+## Lá 3 · Bàn giao và bậc thang
+
+> Ý tưởng kim tự tháp hay đấy, có từng bậc như cầu thang. Nhưng bạn không được giới hạn người ta làm gì.　<sub>01-01 09:48</sub>
+
+<details>
+<summary>🔄 Hai khối. Còn bỏ ngỏ điều gì?</summary>
+
+- **🔄 Thay đổi và bàn giao:** Hoàn cảnh đổi thì đổi theo. Đến lúc cần rút thì có người tiếp nhận (01-01 09:32, 09:35).
+  <br>❓ Còn bỏ ngỏ: ai tiếp nhận, bàn giao thế nào
+- **🪜 Bậc thang:** Có từng bậc, mở dần ra. Nhưng không giới hạn ai làm gì, cũng không chọn người theo tiêu chuẩn của xã hội (01-01 09:45, 09:48, 09:50).
+  <br>❓ Còn bỏ ngỏ: bậc thang quản những gì
+
+</details>
+
+---
+
+<a id="fieldguide"></a>
 
 ## Tài nguyên blockchain
 

@@ -4,6 +4,8 @@
 
 🟡 **等園主挑選。** 這是園主 2026-12-31 下午 15:14 到 15:59 通話講的，由 AI 整理。正式內容沒有改。
 
+➡️ **講定的幾件，2027-01-01 已移到[經濟樹](../../../../六棵樹/經濟樹/README.md#leaf3)。** 誰分最多、怎麼分、金庫都還沒定，留在這裡。
+
 ![一顆代幣身上記著什麼，錢怎麼一層層放](pyramid.png)
 
 > **English summary.** Notes from the owner's voice discussion on 31 December, 15:14 to 15:59 Taipei time. Eden exists to step away from the fruit of profit, and the strong serve the community. Each compute token records its resource, tree, pyramid level, contribution and lifeline projects. Money is shared from the top of the pyramid down, starting with grass crowns. Claims can be traced to a soulbound card, and existing contracts are never changed. The vault will be an existing, mature one. AI ideas and open questions are marked. Nothing here has been selected.
@@ -21,10 +23,6 @@
 > 我們希望強者為社群服務，但我們不希望創造任何的君王，不希望創造一個真的皇帝出來。只是說我們的知識只能用這樣的方式去比喻，會比較好理解。
 >
 > 15:58
-
-> 只是為了利益，那就失去了玩的價值了。
->
-> 15:38
 
 > 有榮譽感的 SBT 是不會去幹這種事情的。他不會用信譽去交換，把自己的信譽變得那麼廉價。
 >
@@ -71,8 +69,9 @@
 
 ## 🪪 領錢要認得人
 
-- 🗣️ **園主：** 每筆錢都綁 SBT（15:29）。就算是很有榮譽的草冠盜領，也一樣留下紀錄（15:51）。新的 SBT 沒有價值，連領都沒辦法領（15:51）。
-- 🗣️ **園主：** 要不要加生物辨識，讓本人自己選（15:37）。用自己帶的裝置和 Face ID 最實在，不強迫人把虹膜放上網路（15:39）。
+➡️ 已移到[經濟樹](../../../../六棵樹/經濟樹/README.md#leaf3)。
+
+- 🗣️ **園主：** 生物辨識用自己帶的裝置和 Face ID 最實在（15:39）。
 - 🗣️ **園主：** 本來就不是要放大錢的，幾千塊美元都覺得很多了。偶爾解解題，像打遊戲一樣開心（15:38）。
 
 ## 📜 舊合約寫死，新項目才用新的
@@ -82,7 +81,7 @@
 
 ## 🤝 雇用和里程碑，他們自己談
 
-- 🗣️ **園主：** 拿權杖的人和草冠自己講好，項目成功以後怎麼分。伊甸園只提供機制，不干涉（15:54）。要不要做里程碑獎勵，也由他們自己決定（15:55）。
+➡️ 已移到[經濟樹](../../../../六棵樹/經濟樹/README.md#leaf3)。
 
 ---
 

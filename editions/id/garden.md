@@ -1,6 +1,6 @@
 # 🗺️ Peta lengkap taman
 
-[🏡 Bahasa Indonesia](README.md) · [🧭 Panduan membaca](../../garden/translations/id/guide.md) · [🌐 15](../../LANGUAGES.md) · [📚 1,286](../../garden/INDEX.md)
+[🏡 Bahasa Indonesia](README.md) · [🧭 Panduan membaca](../../garden/translations/id/guide.md) · [🌐 15](../../LANGUAGES.md) · [📚 1,415](../../garden/INDEX.md)
 
 [🌳 Enam pohon](../../garden/translations/id/garden.md) · [❓ Enam pohon, enam pertanyaan terbuka](../../garden/compost/inbox/2026-12-31/questions/id.md)
 

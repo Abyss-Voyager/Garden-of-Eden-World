@@ -2,7 +2,67 @@
 
 [Jardin d’Éden](README.md) · [Six arbres](garden.md) · [Livre blanc](preface.md) · [Toutes les langues](../README.md)
 
+| Ouvrir | De quoi ça parle |
+| --- | --- |
+| 💧 [**Changer une ressource**](#swap) | Ce qui est utilisable, qui peut s’en servir, ce que ça a donné |
+| 🔭 [**Chercher des biens publics ailleurs**](#outside) | Emprunter ce qui existe, puis rendre |
+| 🔄 [**La relève et l’échelle**](#handover) | Qui prend la suite, comment ça s’ouvre |
+| 🗂️ [**Guide des ressources de la blockchain**](#fieldguide) | Cinq familles, avec les sources |
+
+<sub>Les encadrés reprennent les mots mêmes de la personne propriétaire du jardin, traduits du chinois, avec l’heure de Taipei. Seuls les mots de remplissage et les répétitions ont été retirés. Les passages sautés sont signalés par …. « À définir » veut dire que personne n’a encore tranché. L’AI a classé les feuilles, et la personne propriétaire du jardin peut les déplacer.</sub>
+
+---
+
+<a id="swap"></a>
+
 ![Ressources · Ressources de la blockchain · Un certificat suffit-il à faire tourner la pompe ? · Exemple · Ressource · Encore deux heures de pompage · Accès · Qui peut la démarrer ? · Résultat · Combien de vergers ont reçu de l’eau ? · Un reçu indique les ressources de calcul utilisées. Comment prouver la contribution ?](assets/res.png)
+
+---
+
+<a id="outside"></a>
+
+## Feuille 2 · Chercher des biens publics ailleurs
+
+> Explorer les biens publics sur GitHub, puis rapporter quelque chose à ces arbres.　<sub>01-01 10:39</sub>
+
+<details>
+<summary>🔭 Emprunter à qui ? Par où commencer ?</summary>
+
+> Nos logiciels, en fait, on les emprunte tous à l’open source.　<sub>01-01 09:05</sub>
+>
+> Le jardin d’Éden, en fait, pousse sur les fondations de tout GitHub.　<sub>12-31 13:32</sub>
+>
+> On prend leurs projets, on les additionne, et on s’en sert nous-mêmes.　<sub>12-31 16:18</sub>
+>
+> On essaie avec des jetons de test. On n’a même pas besoin de mettre de l’argent.　<sub>12-31 16:18</sub>
+>
+> Régler d’abord ce qui est le plus près de nous.　<sub>12-31 13:22</sub>
+
+❓ **À définir :** à qui emprunter des pièces pour le premier tour.
+
+</details>
+
+---
+
+<a id="handover"></a>
+
+## Feuille 3 · La relève et l’échelle
+
+> La pyramide, c’est une bonne idée, avec des échelons comme sur une échelle. Mais on ne peut pas limiter ce que les gens font.　<sub>01-01 09:48</sub>
+
+<details>
+<summary>🔄 Deux blocs. Que reste-t-il à définir ?</summary>
+
+- **🔄 Changer et passer la main :** Quand les conditions changent, changez avec elles. Quand vient le moment de se retirer, quelqu’un prend la suite (01-01 09:32, 09:35).
+  <br>❓ À définir : qui prend la suite, et comment
+- **🪜 L’échelle :** Il y a des échelons, et les choses s’ouvrent peu à peu. Mais on ne limite personne dans ce qu’il fait, et on ne choisit personne selon les critères de la société (01-01 09:45, 09:48, 09:50).
+  <br>❓ À définir : ce que régit l’échelle
+
+</details>
+
+---
+
+<a id="fieldguide"></a>
 
 ## Ressources de la blockchain
 

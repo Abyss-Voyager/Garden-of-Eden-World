@@ -2,11 +2,31 @@
 
 [Jardin d’Éden](README.md) · [Six arbres](garden.md) · [Livre blanc](preface.md) · [Toutes les langues](../README.md)
 
+| Ouvrir | De quoi ça parle |
+| --- | --- |
+| 👣 [**Laisser une trace**](#record) | Qui l’a fait l’assume |
+| 🍯 [**Deux lignes inversées. Quelle était l’intention ?**](#intent) | Le leurre recueille l’intention |
+| 🗣️ [**Avis contraire**](#dissent) | La personne qui disait que ça éclaterait |
+| 🚩 [**L’équipe rouge qui ne s’est jamais inscrite**](#redteam) | Dire après coup « je voulais aider » |
+| 📒 [**Ce qu’on a convenu**](#agreed) | Tenu, oublié, ou laissé trop longtemps |
+
+<sub>Les encadrés reprennent les mots mêmes de la personne propriétaire du jardin, traduits du chinois, avec l’heure de Taipei. Seuls les mots de remplissage et les répétitions ont été retirés. Les passages sautés sont signalés par …. « À définir » veut dire que personne n’a encore tranché. L’AI a classé les feuilles, et la personne propriétaire du jardin peut les déplacer.</sub>
+
+---
+
+<a id="record"></a>
+
 ![Karma · Karma · Le registre · Qu’a décidé le souverain ce jour-là ? · Exemple · La promesse · 300 pour trouver la fuite · La décision · Part supprimée après une critique · Le résultat · La personne a reçu 0 · À chaque fait nouveau sa feuille. Cette trace demeure.](assets/k.png)
 
-**Ce qui est fait est fait. Cela vaut pour les responsables comme pour les participants.**
+**Les entailles dans l’arbre sont la marque au fer rouge de l’âme. Cela vaut pour les responsables comme pour les participants.**
 
 La balance de l’arbre de la Conscience invite chacun à réfléchir. L’arbre du Karma garde la trace de ce qui a été dit, de ce qui a été fait et des personnes touchées. Une fois les conséquences visibles, la communauté peut examiner ces choix en conscience. Les faits ultérieurs sont consignés à part. Les décisions antérieures et leurs conséquences restent inscrites.
+
+> Cette PR, c’est moi qui l’ai envoyée, donc je dois en assumer les causes et les effets.　<sub>12-31 13:38</sub>
+>
+> Pour connaître la véritable histoire, il faudrait inventer une machine à remonter le temps et demander ce que Han Xin pensait à l’époque. Mais maintenant, on n’a pas besoin d’en inventer une. Tout ça est écrit dans Git. On utilisera des leurres pour tester ce que pense le roi, parce que c’est le roi qui y gagne le plus. On ne laissera jamais le roi écrire l’histoire.　<sub>12-31 10:48</sub>
+
+<sub>Note : Han Xin est le général qui a aidé Liu Bang à conquérir le trône et à fonder la dynastie Han, il y a plus de deux mille ans.</sub>
 
 <a id="intent"></a>
 
@@ -35,6 +55,17 @@ La balance de l’arbre de la Conscience invite chacun à réfléchir. L’arbre
 
 [💬 Participer à la discussion publique · #1](https://github.com/Abyss-Voyager/Garden-of-Eden-World/issues/1) · [🍯 K-01 · EN / 繁中](../../compost/inbox/2027-01-01/intent/README.md)
 
+<details>
+<summary>🍯 Que recueille un leurre ?</summary>
+
+> Ce que le leurre recueille, c’est l’intention humaine. Quand c’est l’AI qui se trompe, on peut laisser à l’AI une marge d’erreur.　<sub>12-31 13:36</sub>
+>
+> Au début, essayez de ne pas rendre le karma trop strict.　<sub>12-31 11:13</sub>
+
+❓ **À définir :** la marge d’erreur de l’AI. Comment faire la différence entre les gens qui tombent dans le trou, c’est l’affaire du sceptre (01-01 11:39).
+
+</details>
+
 ---
 
 ## Feuille 1 · Le souverain se souvient-il de l’accord ?
@@ -44,6 +75,10 @@ La balance de l’arbre de la Conscience invite chacun à réfléchir. L’arbre
 Si l’on sait seulement qu’une personne n’a rien reçu, laissons la cause en suspens. Le logiciel peut comparer les décisions, les tests de réception et les parts attribuées. Il ne peut pas lire dans les pensées.
 
 [La maîtrise de soi du souverain](philosophy.md#king)
+
+---
+
+<a id="dissent"></a>
 
 ## Feuille 2 · Avis contraire
 
@@ -61,6 +96,10 @@ Si l’on sait seulement qu’une personne n’a rien reçu, laissons la cause e
 
 ❓ Si la majorité se trompait, qui a été protégé par la voix discordante ?
 
+---
+
+<a id="redteam"></a>
+
 ## Feuille 3 · Tester sans s’inscrire
 
 ![Karma · Test de l’équipe rouge · « Je faisais un test pour aider. » Que s’est-il passé ? · Exemple · Avant · Ni inscription ni autorisation · Action · Fiche d’autrui modifiée · Impact · Faille trouvée, tort causé · Une fois les conséquences connues, la communauté peut apprécier la conduite de chacun.](assets/red.png)
@@ -76,6 +115,39 @@ La communauté invite une équipe rouge à repérer les risques. Affirmer après
 - **Impact**　La communauté a confirmé la faille. Le nom de la personne qui avait réalisé le travail avait effectivement disparu. Elle a dû consacrer du temps à le faire rétablir.
 
 Consignez à la fois la découverte et le préjudice causé par le dépassement des limites. Rétablir le nom de l’auteur n’efface pas la période où son nom manquait.
+
+<details>
+<summary>🚩 Et ceux qui s’étaient inscrits ?</summary>
+
+> Vous voulez faire un test de hacker, mais vous ne vous inscrivez pas dans l’équipe rouge, et c’est seulement une fois pris que vous dites que vous faisiez un test de hacker. C’est la même chose.　<sub>12-31 11:36</sub>
+>
+> Les tests de l’équipe rouge ne comptent pas dans le karma.　<sub>12-31 12:59</sub>
+
+</details>
+
+---
+
+<a id="agreed"></a>
+
+## Feuille 4 · Ce qu’on a convenu. À revoir quand le cycle se termine
+
+<p align="center">
+<img width="520" alt="Ce qu’on a convenu. À revoir en fin de cycle · Tenu, On raye · Oublié, On peut se rattraper · Trop tardé, Plus rien à discuter" src="assets/leaf-agreed.png">
+</p>
+
+> S’ils tiennent l’accord, on le raye.　<sub>01-01 10:29</sub>
+
+<details>
+<summary>📒 Deux blocs. Que reste-t-il à définir ?</summary>
+
+- **📅 Jour du règlement :** On l’inscrit dans les comptes le jour de la fusion, et on règle le karma quand le cycle est complet. Chaque personne répond de sa propre PR (01-01 09:24).
+  <br>❓ À définir : comment noter un problème découvert seulement après la fusion
+- **⏳ Se rattraper, et trop tarder :** Si vous avez oublié pendant peu de temps, vous pouvez encore vous rattraper. Si vous avez tellement tardé que la couronne d’herbe n’est plus là et que ceux qui viennent après elle le réclament, il n’y a plus rien à discuter (01-01 10:29).
+  <br>❓ À définir : à partir de quand c’est trop long
+
+</details>
+
+---
 
 <details>
 <summary>🍃 Feuille suivante</summary>

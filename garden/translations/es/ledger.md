@@ -1,4 +1,4 @@
-# 👑 La generosidad de quien lidera un proyecto empieza por mostrar las cuentas
+# 🪄 La generosidad de quien lidera un proyecto empieza por mostrar las cuentas
 
 [📚 Guía de lectura](guide.md) · [English](../../governance/developer-rewards/ledger/README.md) · [🌐 15](../README.md)
 
@@ -23,7 +23,7 @@ Un patrocinador envió 600 (L01) y el trabajo de mantenimiento generó ingresos 
 | Destino | Importe | Asiento |
 | --- | ---: | --- |
 | 🍎 Dos personas que identificaron y resolvieron un problema | 30 + 70 | L11, L12 |
-| 👑 Líder del proyecto | 40 | L16 |
+| 🪄 Líder del proyecto | 40 | L16 |
 | 🌳 Fondo común | 120 | L14 |
 | 🛠️ Pruebas para la próxima versión | 50 | L13 |
 | Servicio de pruebas y comisión de pago | 80 + 10 | L07, L09 |

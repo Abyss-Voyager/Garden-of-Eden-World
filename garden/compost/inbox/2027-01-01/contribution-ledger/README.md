@@ -40,4 +40,4 @@
 
 </details>
 
-[📒 翻開 PR 行為帳本](pr-ledger.md) · [原來的哲學樹草稿](../../2026-12-31/idea-blocks/draft.md) · [🌱 回肥料區](../../../README.md)
+[📒 翻開 PR 行為帳本](pr-ledger.md) · [哲學樹](../../../../六棵樹/哲學樹/README.md) · [🌱 回肥料區](../../../README.md)

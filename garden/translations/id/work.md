@@ -24,7 +24,7 @@ Siapa pun seharusnya boleh ikut sekadar untuk mencoba. Jika hari ini menemui jal
 
 Ketika sebuah proyek bergabung dengan Taman Eden, pemimpinnya membuka buku besar saat proyek diluncurkan, mengelola dompet proyek, dan memutuskan penggunaan dana yang berada dalam kewenangannya. **Dompet menerima dan mengirim dana. Buku besar mencatat asal dan tujuan setiap pembayaran.** Proyek bisa dimulai meskipun belum punya satu pun sponsor.
 
-[👑 Kemurahan hati seorang pemimpin dimulai dengan membuka pembukuan](ledger.md) · [Coba buku besar dalam bahasa Tionghoa Tradisional](../../governance/developer-rewards/伊甸園項目帳本.xlsx) · [Draf asli 0.1](../../governance/developer-rewards/archive/v0.1/README.md)
+[🪄 Kemurahan hati seorang pemimpin dimulai dengan membuka pembukuan](ledger.md) · [Coba buku besar dalam bahasa Tionghoa Tradisional](../../governance/developer-rewards/伊甸園項目帳本.xlsx) · [Draf asli 0.1](../../governance/developer-rewards/archive/v0.1/README.md)
 
 ### 🟡 Satu siklus proyek
 
@@ -113,7 +113,7 @@ Bukti dari pekerjaan sebelumnya membantu pengembang merundingkan syarat kerja. S
 | Saat panen | Periksa bukti, komitmen awal, dan hasil sebenarnya secara terpisah. Siapa pun yang terlewat bisa mengajukan bukti dan meminta peninjauan ulang. |
 | Setelah keluar | Pekerjaan terdahulu tetap bisa ditelusuri saat seseorang berhenti memelihara proyek atau membuat cabang baru. |
 
-## 👑 Barang publik dan dukungan sponsor untuk pemimpin proyek secara pribadi
+## 🪄 Barang publik dan dukungan sponsor untuk pemimpin proyek secara pribadi
 
 **Barang publik** melindungi orang yang ikut serta dengan iktikad baik tetapi tidak mendapat bagian pada putaran itu. Bahkan pemimpin proyek pun tidak boleh mengambil apa pun dari aset bersama. Penerima imbalan pribadi harus memiliki kartu identitas yang tidak dapat dipindahtangankan. Jika kontributor dipastikan tidak memiliki kartu, bagiannya masuk ke aset bersama.
 

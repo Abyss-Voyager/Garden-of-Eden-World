@@ -71,7 +71,7 @@ Proposer ou intégrer une modification, recevoir un financement ou arriver à la
 [![Ressources · Ressources de la blockchain · Un certificat suffit-il pour utiliser une ressource ?](assets/go-r.png)](resources.md)
 
 - 🧰 [Ressources](water.md) · [Que peut-on prouver sur les contributions et les dépendances ?](software.md)
-- 🧾 [👑 La générosité d’un responsable commence par la transparence des comptes](ledger.md) · [Un seul reçu peut-il prouver que deux promesses ont été tenues ?](receipts.md)
+- 🧾 [🪄 La générosité d’un responsable commence par la transparence des comptes](ledger.md) · [Un seul reçu peut-il prouver que deux promesses ont été tenues ?](receipts.md)
 - 🔎 [Le versement est-il correct ? Le solde est-il nul ?](recount.md)
 
 - 📒 [Qu’avons-nous promis ?](promise.md)
@@ -101,7 +101,7 @@ Proposer ou intégrer une modification, recevoir un financement ou arriver à la
 - 🔗 [Sources et limites](catalog.md)
 - 💬 [La réponse change-t-elle selon la langue ?](sheets.md) · [Quand l’ordre des questions ou leur code change](order.md)
 
-[![Karma · Karma · Ce qui est fait est fait · Une bonne action efface-t-elle les actes passés ?](assets/go-k.png)](karma.md)
+[![Karma · Karma · Les entailles dans l’arbre sont la marque au fer rouge de l’âme · Une bonne action efface-t-elle les actes passés ?](assets/go-k.png)](karma.md)
 
 - 🔬 [Les 30 derniers sont-ils arrivés ?](followup.md)
 

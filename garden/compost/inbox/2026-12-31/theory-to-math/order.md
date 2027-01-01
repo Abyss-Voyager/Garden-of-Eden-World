@@ -4,7 +4,7 @@
 
 🟡 **排法是 AI 的想法，等園主決定。** 正式內容沒有改。
 
-![六步。先記一張，回頭看，第二個人，假幣，假池子，別人的皇冠。現在站在第一步。](order.png)
+![六步。先記一張，回頭看，第二個人，假幣，假池子，別人的權杖。現在站在第一步。](order.png)
 
 > **English summary.** The owner wants the nearest problem solved first, then play and repair along the way, starting as the first card holder. The suggested order begins with one paper record per solved problem. Fund value waits until a pool exists. Pending the owner's review.
 
@@ -31,7 +31,7 @@
 | 3 | 🤝 第二個人加入 | 有一件成果是兩個人做的，或一件靠著另一件 | 夏普利值（數學樹已經有）· [🫀 生命線](lifeline.md) · [🍴 分家](fork.md) |
 | 4 | 🪙 測試網上發假幣 | 有紀錄過了第 2 步，也定好一件值幾顆 | [🎲 怎麼念都一樣](same.md) |
 | 5 | 💧 開一口假錢的池子 | 有人要放錢進去，還沒放之前 | [💧 基金淨值](nav.md) |
-| 6 | 👑 別人的皇冠也來用 | 第一個不是園主開的項目說要試 | [👑 守約](promise.md) · [🍯 蜜罐](honey.md) |
+| 6 | 🪄 別人的權杖也來用 | 第一個不是園主開的項目說要試 | [🪄 守約](promise.md) · [🍯 蜜罐](honey.md) |
 
 這裡只排到測試網。真錢不在裡面。
 

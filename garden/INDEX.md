@@ -2,9 +2,9 @@
 
 [🌍 World Edition](../README.md) · [🗺️ 伊甸園全圖](../editions/zh-Hant/garden.md) · [🌐 15](../LANGUAGES.md) · [🌱 Compost · 肥料區](compost/README.md)
 
-**1,286 files · 2027-01-01**　Open a section to see its files. The counts include translations, images, data and code. An example with many translations still counts as one example.
+**1,415 files · 2027-01-01**　Open a section to see its files. The counts include translations, images, data and code. An example with many translations still counts as one example.
 
-**1,286 個檔案**　點開一疊，直接看原文、圖檔、試算或程式。這裡按檔案計數，同一個例子譯成多種語言，仍然是一個例子。
+**1,415 個檔案**　點開一疊，直接看原文、圖檔、試算或程式。這裡按檔案計數，同一個例子譯成多種語言，仍然是一個例子。
 
 [🍯 K-01](六棵樹/業力樹/README.md#intent) · [🧱 28 ideas · 思想積木](compost/inbox/2026-12-31/idea-blocks/blocks.md) · [🗓️ 27 rounds · 研究](compost/inbox/2026-12-31/rounds.md) · [📒 PR](compost/inbox/2027-01-01/contribution-ledger/pr-ledger.md) · [🪪 SBT](compost/inbox/2027-01-01/soul-ledger/README.md) · [📑 Source notes · 版本說明](EDITION.md)
 
@@ -13,25 +13,31 @@
 ## Garden · 伊甸園
 
 <details>
-<summary>Entrances and editorial notes · 入口與編輯說明　(5)</summary>
+<summary>Entrances and editorial notes · 入口與編輯說明　(7)</summary>
 
 - [AGENTS.md](AGENTS.md)
 - [CLAUDE.md](CLAUDE.md)
 - [CONTRIBUTING.md](CONTRIBUTING.md)
+- [EDITION.md](EDITION.md)
+- [INDEX.md](INDEX.md)
 - [README.md](README.md)
 - [README.zh-Hant.md](README.zh-Hant.md)
 
 </details>
 
 <details>
-<summary>Six trees · 繁中六棵樹　(25)</summary>
+<summary>Six trees · 繁中六棵樹　(33)</summary>
 
 - [README.md](六棵樹/README.md)
 - [哲學樹/README.md](六棵樹/哲學樹/README.md)
+- [哲學樹/一條命.png](六棵樹/哲學樹/一條命.png)
 - [哲學樹/入口.png](六棵樹/哲學樹/入口.png)
 - [哲學樹/王者的修行.png](六棵樹/哲學樹/王者的修行.png)
 - [哲學樹/第一片葉.png](六棵樹/哲學樹/第一片葉.png)
+- [哲學樹/默會共識.png](六棵樹/哲學樹/默會共識.png)
+- [哲學樹/點出空性.png](六棵樹/哲學樹/點出空性.png)
 - [數學樹/README.md](六棵樹/數學樹/README.md)
+- [數學樹/價值曲線.png](六棵樹/數學樹/價值曲線.png)
 - [數學樹/入口.png](六棵樹/數學樹/入口.png)
 - [數學樹/第一片葉.png](六棵樹/數學樹/第一片葉.png)
 - [業力樹/README.md](六棵樹/業力樹/README.md)
@@ -39,15 +45,19 @@
 - [業力樹/反對共識.png](六棵樹/業力樹/反對共識.png)
 - [業力樹/第一片葉.png](六棵樹/業力樹/第一片葉.png)
 - [業力樹/紅隊測試.png](六棵樹/業力樹/紅隊測試.png)
+- [業力樹/說好的事.png](六棵樹/業力樹/說好的事.png)
 - [經濟樹/README.md](六棵樹/經濟樹/README.md)
 - [經濟樹/入口.png](六棵樹/經濟樹/入口.png)
 - [經濟樹/公共財草案.md](六棵樹/經濟樹/公共財草案.md)
 - [經濟樹/樹蔭練習.md](六棵樹/經濟樹/樹蔭練習.md)
 - [經濟樹/第一片葉.png](六棵樹/經濟樹/第一片葉.png)
+- [經濟樹/這樣就成功了.png](六棵樹/經濟樹/這樣就成功了.png)
 - [良知樹/README.md](六棵樹/良知樹/README.md)
+- [良知樹/先領一張卡.png](六棵樹/良知樹/先領一張卡.png)
 - [良知樹/入口.png](六棵樹/良知樹/入口.png)
 - [良知樹/君主與果實.png](六棵樹/良知樹/君主與果實.png)
 - [良知樹/第一片葉.png](六棵樹/良知樹/第一片葉.png)
+- [良知樹/給人機會.png](六棵樹/良知樹/給人機會.png)
 - [資源樹/README.md](六棵樹/資源樹/README.md)
 - [資源樹/入口.png](六棵樹/資源樹/入口.png)
 - [資源樹/第一片葉.png](六棵樹/資源樹/第一片葉.png)
@@ -294,15 +304,16 @@
 ## 🌱 Compost · 肥料區
 
 <details>
-<summary>Compost · 肥料區索引　(2)</summary>
+<summary>Compost · 肥料區索引　(3)</summary>
 
 - [README.md](compost/README.md)
+- [map.png](compost/map.png)
 - [inbox/README.md](compost/inbox/README.md)
 
 </details>
 
 <details>
-<summary>Round logs, models and drafts · 研究與討論稿　(81)</summary>
+<summary>Round logs, models and drafts · 研究與討論稿　(79)</summary>
 
 - [README.md](compost/inbox/2026-12-31/README.md)
 - [crowns/README.md](compost/inbox/2026-12-31/crowns/README.md)
@@ -317,8 +328,6 @@
 - [growth-rings/rings.png](compost/inbox/2026-12-31/growth-rings/rings.png)
 - [idea-blocks/README.md](compost/inbox/2026-12-31/idea-blocks/README.md)
 - [idea-blocks/blocks.md](compost/inbox/2026-12-31/idea-blocks/blocks.md)
-- [idea-blocks/blocks.png](compost/inbox/2026-12-31/idea-blocks/blocks.png)
-- [idea-blocks/draft.md](compost/inbox/2026-12-31/idea-blocks/draft.md)
 - [inventory.csv](compost/inbox/2026-12-31/inventory.csv)
 - [project-cycle/README.md](compost/inbox/2026-12-31/project-cycle/README.md)
 - [project-cycle/quotes.md](compost/inbox/2026-12-31/project-cycle/quotes.md)
@@ -389,13 +398,15 @@
 </details>
 
 <details>
-<summary>Roles, the ledger, honours and intent · 角色、帳本、榮譽和意圖　(28)</summary>
+<summary>Roles, the ledger, honours and intent · 角色、帳本、榮譽和意圖　(36)</summary>
 
 - [contribution-ledger/README.md](compost/inbox/2027-01-01/contribution-ledger/README.md)
 - [contribution-ledger/economics.md](compost/inbox/2027-01-01/contribution-ledger/economics.md)
 - [contribution-ledger/pr-ledger.md](compost/inbox/2027-01-01/contribution-ledger/pr-ledger.md)
 - [english-edition/README.md](compost/inbox/2027-01-01/english-edition/README.md)
 - [gardeners/README.md](compost/inbox/2027-01-01/gardeners/README.md)
+- [guest-counter/README.md](compost/inbox/2027-01-01/guest-counter/README.md)
+- [guest-counter/door.png](compost/inbox/2027-01-01/guest-counter/door.png)
 - [honours/README.md](compost/inbox/2027-01-01/honours/README.md)
 - [honours/ar.md](compost/inbox/2027-01-01/honours/ar.md)
 - [honours/de.md](compost/inbox/2027-01-01/honours/de.md)
@@ -418,6 +429,12 @@
 - [intent/k01.html](compost/inbox/2027-01-01/intent/k01.html)
 - [settlement-cycle/README.md](compost/inbox/2027-01-01/settlement-cycle/README.md)
 - [soul-ledger/README.md](compost/inbox/2027-01-01/soul-ledger/README.md)
+- [tacit-consensus/README.md](compost/inbox/2027-01-01/tacit-consensus/README.md)
+- [tacit-consensus/quotes.md](compost/inbox/2027-01-01/tacit-consensus/quotes.md)
+- [tacit-consensus/tacit.png](compost/inbox/2027-01-01/tacit-consensus/tacit.png)
+- [thought-maze/README.md](compost/inbox/2027-01-01/thought-maze/README.md)
+- [thought-maze/maze.png](compost/inbox/2027-01-01/thought-maze/maze.png)
+- [thought-maze/quotes.md](compost/inbox/2027-01-01/thought-maze/quotes.md)
 - [world-window/README.md](compost/inbox/2027-01-01/world-window/README.md)
 
 </details>
@@ -432,7 +449,7 @@
 </details>
 
 <details>
-<summary>English　(29)</summary>
+<summary>English　(37)</summary>
 
 - [assets/c.png](translations/en/assets/c.png)
 - [assets/dissent.png](translations/en/assets/dissent.png)
@@ -446,6 +463,14 @@
 - [assets/go-r.png](translations/en/assets/go-r.png)
 - [assets/k.png](translations/en/assets/k.png)
 - [assets/king.png](translations/en/assets/king.png)
+- [assets/leaf-agreed.png](translations/en/assets/leaf-agreed.png)
+- [assets/leaf-card.png](translations/en/assets/leaf-card.png)
+- [assets/leaf-curve.png](translations/en/assets/leaf-curve.png)
+- [assets/leaf-emptiness.png](translations/en/assets/leaf-emptiness.png)
+- [assets/leaf-life.png](translations/en/assets/leaf-life.png)
+- [assets/leaf-room.png](translations/en/assets/leaf-room.png)
+- [assets/leaf-success.png](translations/en/assets/leaf-success.png)
+- [assets/leaf-tacit.png](translations/en/assets/leaf-tacit.png)
 - [assets/m.png](translations/en/assets/m.png)
 - [assets/p.png](translations/en/assets/p.png)
 - [assets/preface.png](translations/en/assets/preface.png)
@@ -482,7 +507,7 @@
 </details>
 
 <details>
-<summary>简体中文　(71)</summary>
+<summary>简体中文　(79)</summary>
 
 - [CONTRIBUTING.md](translations/zh-Hans/CONTRIBUTING.md)
 - [README.md](translations/zh-Hans/README.md)
@@ -499,6 +524,14 @@
 - [assets/go-r.png](translations/zh-Hans/assets/go-r.png)
 - [assets/k.png](translations/zh-Hans/assets/k.png)
 - [assets/king.png](translations/zh-Hans/assets/king.png)
+- [assets/leaf-agreed.png](translations/zh-Hans/assets/leaf-agreed.png)
+- [assets/leaf-card.png](translations/zh-Hans/assets/leaf-card.png)
+- [assets/leaf-curve.png](translations/zh-Hans/assets/leaf-curve.png)
+- [assets/leaf-emptiness.png](translations/zh-Hans/assets/leaf-emptiness.png)
+- [assets/leaf-life.png](translations/zh-Hans/assets/leaf-life.png)
+- [assets/leaf-room.png](translations/zh-Hans/assets/leaf-room.png)
+- [assets/leaf-success.png](translations/zh-Hans/assets/leaf-success.png)
+- [assets/leaf-tacit.png](translations/zh-Hans/assets/leaf-tacit.png)
 - [assets/m.png](translations/zh-Hans/assets/m.png)
 - [assets/p.png](translations/zh-Hans/assets/p.png)
 - [assets/preface.png](translations/zh-Hans/assets/preface.png)
@@ -559,7 +592,7 @@
 </details>
 
 <details>
-<summary>日本語　(71)</summary>
+<summary>日本語　(79)</summary>
 
 - [CONTRIBUTING.md](translations/ja/CONTRIBUTING.md)
 - [README.md](translations/ja/README.md)
@@ -576,6 +609,14 @@
 - [assets/go-r.png](translations/ja/assets/go-r.png)
 - [assets/k.png](translations/ja/assets/k.png)
 - [assets/king.png](translations/ja/assets/king.png)
+- [assets/leaf-agreed.png](translations/ja/assets/leaf-agreed.png)
+- [assets/leaf-card.png](translations/ja/assets/leaf-card.png)
+- [assets/leaf-curve.png](translations/ja/assets/leaf-curve.png)
+- [assets/leaf-emptiness.png](translations/ja/assets/leaf-emptiness.png)
+- [assets/leaf-life.png](translations/ja/assets/leaf-life.png)
+- [assets/leaf-room.png](translations/ja/assets/leaf-room.png)
+- [assets/leaf-success.png](translations/ja/assets/leaf-success.png)
+- [assets/leaf-tacit.png](translations/ja/assets/leaf-tacit.png)
 - [assets/m.png](translations/ja/assets/m.png)
 - [assets/p.png](translations/ja/assets/p.png)
 - [assets/preface.png](translations/ja/assets/preface.png)
@@ -636,7 +677,7 @@
 </details>
 
 <details>
-<summary>한국어　(71)</summary>
+<summary>한국어　(79)</summary>
 
 - [CONTRIBUTING.md](translations/ko/CONTRIBUTING.md)
 - [README.md](translations/ko/README.md)
@@ -653,6 +694,14 @@
 - [assets/go-r.png](translations/ko/assets/go-r.png)
 - [assets/k.png](translations/ko/assets/k.png)
 - [assets/king.png](translations/ko/assets/king.png)
+- [assets/leaf-agreed.png](translations/ko/assets/leaf-agreed.png)
+- [assets/leaf-card.png](translations/ko/assets/leaf-card.png)
+- [assets/leaf-curve.png](translations/ko/assets/leaf-curve.png)
+- [assets/leaf-emptiness.png](translations/ko/assets/leaf-emptiness.png)
+- [assets/leaf-life.png](translations/ko/assets/leaf-life.png)
+- [assets/leaf-room.png](translations/ko/assets/leaf-room.png)
+- [assets/leaf-success.png](translations/ko/assets/leaf-success.png)
+- [assets/leaf-tacit.png](translations/ko/assets/leaf-tacit.png)
 - [assets/m.png](translations/ko/assets/m.png)
 - [assets/p.png](translations/ko/assets/p.png)
 - [assets/preface.png](translations/ko/assets/preface.png)
@@ -713,7 +762,7 @@
 </details>
 
 <details>
-<summary>Español　(71)</summary>
+<summary>Español　(79)</summary>
 
 - [CONTRIBUTING.md](translations/es/CONTRIBUTING.md)
 - [README.md](translations/es/README.md)
@@ -730,6 +779,14 @@
 - [assets/go-r.png](translations/es/assets/go-r.png)
 - [assets/k.png](translations/es/assets/k.png)
 - [assets/king.png](translations/es/assets/king.png)
+- [assets/leaf-agreed.png](translations/es/assets/leaf-agreed.png)
+- [assets/leaf-card.png](translations/es/assets/leaf-card.png)
+- [assets/leaf-curve.png](translations/es/assets/leaf-curve.png)
+- [assets/leaf-emptiness.png](translations/es/assets/leaf-emptiness.png)
+- [assets/leaf-life.png](translations/es/assets/leaf-life.png)
+- [assets/leaf-room.png](translations/es/assets/leaf-room.png)
+- [assets/leaf-success.png](translations/es/assets/leaf-success.png)
+- [assets/leaf-tacit.png](translations/es/assets/leaf-tacit.png)
 - [assets/m.png](translations/es/assets/m.png)
 - [assets/p.png](translations/es/assets/p.png)
 - [assets/preface.png](translations/es/assets/preface.png)
@@ -790,7 +847,7 @@
 </details>
 
 <details>
-<summary>Français　(71)</summary>
+<summary>Français　(79)</summary>
 
 - [CONTRIBUTING.md](translations/fr/CONTRIBUTING.md)
 - [README.md](translations/fr/README.md)
@@ -807,6 +864,14 @@
 - [assets/go-r.png](translations/fr/assets/go-r.png)
 - [assets/k.png](translations/fr/assets/k.png)
 - [assets/king.png](translations/fr/assets/king.png)
+- [assets/leaf-agreed.png](translations/fr/assets/leaf-agreed.png)
+- [assets/leaf-card.png](translations/fr/assets/leaf-card.png)
+- [assets/leaf-curve.png](translations/fr/assets/leaf-curve.png)
+- [assets/leaf-emptiness.png](translations/fr/assets/leaf-emptiness.png)
+- [assets/leaf-life.png](translations/fr/assets/leaf-life.png)
+- [assets/leaf-room.png](translations/fr/assets/leaf-room.png)
+- [assets/leaf-success.png](translations/fr/assets/leaf-success.png)
+- [assets/leaf-tacit.png](translations/fr/assets/leaf-tacit.png)
 - [assets/m.png](translations/fr/assets/m.png)
 - [assets/p.png](translations/fr/assets/p.png)
 - [assets/preface.png](translations/fr/assets/preface.png)
@@ -867,7 +932,7 @@
 </details>
 
 <details>
-<summary>Deutsch　(71)</summary>
+<summary>Deutsch　(79)</summary>
 
 - [CONTRIBUTING.md](translations/de/CONTRIBUTING.md)
 - [README.md](translations/de/README.md)
@@ -884,6 +949,14 @@
 - [assets/go-r.png](translations/de/assets/go-r.png)
 - [assets/k.png](translations/de/assets/k.png)
 - [assets/king.png](translations/de/assets/king.png)
+- [assets/leaf-agreed.png](translations/de/assets/leaf-agreed.png)
+- [assets/leaf-card.png](translations/de/assets/leaf-card.png)
+- [assets/leaf-curve.png](translations/de/assets/leaf-curve.png)
+- [assets/leaf-emptiness.png](translations/de/assets/leaf-emptiness.png)
+- [assets/leaf-life.png](translations/de/assets/leaf-life.png)
+- [assets/leaf-room.png](translations/de/assets/leaf-room.png)
+- [assets/leaf-success.png](translations/de/assets/leaf-success.png)
+- [assets/leaf-tacit.png](translations/de/assets/leaf-tacit.png)
 - [assets/m.png](translations/de/assets/m.png)
 - [assets/p.png](translations/de/assets/p.png)
 - [assets/preface.png](translations/de/assets/preface.png)
@@ -944,7 +1017,7 @@
 </details>
 
 <details>
-<summary>Português　(71)</summary>
+<summary>Português　(79)</summary>
 
 - [CONTRIBUTING.md](translations/pt/CONTRIBUTING.md)
 - [README.md](translations/pt/README.md)
@@ -961,6 +1034,14 @@
 - [assets/go-r.png](translations/pt/assets/go-r.png)
 - [assets/k.png](translations/pt/assets/k.png)
 - [assets/king.png](translations/pt/assets/king.png)
+- [assets/leaf-agreed.png](translations/pt/assets/leaf-agreed.png)
+- [assets/leaf-card.png](translations/pt/assets/leaf-card.png)
+- [assets/leaf-curve.png](translations/pt/assets/leaf-curve.png)
+- [assets/leaf-emptiness.png](translations/pt/assets/leaf-emptiness.png)
+- [assets/leaf-life.png](translations/pt/assets/leaf-life.png)
+- [assets/leaf-room.png](translations/pt/assets/leaf-room.png)
+- [assets/leaf-success.png](translations/pt/assets/leaf-success.png)
+- [assets/leaf-tacit.png](translations/pt/assets/leaf-tacit.png)
 - [assets/m.png](translations/pt/assets/m.png)
 - [assets/p.png](translations/pt/assets/p.png)
 - [assets/preface.png](translations/pt/assets/preface.png)
@@ -1021,7 +1102,7 @@
 </details>
 
 <details>
-<summary>Bahasa Indonesia　(71)</summary>
+<summary>Bahasa Indonesia　(79)</summary>
 
 - [CONTRIBUTING.md](translations/id/CONTRIBUTING.md)
 - [README.md](translations/id/README.md)
@@ -1038,6 +1119,14 @@
 - [assets/go-r.png](translations/id/assets/go-r.png)
 - [assets/k.png](translations/id/assets/k.png)
 - [assets/king.png](translations/id/assets/king.png)
+- [assets/leaf-agreed.png](translations/id/assets/leaf-agreed.png)
+- [assets/leaf-card.png](translations/id/assets/leaf-card.png)
+- [assets/leaf-curve.png](translations/id/assets/leaf-curve.png)
+- [assets/leaf-emptiness.png](translations/id/assets/leaf-emptiness.png)
+- [assets/leaf-life.png](translations/id/assets/leaf-life.png)
+- [assets/leaf-room.png](translations/id/assets/leaf-room.png)
+- [assets/leaf-success.png](translations/id/assets/leaf-success.png)
+- [assets/leaf-tacit.png](translations/id/assets/leaf-tacit.png)
 - [assets/m.png](translations/id/assets/m.png)
 - [assets/p.png](translations/id/assets/p.png)
 - [assets/preface.png](translations/id/assets/preface.png)
@@ -1098,7 +1187,7 @@
 </details>
 
 <details>
-<summary>Tiếng Việt　(71)</summary>
+<summary>Tiếng Việt　(79)</summary>
 
 - [CONTRIBUTING.md](translations/vi/CONTRIBUTING.md)
 - [README.md](translations/vi/README.md)
@@ -1115,6 +1204,14 @@
 - [assets/go-r.png](translations/vi/assets/go-r.png)
 - [assets/k.png](translations/vi/assets/k.png)
 - [assets/king.png](translations/vi/assets/king.png)
+- [assets/leaf-agreed.png](translations/vi/assets/leaf-agreed.png)
+- [assets/leaf-card.png](translations/vi/assets/leaf-card.png)
+- [assets/leaf-curve.png](translations/vi/assets/leaf-curve.png)
+- [assets/leaf-emptiness.png](translations/vi/assets/leaf-emptiness.png)
+- [assets/leaf-life.png](translations/vi/assets/leaf-life.png)
+- [assets/leaf-room.png](translations/vi/assets/leaf-room.png)
+- [assets/leaf-success.png](translations/vi/assets/leaf-success.png)
+- [assets/leaf-tacit.png](translations/vi/assets/leaf-tacit.png)
 - [assets/m.png](translations/vi/assets/m.png)
 - [assets/p.png](translations/vi/assets/p.png)
 - [assets/preface.png](translations/vi/assets/preface.png)
@@ -1175,7 +1272,7 @@
 </details>
 
 <details>
-<summary>ไทย　(71)</summary>
+<summary>ไทย　(79)</summary>
 
 - [CONTRIBUTING.md](translations/th/CONTRIBUTING.md)
 - [README.md](translations/th/README.md)
@@ -1192,6 +1289,14 @@
 - [assets/go-r.png](translations/th/assets/go-r.png)
 - [assets/k.png](translations/th/assets/k.png)
 - [assets/king.png](translations/th/assets/king.png)
+- [assets/leaf-agreed.png](translations/th/assets/leaf-agreed.png)
+- [assets/leaf-card.png](translations/th/assets/leaf-card.png)
+- [assets/leaf-curve.png](translations/th/assets/leaf-curve.png)
+- [assets/leaf-emptiness.png](translations/th/assets/leaf-emptiness.png)
+- [assets/leaf-life.png](translations/th/assets/leaf-life.png)
+- [assets/leaf-room.png](translations/th/assets/leaf-room.png)
+- [assets/leaf-success.png](translations/th/assets/leaf-success.png)
+- [assets/leaf-tacit.png](translations/th/assets/leaf-tacit.png)
 - [assets/m.png](translations/th/assets/m.png)
 - [assets/p.png](translations/th/assets/p.png)
 - [assets/preface.png](translations/th/assets/preface.png)
@@ -1252,7 +1357,7 @@
 </details>
 
 <details>
-<summary>العربية　(71)</summary>
+<summary>العربية　(79)</summary>
 
 - [CONTRIBUTING.md](translations/ar/CONTRIBUTING.md)
 - [README.md](translations/ar/README.md)
@@ -1269,6 +1374,14 @@
 - [assets/go-r.png](translations/ar/assets/go-r.png)
 - [assets/k.png](translations/ar/assets/k.png)
 - [assets/king.png](translations/ar/assets/king.png)
+- [assets/leaf-agreed.png](translations/ar/assets/leaf-agreed.png)
+- [assets/leaf-card.png](translations/ar/assets/leaf-card.png)
+- [assets/leaf-curve.png](translations/ar/assets/leaf-curve.png)
+- [assets/leaf-emptiness.png](translations/ar/assets/leaf-emptiness.png)
+- [assets/leaf-life.png](translations/ar/assets/leaf-life.png)
+- [assets/leaf-room.png](translations/ar/assets/leaf-room.png)
+- [assets/leaf-success.png](translations/ar/assets/leaf-success.png)
+- [assets/leaf-tacit.png](translations/ar/assets/leaf-tacit.png)
 - [assets/m.png](translations/ar/assets/m.png)
 - [assets/p.png](translations/ar/assets/p.png)
 - [assets/preface.png](translations/ar/assets/preface.png)
@@ -1329,7 +1442,7 @@
 </details>
 
 <details>
-<summary>हिन्दी　(71)</summary>
+<summary>हिन्दी　(79)</summary>
 
 - [CONTRIBUTING.md](translations/hi/CONTRIBUTING.md)
 - [README.md](translations/hi/README.md)
@@ -1346,6 +1459,14 @@
 - [assets/go-r.png](translations/hi/assets/go-r.png)
 - [assets/k.png](translations/hi/assets/k.png)
 - [assets/king.png](translations/hi/assets/king.png)
+- [assets/leaf-agreed.png](translations/hi/assets/leaf-agreed.png)
+- [assets/leaf-card.png](translations/hi/assets/leaf-card.png)
+- [assets/leaf-curve.png](translations/hi/assets/leaf-curve.png)
+- [assets/leaf-emptiness.png](translations/hi/assets/leaf-emptiness.png)
+- [assets/leaf-life.png](translations/hi/assets/leaf-life.png)
+- [assets/leaf-room.png](translations/hi/assets/leaf-room.png)
+- [assets/leaf-success.png](translations/hi/assets/leaf-success.png)
+- [assets/leaf-tacit.png](translations/hi/assets/leaf-tacit.png)
 - [assets/m.png](translations/hi/assets/m.png)
 - [assets/p.png](translations/hi/assets/p.png)
 - [assets/preface.png](translations/hi/assets/preface.png)
@@ -1406,7 +1527,7 @@
 </details>
 
 <details>
-<summary>Русский　(71)</summary>
+<summary>Русский　(79)</summary>
 
 - [CONTRIBUTING.md](translations/ru/CONTRIBUTING.md)
 - [README.md](translations/ru/README.md)
@@ -1423,6 +1544,14 @@
 - [assets/go-r.png](translations/ru/assets/go-r.png)
 - [assets/k.png](translations/ru/assets/k.png)
 - [assets/king.png](translations/ru/assets/king.png)
+- [assets/leaf-agreed.png](translations/ru/assets/leaf-agreed.png)
+- [assets/leaf-card.png](translations/ru/assets/leaf-card.png)
+- [assets/leaf-curve.png](translations/ru/assets/leaf-curve.png)
+- [assets/leaf-emptiness.png](translations/ru/assets/leaf-emptiness.png)
+- [assets/leaf-life.png](translations/ru/assets/leaf-life.png)
+- [assets/leaf-room.png](translations/ru/assets/leaf-room.png)
+- [assets/leaf-success.png](translations/ru/assets/leaf-success.png)
+- [assets/leaf-tacit.png](translations/ru/assets/leaf-tacit.png)
 - [assets/m.png](translations/ru/assets/m.png)
 - [assets/p.png](translations/ru/assets/p.png)
 - [assets/preface.png](translations/ru/assets/preface.png)

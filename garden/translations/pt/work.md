@@ -24,7 +24,7 @@ Qualquer pessoa deve poder participar só para experimentar. Se ficar travada ho
 
 Quando um projeto entra no Jardim, o líder abre um livro-razão no lançamento, administra a carteira do projeto e decide como usar os recursos à sua disposição. **A carteira recebe e envia recursos. O livro-razão registra a origem e o destino de cada pagamento.** Um projeto pode começar antes mesmo de ter um patrocinador.
 
-[👑 A generosidade de um líder começa pela transparência nas contas](ledger.md) · [Experimentar o livro-razão em chinês tradicional](../../governance/developer-rewards/伊甸園項目帳本.xlsx) · [Versão original 0.1](../../governance/developer-rewards/archive/v0.1/README.md)
+[🪄 A generosidade de um líder começa pela transparência nas contas](ledger.md) · [Experimentar o livro-razão em chinês tradicional](../../governance/developer-rewards/伊甸園項目帳本.xlsx) · [Versão original 0.1](../../governance/developer-rewards/archive/v0.1/README.md)
 
 ### 🟡 Um ciclo de projeto
 
@@ -113,7 +113,7 @@ As evidências anteriores ajudam o desenvolvedor a negociar condições. Uma dif
 | Na colheita | Examine separadamente as evidências, o compromisso original e o resultado efetivo. Quem ficou de fora pode apresentar evidências e pedir uma nova análise. |
 | Depois de sair | O trabalho anterior continua rastreável quando alguém deixa de manter um projeto ou cria uma ramificação. |
 
-## 👑 Bens públicos e patrocínio pessoal destinado ao líder do projeto
+## 🪄 Bens públicos e patrocínio pessoal destinado ao líder do projeto
 
 Os **bens públicos** protegem quem participou de boa-fé, mas não recebeu uma cota naquela rodada. Nem mesmo o líder do projeto pode retirar recursos do patrimônio comum. Uma recompensa individual exige um cartão de identidade intransferível. Se for confirmado que um colaborador não tem cartão, sua cota vai para o patrimônio comum.
 

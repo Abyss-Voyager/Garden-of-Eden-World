@@ -2,7 +2,67 @@
 
 [Jardim do Éden](README.md) · [Seis árvores](garden.md) · [Livro branco](preface.md) · [Todos os idiomas](../README.md)
 
+| Abrir | Do que se trata |
+| --- | --- |
+| 💧 [**Troque um recurso**](#swap) | O que dá para usar, quem pode usar, no que deu |
+| 🔭 [**Procure bens públicos lá fora**](#outside) | Pegue emprestado o que existe e depois retribua |
+| 🔄 [**A passagem e a escada**](#handover) | Quem assume, como tudo vai se abrindo |
+| 🗂️ [**Guia dos recursos de blockchain**](#fieldguide) | Cinco tipos, com fontes |
+
+<sub>Os quadros trazem as palavras de quem fundou o jardim, traduzidas do chinês, com a hora de Taipei em que foram ditas. Só saíram vícios de linguagem e repetições. Os trechos pulados aparecem como …. “Em aberto” quer dizer que ninguém decidiu ainda. A IA organizou as folhas, e quem fundou o jardim pode mudá-las de lugar.</sub>
+
+---
+
+<a id="swap"></a>
+
 ![Recursos · Recursos de blockchain · Um certificado garante que a bomba funcione? · Exemplo · Recurso · Restam duas horas de uso · Acesso · Quem pode ligar a bomba? · Resultado · A quantos pomares chegou água? · O recibo mostra o uso de recursos de computação. Como comprovar a contribuição?](assets/res.png)
+
+---
+
+<a id="outside"></a>
+
+## Folha 2 · Procure bens públicos lá fora
+
+> Explorar os bens públicos do GitHub e depois trazer algo de volta para estas árvores.　<sub>01-01 10:39</sub>
+
+<details>
+<summary>🔭 Pegar emprestado de quem? Por onde começar?</summary>
+
+> Na verdade, o nosso software é todo emprestado do código aberto.　<sub>01-01 09:05</sub>
+>
+> Na verdade, o Jardim do Éden cresce em cima da base de todo o GitHub.　<sub>12-31 13:32</sub>
+>
+> A gente junta os projetos deles e usa para a gente mesmo.　<sub>12-31 16:18</sub>
+>
+> A gente testa com moedas de teste. Nem precisa pôr dinheiro.　<sub>12-31 16:18</sub>
+>
+> Primeiro se resolve o que está mais perto da gente.　<sub>12-31 13:22</sub>
+
+❓ **Em aberto:** de quem pegar peças emprestadas na primeira rodada.
+
+</details>
+
+---
+
+<a id="handover"></a>
+
+## Folha 3 · A passagem e a escada
+
+> A ideia da pirâmide é boa, tem degraus, como uma escada. Mas você não pode limitar o que a pessoa faz.　<sub>01-01 09:48</sub>
+
+<details>
+<summary>🔄 Dois blocos. O que ainda está em aberto?</summary>
+
+- **🔄 Mudar e passar adiante:** Quando as condições mudam, mude junto. Na hora de sair, alguém assume (01-01 09:32, 09:35).
+  <br>❓ Em aberto: quem assume e como
+- **🪜 A escada:** Há degraus, e tudo vai se abrindo aos poucos. Mas ninguém é limitado no que faz, e ninguém é escolhido pelos padrões da sociedade (01-01 09:45, 09:48, 09:50).
+  <br>❓ Em aberto: o que a escada governa
+
+</details>
+
+---
+
+<a id="fieldguide"></a>
 
 ## Recursos de blockchain
 

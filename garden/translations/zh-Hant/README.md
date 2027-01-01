@@ -18,7 +18,7 @@
 
 [📜 核心智能合約草案](../../社區規則/伊甸園核心智能合約草案.md) · 還有 30 枚沒領，誰能打開盒子？
 
-[🍎 開發者定價與保障草稿](../../governance/developer-rewards/開發者定價與保障草稿.md) · 錢包對得上，功勳者也領足了嗎？ [👑 王者的慈悲 · 示範帳本](../../governance/developer-rewards/ledger/帳本.md)
+[🍎 開發者定價與保障草稿](../../governance/developer-rewards/開發者定價與保障草稿.md) · 錢包對得上，功勳者也領足了嗎？ [🪄 王者的慈悲 · 示範帳本](../../governance/developer-rewards/ledger/帳本.md)
 
 🟡 **成果就是有人做到了什麼、保住了什麼，或弄清楚了什麼，而且別人能查證。**
 

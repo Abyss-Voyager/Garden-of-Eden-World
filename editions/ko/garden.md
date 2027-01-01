@@ -1,6 +1,6 @@
 # 🗺️ 정원 전체 지도
 
-[🏡 한국어](README.md) · [🧭 읽기 안내](../../garden/translations/ko/guide.md) · [🌐 15](../../LANGUAGES.md) · [📚 1,286](../../garden/INDEX.md)
+[🏡 한국어](README.md) · [🧭 읽기 안내](../../garden/translations/ko/guide.md) · [🌐 15](../../LANGUAGES.md) · [📚 1,415](../../garden/INDEX.md)
 
 [🌳 여섯 그루의 나무](../../garden/translations/ko/garden.md) · [❓ 여섯 그루의 나무, 여섯 가지 열린 질문](../../garden/compost/inbox/2026-12-31/questions/ko.md)
 

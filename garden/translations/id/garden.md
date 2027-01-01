@@ -21,7 +21,7 @@ Pilih satu pohon untuk membaca daunnya.
 | [![Efek Lindy · Filsafat · Filsafat · Sudut pandang baru · Pipa tak pecah. Siapa yang berjasa?](assets/go-p.png)](philosophy.md) | [![Belum pasti · Matematika · Matematika · Ubah satu syarat · Bagaimana membagi 12 buah jika sumber air berubah?](assets/go-m.png)](mathematics.md) |
 | --- | --- |
 | [![Belum pasti · Ekonomi · Ekonomi · Ikuti buahnya · Ke mana bagian orang tanpa kartu?](assets/go-e.png)](economy.md) | [![Hati nurani · Hati nurani · Hati nurani · Sebab dan akibat · Bagaimana mencatat kejadian?](assets/go-c.png)](conscience.md) |
-| [![Sumber daya · Sumber daya blockchain · Apakah memegang sertifikat saja cukup untuk bisa memakai sumber daya?](assets/go-r.png)](resources.md) | [![Karma · Karma · Yang sudah terjadi, sudah terjadi · Bisakah kebaikan hari ini menghapus perbuatan terdahulu?](assets/go-k.png)](karma.md) |
+| [![Sumber daya · Sumber daya blockchain · Apakah memegang sertifikat saja cukup untuk bisa memakai sumber daya?](assets/go-r.png)](resources.md) | [![Karma · Karma · Torehan di pohon adalah cap bakar sang jiwa · Bisakah kebaikan hari ini menghapus perbuatan terdahulu?](assets/go-k.png)](karma.md) |
 
 ## Coba soal pertama
 

@@ -22,7 +22,7 @@ Someone can walk in with nothing but “I’d like to try too.” If they don’
 
 When a project joins the Garden, its ruler, the person who owns the project, opens a ledger at launch, manages the project wallet and decides how to use the funds at their disposal. **The wallet receives and sends funds. The ledger records where each payment came from and where it went.** A project can start before it has a single sponsor.
 
-[👑 A ruler’s mercy begins with opening the books](ledger/README.md) · [Try the ledger in Traditional Chinese](伊甸園項目帳本.xlsx) · [Original draft 0.1](archive/v0.1/README.md)
+[🪄 A ruler’s mercy begins with opening the books](ledger/README.md) · [Try the ledger in Traditional Chinese](伊甸園項目帳本.xlsx) · [Original draft 0.1](archive/v0.1/README.md)
 
 ### 🟡 One project cycle
 
@@ -111,7 +111,7 @@ Past evidence helps a developer negotiate terms. A difference of 6 participants 
 | At harvest | See the evidence, the original commitment and the actual outcome separately. Anyone left out can bring evidence and ask for another review. |
 | After leaving | Past work remains traceable when someone stops maintaining a project or starts a branch. |
 
-## 👑 Public goods and personal sponsorship of the ruler
+## 🪄 Public goods and personal sponsorship of the ruler
 
 **Public goods** protect people who took part in good faith but received no share that round. The commons are off limits even to the ruler. A personal reward requires a soulbound identity card. If a contributor is confirmed to have no card, their share goes to the commons.
 

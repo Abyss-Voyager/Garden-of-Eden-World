@@ -1,6 +1,6 @@
 # 🗺️ แผนที่ทั้งสวน
 
-[🏡 ไทย](README.md) · [🧭 คู่มือการอ่าน](../../garden/translations/th/guide.md) · [🌐 15](../../LANGUAGES.md) · [📚 1,286](../../garden/INDEX.md)
+[🏡 ไทย](README.md) · [🧭 คู่มือการอ่าน](../../garden/translations/th/guide.md) · [🌐 15](../../LANGUAGES.md) · [📚 1,415](../../garden/INDEX.md)
 
 [🌳 ต้นไม้หกต้น](../../garden/translations/th/garden.md) · [❓ ต้นไม้หกต้น คำถามปลายเปิดหกข้อ](../../garden/compost/inbox/2026-12-31/questions/th.md)
 

@@ -21,7 +21,7 @@ Choisissez un arbre pour lire ses feuilles.
 | [![Effet Lindy · Philosophie · Philosophie · Changer de regard · Le tuyau a tenu. À qui le mérite ?](assets/go-p.png)](philosophy.md) | [![À définir · Maths · Maths · Changer une condition · Si le mode d’arrosage change, comment partager 12 fruits ?](assets/go-m.png)](mathematics.md) |
 | --- | --- |
 | [![À définir · Économie · Économie · Suivre les fruits · Où va la part de la personne sans carte ?](assets/go-e.png)](economy.md) | [![Conscience · Conscience · Conscience · Causes et effets · Comment consigner les faits ?](assets/go-c.png)](conscience.md) |
-| [![Ressources · Ressources de la blockchain · Un certificat suffit-il pour utiliser une ressource ?](assets/go-r.png)](resources.md) | [![Karma · Karma · Ce qui est fait est fait · Une bonne action efface-t-elle les actes passés ?](assets/go-k.png)](karma.md) |
+| [![Ressources · Ressources de la blockchain · Un certificat suffit-il pour utiliser une ressource ?](assets/go-r.png)](resources.md) | [![Karma · Karma · Les entailles dans l’arbre sont la marque au fer rouge de l’âme · Une bonne action efface-t-elle les actes passés ?](assets/go-k.png)](karma.md) |
 
 ## Essayer le premier exercice
 

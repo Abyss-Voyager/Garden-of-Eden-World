@@ -1,4 +1,4 @@
-# 👑 A ruler’s mercy begins with opening the books
+# 🪄 A ruler’s mercy begins with opening the books
 
 [繁體中文](帳本.md) · [Browse the entries](entries.csv) · [Try the workbook in Traditional Chinese](../伊甸園項目帳本.xlsx) · [Developer rewards draft](../README.md)
 
@@ -19,7 +19,7 @@ A sponsor sent 600 (L01) and maintenance work brought in 400 (L08). A further pl
 | Destination | Amount | Entry |
 | --- | ---: | --- |
 | 🍎 The two people who found the problem and improved the map | 30 + 70 | L11, L12 |
-| 👑 Ruler | 40 | L16 |
+| 🪄 Ruler | 40 | L16 |
 | 🌳 Commons | 120 | L14 |
 | 🛠️ Tests for the next release | 50 | L13 |
 | Testing service and payment fee | 80 + 10 | L07, L09 |

@@ -24,7 +24,7 @@ Du solltest auch mitmachen können, um es einfach mal auszuprobieren. Wenn du he
 
 Tritt ein Projekt dem Garten bei, eröffnet die Projektleitung zum Start ein Kassenbuch, verwaltet die Projekt-Wallet und entscheidet, wie sie die ihr zur Verfügung stehenden Mittel einsetzt. **Über die Wallet gehen Zahlungen ein und aus. Im Kassenbuch steht, woher jede Zahlung kam und wohin sie ging.** Ein Projekt kann schon vor der ersten Förderung beginnen.
 
-[👑 Großzügigkeit in der Projektleitung beginnt mit offenen Büchern](ledger.md) · [Kassenbuch mit traditionellen chinesischen Schriftzeichen ausprobieren](../../governance/developer-rewards/伊甸園項目帳本.xlsx) · [Ursprünglicher Entwurf 0.1](../../governance/developer-rewards/archive/v0.1/README.md)
+[🪄 Großzügigkeit in der Projektleitung beginnt mit offenen Büchern](ledger.md) · [Kassenbuch mit traditionellen chinesischen Schriftzeichen ausprobieren](../../governance/developer-rewards/伊甸園項目帳本.xlsx) · [Ursprünglicher Entwurf 0.1](../../governance/developer-rewards/archive/v0.1/README.md)
 
 ### 🟡 Ein Projektzyklus
 
@@ -113,7 +113,7 @@ Belege aus früheren Runden helfen dir, die Bedingungen für deine Entwicklungsa
 | Bei der Ernte | Sieh dir die Belege, die ursprüngliche Zusage und das tatsächliche Ergebnis getrennt an. Wer übergangen wurde, kann Belege vorlegen und um eine erneute Prüfung bitten. |
 | Nach dem Austritt | Frühere Beiträge bleiben nachvollziehbar, auch wenn jemand ein Projekt nicht mehr betreut oder einen eigenen Entwicklungszweig beginnt. |
 
-## 👑 Öffentliche Güter und persönliche Förderung der Projektleitung
+## 🪄 Öffentliche Güter und persönliche Förderung der Projektleitung
 
 **Öffentliche Güter** schützen Menschen, die in gutem Glauben mitgemacht, in dieser Runde aber keinen Anteil erhalten haben. Auch die Projektleitung darf dem Gemeingut nichts entnehmen. Für eine persönliche Belohnung ist eine nicht übertragbare Identitätskarte erforderlich. Steht fest, dass eine mitwirkende Person keine Karte hat, fließt ihr Anteil ins Gemeingut.
 

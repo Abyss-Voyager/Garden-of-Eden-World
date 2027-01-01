@@ -71,7 +71,7 @@
 [![资源 · 区块链资源图鉴 · 有一张凭证，就一定有资源可以用吗？](assets/go-r.png)](resources.md)
 
 - 🧰 [资源](water.md) · [贡献记录与依赖关系的证据](software.md)
-- 🧾 [👑 王者的慈悲，从摊开账本开始](ledger.md) · [一张收据，可以在两本账都打勾吗？](receipts.md)
+- 🧾 [🪄 王者的慈悲，从摊开账本开始](ledger.md) · [一张收据，可以在两本账都打勾吗？](receipts.md)
 - 🔎 [这笔款付对了吗？余额归零了吗？](recount.md)
 
 - 📒 [我们原先约定了什么？](promise.md)
@@ -101,7 +101,7 @@
 - 🔗 [来源与局限](catalog.md)
 - 💬 [答案会随语言而改变吗？](sheets.md) · [改变题目顺序或代号会怎样？](order.md)
 
-[![业力 · 业力 · 做了，就是做了 · 后来做了好事，当时的事还在吗？](assets/go-k.png)](karma.md)
+[![业力 · 业力 · 树上的刻痕，是灵魂的烙印 · 后来做了好事，当时的事还在吗？](assets/go-k.png)](karma.md)
 
 - 🔬 [最后的 30 到账了吗？](followup.md)
 

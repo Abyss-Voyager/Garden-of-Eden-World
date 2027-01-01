@@ -1,4 +1,4 @@
-# 👑 A generosidade de um líder começa pela transparência nas contas
+# 🪄 A generosidade de um líder começa pela transparência nas contas
 
 [📚 Guia de leitura](guide.md) · [English](../../governance/developer-rewards/ledger/README.md) · [🌐 15](../README.md)
 
@@ -23,7 +23,7 @@ Um patrocinador enviou 600 (L01) e o trabalho de manutenção rendeu 400 (L08). 
 | Destino | Valor | Lançamento |
 | --- | ---: | --- |
 | 🍎 Duas pessoas que identificaram e corrigiram um problema | 30 + 70 | L11, L12 |
-| 👑 Líder do projeto | 40 | L16 |
+| 🪄 Líder do projeto | 40 | L16 |
 | 🌳 Patrimônio comum | 120 | L14 |
 | 🛠️ Testes para a próxima versão | 50 | L13 |
 | Serviço de testes e taxa de pagamento | 80 + 10 | L07, L09 |

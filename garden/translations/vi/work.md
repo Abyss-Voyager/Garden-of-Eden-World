@@ -24,7 +24,7 @@ Ai cũng nên có cơ hội tham gia chỉ để thử sức. Hôm nay gặp kh�
 
 Khi dự án gia nhập Vườn Địa Đàng, người đứng đầu mở sổ cái ngay từ lúc khởi động, quản lý ví dự án và quyết định cách sử dụng các khoản tiền thuộc quyền định đoạt của mình. **Ví nhận và chuyển tiền. Sổ cái ghi từng khoản thanh toán đến từ đâu và được chuyển đi đâu.** Dự án có thể bắt đầu ngay cả khi chưa có nhà tài trợ nào.
 
-[👑 Sự hào phóng của người đứng đầu bắt đầu từ việc công khai sổ sách](ledger.md) · [Dùng thử sổ cái bằng tiếng Trung phồn thể](../../governance/developer-rewards/伊甸園項目帳本.xlsx) · [Dự thảo gốc 0.1](../../governance/developer-rewards/archive/v0.1/README.md)
+[🪄 Sự hào phóng của người đứng đầu bắt đầu từ việc công khai sổ sách](ledger.md) · [Dùng thử sổ cái bằng tiếng Trung phồn thể](../../governance/developer-rewards/伊甸園項目帳本.xlsx) · [Dự thảo gốc 0.1](../../governance/developer-rewards/archive/v0.1/README.md)
 
 ### 🟡 Một chu kỳ dự án
 
@@ -113,7 +113,7 @@ Bằng chứng từ lần trước giúp nhà phát triển thương lượng đ
 | Khi thu hoạch | Xem riêng bằng chứng, cam kết ban đầu và kết quả thực tế. Bất kỳ ai bị bỏ sót đều có thể đưa ra bằng chứng và yêu cầu xem xét lại. |
 | Sau khi rời đi | Vẫn có thể truy lại đóng góp trước đây của một người sau khi họ ngừng bảo trì dự án hoặc tạo một nhánh mới. |
 
-## 👑 Hàng hóa công cộng và khoản tài trợ riêng cho người đứng đầu dự án
+## 🪄 Hàng hóa công cộng và khoản tài trợ riêng cho người đứng đầu dự án
 
 **Hàng hóa công cộng** bảo vệ những người tham gia với thiện chí nhưng không được chia phần trong vòng đó. Ngay cả người đứng đầu dự án cũng không được rút từ quỹ chung. Muốn nhận thưởng cá nhân phải có thẻ định danh không thể chuyển nhượng. Nếu đã xác nhận người đóng góp không có thẻ, phần của họ được chuyển vào quỹ chung.
 

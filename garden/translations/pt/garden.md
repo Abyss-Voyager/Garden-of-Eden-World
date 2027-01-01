@@ -21,7 +21,7 @@ Escolha uma árvore para ler suas folhas.
 | [![Efeito Lindy · Filosofia · Filosofia · Outro olhar · O cano resistiu. De quem é o mérito?](assets/go-p.png)](philosophy.md) | [![Em aberto · Matemática · Matemática · Mude uma condição · Como dividir 12 frutos se a forma de regar mudar?](assets/go-m.png)](mathematics.md) |
 | --- | --- |
 | [![Em aberto · Economia · Economia · Siga os frutos · Para onde vai a parte de quem não tem cartão?](assets/go-e.png)](economy.md) | [![Consciência · Consciência · Consciência · Causa e efeito · Como registrar o que aconteceu?](assets/go-c.png)](conscience.md) |
-| [![Recursos · Recursos de blockchain · Basta ter um certificado para usar um recurso?](assets/go-r.png)](resources.md) | [![Carma · Carma · O que foi feito está feito · Uma boa ação apaga o que aconteceu antes?](assets/go-k.png)](karma.md) |
+| [![Recursos · Recursos de blockchain · Basta ter um certificado para usar um recurso?](assets/go-r.png)](resources.md) | [![Carma · Carma · Os entalhes na árvore são a marca a fogo da alma · Uma boa ação apaga o que aconteceu antes?](assets/go-k.png)](karma.md) |
 
 ## Experimente a primeira questão
 

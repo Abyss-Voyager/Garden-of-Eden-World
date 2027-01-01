@@ -71,7 +71,7 @@
 [![資源樹。區塊鏈資源圖鑑。可用資源、使用權與實際成果。](../../六棵樹/資源樹/入口.png)](../../六棵樹/資源樹/README.md)
 
 - 🧰 [資源](water.md) · [貢獻紀錄與相依關係的證據](software.md)
-- 🧾 [👑 王者的慈悲，從攤開帳本開始](../../governance/developer-rewards/ledger/帳本.md) · [一張收據，可以在兩本帳都打勾嗎？](../../社區規則/一張收據兩本帳.md)
+- 🧾 [🪄 王者的慈悲，從攤開帳本開始](../../governance/developer-rewards/ledger/帳本.md) · [一張收據，可以在兩本帳都打勾嗎？](../../社區規則/一張收據兩本帳.md)
 - 🔎 [這筆有付對，還有沒有欠？](../../research/conditions/重算.md)
 
 - 📒 [當初答應多少？](../../社區規則/當初答應多少.md)
@@ -101,7 +101,7 @@
 - 🔗 [來源與界限](../../research/conditions/sources.md)
 - 💬 [換一種語言讀，答案會變嗎？](../../research/outcomes/replay/languages/README.md#換一種語言讀答案會變嗎) · [把題號遮住再讀](../../research/outcomes/replay/languages/order-plan.md#zh)
 
-[![業力樹。做了就是做了。領袖與參與者的選擇和後果。](../../六棵樹/業力樹/入口.png)](../../六棵樹/業力樹/README.md)
+[![業力樹。樹上的刻痕，是靈魂的烙印。領袖與參與者的選擇和後果。](../../六棵樹/業力樹/入口.png)](../../六棵樹/業力樹/README.md)
 
 - 🔬 [最後 30 到了嗎？](../../research/outcomes/replay/languages/換個位置.md)
 

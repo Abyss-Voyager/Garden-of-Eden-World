@@ -71,7 +71,7 @@ Propor ou incorporar uma alteração, receber patrocínio ou chegar à data de f
 [![Recursos · Recursos de blockchain · Basta ter um certificado para usar um recurso?](assets/go-r.png)](resources.md)
 
 - 🧰 [Recursos](water.md) · [Evidências de contribuições e dependências](software.md)
-- 🧾 [👑 A generosidade de um líder começa pela transparência nas contas](ledger.md) · [Um único recibo pode comprovar o cumprimento de duas promessas?](receipts.md)
+- 🧾 [🪄 A generosidade de um líder começa pela transparência nas contas](ledger.md) · [Um único recibo pode comprovar o cumprimento de duas promessas?](receipts.md)
 - 🔎 [O pagamento está correto? O saldo está zerado?](recount.md)
 
 - 📒 [O que prometemos?](promise.md)
@@ -101,7 +101,7 @@ Propor ou incorporar uma alteração, receber patrocínio ou chegar à data de f
 - 🔗 [Fontes e limites](catalog.md)
 - 💬 [A resposta muda conforme o idioma?](sheets.md) · [Quando muda a ordem das perguntas ou o código de cada uma](order.md)
 
-[![Carma · Carma · O que foi feito está feito · Uma boa ação apaga o que aconteceu antes?](assets/go-k.png)](karma.md)
+[![Carma · Carma · Os entalhes na árvore são a marca a fogo da alma · Uma boa ação apaga o que aconteceu antes?](assets/go-k.png)](karma.md)
 
 - 🔬 [Os últimos 30 chegaram?](followup.md)
 

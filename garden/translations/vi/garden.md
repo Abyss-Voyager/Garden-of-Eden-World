@@ -21,7 +21,7 @@ Chọn một cây để đọc từng chiếc lá.
 | [![Hiệu ứng Lindy · Triết học · Triết học · Đổi góc nhìn · Ống không vỡ. Ai có công?](assets/go-p.png)](philosophy.md) | [![Chưa xác định · Toán học · Toán học · Đổi một điều kiện · Đổi nguồn nước thì chia 12 quả thế nào?](assets/go-m.png)](mathematics.md) |
 | --- | --- |
 | [![Chưa xác định · Kinh tế · Kinh tế · Theo dấu quả · Phần của người không có thẻ đi đâu?](assets/go-e.png)](economy.md) | [![Lương tâm · Lương tâm · Lương tâm · Nhân quả · Ghi lại sự việc thế nào?](assets/go-c.png)](conscience.md) |
-| [![Tài nguyên · Tài nguyên blockchain · Chỉ cần có giấy chứng nhận là dùng được tài nguyên sao?](assets/go-r.png)](resources.md) | [![Nghiệp · Nghiệp · Việc đã làm không thể xóa đi · Việc tốt về sau có xóa được việc đã làm trước đó không?](assets/go-k.png)](karma.md) |
+| [![Tài nguyên · Tài nguyên blockchain · Chỉ cần có giấy chứng nhận là dùng được tài nguyên sao?](assets/go-r.png)](resources.md) | [![Nghiệp · Nghiệp · Vết khắc trên cây là dấu nung của linh hồn · Việc tốt về sau có xóa được việc đã làm trước đó không?](assets/go-k.png)](karma.md) |
 
 ## Thử bài toán đầu tiên
 

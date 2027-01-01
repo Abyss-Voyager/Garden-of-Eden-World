@@ -4,6 +4,8 @@
 
 🟡 **等園主挑選。** 這是園主 2026-12-31 下午 16:01 到 16:24 通話講的，由 AI 整理。正式內容沒有改。
 
+➡️ **講定的幾句，2027-01-01 已移到[哲學樹](../../../../六棵樹/哲學樹/README.md)、[經濟樹](../../../../六棵樹/經濟樹/README.md)、[資源樹](../../../../六棵樹/資源樹/README.md)，** 年輪在[首頁](../../../../README.zh-Hant.md#ring)。其他還是草稿。
+
 ![記帳就是年輪，成熟了才認真算](rings.png)
 
 > **English summary.** Notes from the owner's voice discussion on 31 December, 16:01 to 16:24 Taipei time. Bookkeeping is a tree's growth rings: each ring shows what the tree has lived through, and the serious accounting starts once results have landed. The sceptre keeps its power, while AI makes the value of grass crowns visible. Eden is a bridge that lets people who cannot code talk with those who can, through pictures. The first round uses existing open-source parts and free test coins. Verified facts, AI ideas and open questions are marked. Nothing here has been selected.
@@ -25,10 +27,6 @@
 > 我們不會寫代碼，只是傳達想法。我們只是想要多創造很多中本聰的人，並不是說要去瓜分誰的利益。這沒有利益，就是純粹開源。
 >
 > 16:21
-
-> 我不定規矩，規矩是公式。
->
-> 16:10
 
 > 我只是要玩，我不是要爭誰的錢啊。我自己放一千塊進去，我自己玩得開心啊。
 >
@@ -89,7 +87,7 @@
 - 🗣️ **園主：** 照現在的設計把骨架搭起來，讓開源社區補強不足的地方（16:19）。用現成的 GitHub 套殼，連自己產代碼都不用（16:22）。
 - 🤖 **AI：** 每個項目的授權要照規矩標出處。至少要有一個人真的看得懂這個殼，不然出事沒有人能修。
 
-## 👑 「我有辦法做劉邦嗎？」
+## 🪄 「我有辦法做劉邦嗎？」
 
 園主自己問的（16:21）。
 
@@ -117,7 +115,7 @@
 2. **AI 先算，還是草冠先說？** 兩種順序都講過（16:09、16:17）。
 3. **西方的劉邦是誰？** 園主問了，還沒找（16:04）。
 4. **第一棵先種哪一棵？** 園主問的（16:11）。🤖 AI 的想法是經濟樹。
-5. **正式的業力樹要不要改？** [現在那頁](../../../../六棵樹/業力樹/README.md)寫「做了，就是做了」，好的壞的都記。這通說只記惡果。
+5. **正式的業力樹要不要改？** [現在那頁](../../../../六棵樹/業力樹/README.md)好的壞的都記。這通說只記惡果。
 6. **第一圈要借哪幾家的零件？**
 
 錢誰分最多，這通沒有講，照舊留在[代幣金字塔](../token-pyramid/README.md)的第 1 題。

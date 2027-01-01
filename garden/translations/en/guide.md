@@ -71,7 +71,7 @@ Submitting or merging a change, receiving sponsorship or reaching the settlement
 [![Resources · Blockchain resources · Can you use a resource just because you hold a certificate?](assets/go-r.png)](resources.md)
 
 - 🧰 [Resources](../../trees/resources/README.md) · [Contribution and dependency evidence](../../integrations/README.md)
-- 🧾 [👑 A ruler’s mercy begins with opening the books](../../governance/developer-rewards/ledger/README.md) · [Can one receipt settle two promises?](../../governance/bounties/receipt-check.md)
+- 🧾 [🪄 A ruler’s mercy begins with opening the books](../../governance/developer-rewards/ledger/README.md) · [Can one receipt settle two promises?](../../governance/bounties/receipt-check.md)
 - 🔎 [Is the payment right, and is the balance zero?](../../research/conditions/recount.md)
 
 - 📒 [What did we promise?](../../governance/bounties/promise.md)
@@ -101,7 +101,7 @@ Submitting or merging a change, receiving sponsorship or reaching the settlement
 - 🔗 [Sources and limits](../../research/conditions/sources.md)
 - 💬 [Does the answer change with the language?](../../research/outcomes/replay/languages/README.md) · [When the order or code changes](../../research/outcomes/replay/languages/order-plan.md)
 
-[![Karma · Karma · What’s done is done · Does a later good deed erase an earlier one?](assets/go-k.png)](karma.md)
+[![Karma · Karma · The marks on the tree are the brand of the soul · Does a later good deed erase an earlier one?](assets/go-k.png)](karma.md)
 
 - 🔬 [Did the last 30 arrive?](../../research/outcomes/replay/languages/followup.md)
 

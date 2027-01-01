@@ -1,4 +1,4 @@
-# 👑 Großzügigkeit in der Projektleitung beginnt mit offenen Büchern
+# 🪄 Großzügigkeit in der Projektleitung beginnt mit offenen Büchern
 
 [📚 Leseweg](guide.md) · [English](../../governance/developer-rewards/ledger/README.md) · [🌐 15](../README.md)
 
@@ -23,7 +23,7 @@ Ein Sponsor hat 600 überwiesen (L01), Wartungsarbeiten haben 400 eingebracht (L
 | Verbleib | Betrag | Eintrag |
 | --- | ---: | --- |
 | 🍎 Zwei Personen, die ein Problem gefunden und behoben haben | 30 + 70 | L11, L12 |
-| 👑 Projektleitung | 40 | L16 |
+| 🪄 Projektleitung | 40 | L16 |
 | 🌳 Gemeingut | 120 | L14 |
 | 🛠️ Tests für die nächste Veröffentlichung | 50 | L13 |
 | Testdienst und Zahlungsgebühr | 80 + 10 | L07, L09 |

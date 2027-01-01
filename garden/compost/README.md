@@ -20,21 +20,21 @@ AI drafts, experiments and translations start here. The owner decides which part
 
 | Main line | Blocks |
 | --- | --- |
-| **1. 🪄 People and the sceptre** | 🔁 [Crown and grass crown](inbox/2026-12-31/crowns/README.md) 中<br>📝 [Sceptre and grass crown](inbox/2026-12-31/scepter/README.md) 中<br>📝 [Who should hold the sceptre next?](inbox/2026-12-31/project-cycle/README.md)<br>✅ [Gardener, grass crown, sceptre: the three symbols](inbox/2027-01-01/gardeners/README.md) 中 |
+| **1. 🪄 People and the sceptre** | 🔁 [Sceptre and grass crown, morning notes](inbox/2026-12-31/crowns/README.md) 中<br>✅ [Sceptre and grass crown](inbox/2026-12-31/scepter/README.md) 中<br>📝 [Who should hold the sceptre next?](inbox/2026-12-31/project-cycle/README.md)<br>✅ [Gardener, grass crown, sceptre: the three symbols](inbox/2027-01-01/gardeners/README.md) 中 |
 | **2. 🪵 Records and time** | ✅ [Growth rings](inbox/2026-12-31/growth-rings/README.md) 中<br>✅ [Settlement cycle](inbox/2027-01-01/settlement-cycle/README.md) 中<br>📝 [SBT soul ledger](inbox/2027-01-01/soul-ledger/README.md) 中<br>📝 [Honours on chain, one timestamp per ring](inbox/2027-01-01/honours/README.md) |
-| **3. 🏷️ Labels and PRs** | 📝 [Value labels and the PR ledger](inbox/2027-01-01/contribution-ledger/README.md) 中<br>📝 [Thought maze](inbox/2027-01-01/thought-maze/README.md) 中<br>📝 [Guest counter](inbox/2027-01-01/guest-counter/README.md) 中 |
-| **4. 🪙 Tokens and formulas** | 📝 [Token pyramid](inbox/2026-12-31/token-pyramid/README.md) 中<br>📝 [Theory to math](inbox/2026-12-31/theory-to-math/README.md) 中 |
-| **5. 🍯 Philosophy and practice** | 📝 [Idea blocks](inbox/2026-12-31/idea-blocks/README.md) 中<br>📝 [Tacit consensus](inbox/2027-01-01/tacit-consensus/README.md) 中<br>✅ [Intent sample K-01](inbox/2027-01-01/intent/README.md)<br>📝 [Six trees, six open questions](inbox/2026-12-31/questions/README.md)<br>📝 [The proofreader’s half hour](inbox/2026-12-31/two-trees/README.md)<br>📝 [Verse: looking for the tree planters](inbox/2026-12-31/verse/README.md) 中 |
+| **3. 🏷️ Labels and PRs** | 📝 [Value labels and the PR ledger](inbox/2027-01-01/contribution-ledger/README.md) 中<br>✅ [Thought maze](inbox/2027-01-01/thought-maze/README.md) 中<br>✅ [Guest counter](inbox/2027-01-01/guest-counter/README.md) 中 |
+| **4. 🪙 Tokens and formulas** | ✅ [Token pyramid](inbox/2026-12-31/token-pyramid/README.md) 中<br>📝 [Theory to math](inbox/2026-12-31/theory-to-math/README.md) 中 |
+| **5. 🍯 Philosophy and practice** | ✅ [Idea blocks](inbox/2026-12-31/idea-blocks/README.md) 中<br>✅ [Tacit consensus](inbox/2027-01-01/tacit-consensus/README.md) 中<br>✅ [Intent sample K-01](inbox/2027-01-01/intent/README.md)<br>📝 [Six trees, six open questions](inbox/2026-12-31/questions/README.md)<br>📝 [The proofreader’s half hour](inbox/2026-12-31/two-trees/README.md)<br>📝 [Verse: looking for the tree planters](inbox/2026-12-31/verse/README.md) 中 |
 
-The crown is now called the sceptre, so start with “Sceptre and grass crown”. The five lines are a first sort by AI, and the owner may change them.
+What the owner has settled is now on the [six trees](../translations/en/garden.md). The drafts stay here. The five lines are a first sort by AI, and the owner may change them.
 
 <details>
 <summary>🔎 More pages by topic · 依題目找更多頁</summary>
 
 | Topic · 主題 | Open a page · 點開一頁 |
 | --- | --- |
-| 🌿 Roles · 角色 | [Gardeners · 園丁](inbox/2027-01-01/gardeners/README.md) · [Sceptre · 權杖](inbox/2026-12-31/scepter/README.md) · [Earlier terms · 舊稱](inbox/2026-12-31/crowns/README.md) |
-| 🧱 Ideas · 思想方塊 | [28 blocks · 積木清單](inbox/2026-12-31/idea-blocks/blocks.md) · [Philosophy · 哲學草稿](inbox/2026-12-31/idea-blocks/draft.md) · [Verse · 詞賦](inbox/2026-12-31/verse/README.md) |
+| 🌿 Roles · 角色 | [Gardeners · 園丁](inbox/2027-01-01/gardeners/README.md) · [Sceptre · 權杖](inbox/2026-12-31/scepter/README.md) · [Morning notes · 早上講的](inbox/2026-12-31/crowns/README.md) |
+| 🧱 Ideas · 思想方塊 | [28 blocks · 積木清單](inbox/2026-12-31/idea-blocks/blocks.md) · [Philosophy tree · 哲學樹](../translations/en/philosophy.md) · [繁中](../六棵樹/哲學樹/README.md) · [Verse · 詞賦](inbox/2026-12-31/verse/README.md) |
 | 🌳 Project cycle · 年輪 | [Growth rings · 成長](inbox/2026-12-31/growth-rings/README.md) · [Cycle · 週期](inbox/2026-12-31/project-cycle/README.md) · [Settlement · 結算](inbox/2027-01-01/settlement-cycle/README.md) |
 | 👣 Actions · 行為 | [Labels · 標籤](inbox/2027-01-01/contribution-ledger/README.md) · [PR · 行為帳](inbox/2027-01-01/contribution-ledger/pr-ledger.md) · [Effects · 經濟帳](inbox/2027-01-01/contribution-ledger/economics.md) |
 | 🍯 Intent · 意圖 | [K-01](inbox/2027-01-01/intent/README.md) · [Design · 蜜罐原稿](inbox/2026-12-31/crowns/honeypot.md) · [False alarms · 誤判](inbox/2026-12-31/theory-to-math/honey.md) · [SBT · 靈魂帳](inbox/2027-01-01/soul-ledger/README.md) |

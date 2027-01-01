@@ -2,7 +2,67 @@
 
 [Jardín del Edén](README.md) · [Seis árboles](garden.md) · [Libro blanco](preface.md) · [Todos los idiomas](../README.md)
 
+| Abrir | De qué trata |
+| --- | --- |
+| 💧 [**Cambia un recurso**](#swap) | Qué se puede usar, quién puede usarlo, qué salió de ahí |
+| 🔭 [**Buscar bienes públicos fuera**](#outside) | Toma prestado lo que existe, luego devuelve algo |
+| 🔄 [**El relevo y la escalera**](#handover) | Quién toma el relevo, cómo se va abriendo |
+| 🗂️ [**Guía de recursos de la cadena de bloques**](#fieldguide) | Cinco tipos, con fuentes |
+
+<sub>Los recuadros recogen las palabras de la persona dueña del jardín, traducidas del chino, con la hora de Taipéi en que se dijeron. Solo se quitaron las muletillas y las repeticiones. Las partes omitidas se marcan con …. «Por definir» significa que nadie lo ha decidido aún. La AI ordenó las hojas, y la persona dueña del jardín puede moverlas.</sub>
+
+---
+
+<a id="swap"></a>
+
 ![Recursos · Recursos de la cadena de bloques · ¿Un certificado garantiza que la bomba funcione? · Ejemplo · Recurso · Quedan dos horas de bombeo · Acceso · ¿Quién puede encenderla? · Resultado · ¿A cuántos huertos llegó el agua? · El recibo indica cuánto cómputo se usó. ¿Cómo se demuestra el aporte?](assets/res.png)
+
+---
+
+<a id="outside"></a>
+
+## Hoja 2 · Buscar bienes públicos fuera
+
+> Explorar los bienes públicos de GitHub y luego traer algo de vuelta a estos árboles.　<sub>01-01 10:39</sub>
+
+<details>
+<summary>🔭 ¿A quién le pedimos prestado? ¿Por dónde empezamos?</summary>
+
+> Nuestro software, en realidad, es todo prestado del código abierto.　<sub>01-01 09:05</sub>
+>
+> El Jardín del Edén, en realidad, crece sobre los cimientos de todo GitHub.　<sub>12-31 13:32</sub>
+>
+> Tomamos sus proyectos, los sumamos y los usamos nosotros.　<sub>12-31 16:18</sub>
+>
+> Lo probamos con monedas de prueba. Ni siquiera hace falta poner dinero.　<sub>12-31 16:18</sub>
+>
+> Primero hay que resolver lo que tenemos más cerca.　<sub>12-31 13:22</sub>
+
+❓ **Por definir:** de quién tomar piezas prestadas en la primera ronda.
+
+</details>
+
+---
+
+<a id="handover"></a>
+
+## Hoja 3 · El relevo y la escalera
+
+> La pirámide es una buena idea, con peldaños como una escalera. Pero no puedes limitar lo que hace la gente.　<sub>01-01 09:48</sub>
+
+<details>
+<summary>🔄 Dos bloques. ¿Qué falta por definir?</summary>
+
+- **🔄 Cambiar y pasar el relevo:** Cuando cambian las condiciones, cambia con ellas. Cuando toca retirarse, alguien toma el relevo (01-01 09:32, 09:35).
+  <br>❓ Por definir: quién toma el relevo y cómo
+- **🪜 La escalera:** Hay peldaños, y las cosas se abren poco a poco. Pero a nadie se le limita lo que hace, y a nadie se le elige según los criterios de la sociedad (01-01 09:45, 09:48, 09:50).
+  <br>❓ Por definir: qué regula la escalera
+
+</details>
+
+---
+
+<a id="fieldguide"></a>
 
 ## Recursos de la cadena de bloques
 

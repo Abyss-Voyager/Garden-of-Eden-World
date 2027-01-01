@@ -1,6 +1,6 @@
 # 🗺️ Bản đồ toàn khu vườn
 
-[🏡 Tiếng Việt](README.md) · [🧭 Hướng dẫn đọc](../../garden/translations/vi/guide.md) · [🌐 15](../../LANGUAGES.md) · [📚 1,286](../../garden/INDEX.md)
+[🏡 Tiếng Việt](README.md) · [🧭 Hướng dẫn đọc](../../garden/translations/vi/guide.md) · [🌐 15](../../LANGUAGES.md) · [📚 1,415](../../garden/INDEX.md)
 
 [🌳 Sáu cây](../../garden/translations/vi/garden.md) · [❓ Sáu cây, sáu câu hỏi mở](../../garden/compost/inbox/2026-12-31/questions/vi.md)
 

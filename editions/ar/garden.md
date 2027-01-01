@@ -2,7 +2,7 @@
 
 # 🗺️ خريطة الحديقة الكاملة
 
-[🏡 العربية](README.md) · [🧭 دليل القراءة](../../garden/translations/ar/guide.md) · [🌐 15](../../LANGUAGES.md) · [📚 1,286](../../garden/INDEX.md)
+[🏡 العربية](README.md) · [🧭 دليل القراءة](../../garden/translations/ar/guide.md) · [🌐 15](../../LANGUAGES.md) · [📚 1,415](../../garden/INDEX.md)
 
 [🌳 ست شجرات](../../garden/translations/ar/garden.md) · [❓ ست أشجار وستة أسئلة مفتوحة](../../garden/compost/inbox/2026-12-31/questions/ar.md)
 

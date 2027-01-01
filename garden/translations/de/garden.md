@@ -21,7 +21,7 @@ Wähle einen Baum, um seine Blätter zu lesen.
 | [![Lindy-Effekt · Philosophie · Philosophie · Blick wechseln · Das Rohr hielt. Wem gebührt der Verdienst?](assets/go-p.png)](philosophy.md) | [![Noch offen · Mathematik · Mathematik · Eine Bedingung ändern · Wie teilen wir 12 Früchte, wenn sich die Bewässerung ändert?](assets/go-m.png)](mathematics.md) |
 | --- | --- |
 | [![Noch offen · Wirtschaft · Wirtschaft · Weg der Früchte · Wohin geht der Anteil einer Person ohne Ausweis?](assets/go-e.png)](economy.md) | [![Gewissen · Gewissen · Gewissen · Ursache und Wirkung · Wie halten wir den Ablauf fest?](assets/go-c.png)](conscience.md) |
-| [![Ressourcen · Blockchain-Ressourcen · Reicht ein Zertifikat, um eine Ressource zu nutzen?](assets/go-r.png)](resources.md) | [![Karma · Karma · Geschehen ist geschehen · Macht eine gute Tat später das Geschehene ungeschehen?](assets/go-k.png)](karma.md) |
+| [![Ressourcen · Blockchain-Ressourcen · Reicht ein Zertifikat, um eine Ressource zu nutzen?](assets/go-r.png)](resources.md) | [![Karma · Karma · Die Kerben im Baum sind das Brandmal der Seele · Macht eine gute Tat später das Geschehene ungeschehen?](assets/go-k.png)](karma.md) |
 
 ## Erste Aufgabe ausprobieren
 

@@ -1,6 +1,6 @@
 # 🗺️ Mapa completo do jardim
 
-[🏡 Português](README.md) · [🧭 Guia de leitura](../../garden/translations/pt/guide.md) · [🌐 15](../../LANGUAGES.md) · [📚 1,286](../../garden/INDEX.md)
+[🏡 Português](README.md) · [🧭 Guia de leitura](../../garden/translations/pt/guide.md) · [🌐 15](../../LANGUAGES.md) · [📚 1,415](../../garden/INDEX.md)
 
 [🌳 Seis árvores](../../garden/translations/pt/garden.md) · [❓ Seis árvores, seis perguntas abertas](../../garden/compost/inbox/2026-12-31/questions/pt.md)
 

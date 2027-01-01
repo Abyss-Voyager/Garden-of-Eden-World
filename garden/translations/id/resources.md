@@ -2,7 +2,67 @@
 
 [Taman Eden](README.md) · [Enam pohon](garden.md) · [Buku putih](preface.md) · [Semua bahasa](../README.md)
 
+| Buka | Isinya |
+| --- | --- |
+| 💧 [**Ganti satu sumber daya**](#swap) | Apa yang bisa dipakai, siapa yang boleh, apa hasilnya |
+| 🔭 [**Cari barang publik di luar**](#outside) | Pinjam yang sudah ada, lalu beri balik |
+| 🔄 [**Serah terima dan tangga**](#handover) | Siapa yang melanjutkan, bagaimana dibuka bertahap |
+| 🗂️ [**Panduan sumber daya blockchain**](#fieldguide) | Lima jenis, lengkap dengan sumbernya |
+
+<sub>Isi kotak adalah kata-kata pemilik taman sendiri, diterjemahkan dari bahasa Mandarin, lengkap dengan waktu Taipei saat diucapkan. Yang dibuang hanya kata pengisi dan pengulangan. Bagian yang dilewati ditandai …. “Belum pasti” artinya belum ada yang memutuskan. AI yang menyusun daun-daun ini, dan pemilik taman boleh memindahkannya.</sub>
+
+---
+
+<a id="swap"></a>
+
 ![Sumber daya · Sumber daya blockchain · Apakah sertifikat menjamin pompa bisa menyala? · Contoh · Sumber daya · Sisa waktu pakai 2 jam · Hak akses · Siapa boleh menyalakannya? · Hasil · Berapa kebun yang terairi? · Bukti pemakaian menunjukkan berapa banyak daya komputasi yang dipakai. Apa bukti kontribusinya?](assets/res.png)
+
+---
+
+<a id="outside"></a>
+
+## Daun 2 · Cari barang publik di luar
+
+> Jelajahi barang publik di GitHub, lalu bawa balik sesuatu ke pohon-pohon ini.　<sub>01-01 10:39</sub>
+
+<details>
+<summary>🔭 Pinjam dari siapa? Mulai dari mana?</summary>
+
+> Sebenarnya perangkat lunak kita semuanya pinjam dari sumber terbuka.　<sub>01-01 09:05</sub>
+>
+> Sebenarnya Taman Eden itu tumbuh di atas fondasi inti seluruh GitHub.　<sub>12-31 13:32</sub>
+>
+> Kita gabungkan proyek-proyek mereka, lalu kita pakai sendiri.　<sub>12-31 16:18</sub>
+>
+> Kita coba pakai koin uji. Uangnya tidak perlu dimasukkan sama sekali.　<sub>12-31 16:18</sub>
+>
+> Yang paling dekat dengan kita, itu dulu yang diselesaikan.　<sub>12-31 13:22</sub>
+
+❓ **Belum pasti:** komponen milik siapa yang dipinjam di putaran pertama.
+
+</details>
+
+---
+
+<a id="handover"></a>
+
+## Daun 3 · Serah terima dan tangga
+
+> Gagasan piramida itu bagus, ada undakannya seperti tangga. Tapi kamu tidak boleh membatasi orang mau melakukan apa.　<sub>01-01 09:48</sub>
+
+<details>
+<summary>🔄 Dua balok. Apa yang belum pasti?</summary>
+
+- **🔄 Berubah dan serah terima:** Kalau keadaan berubah, ikut berubah. Kalau sudah waktunya mundur, ada yang melanjutkan (01-01 09:32, 09:35).
+  <br>❓ Belum pasti: siapa yang melanjutkan, dan bagaimana serah terimanya
+- **🪜 Tangga:** Ada undakannya, dan dibuka pelan-pelan. Tapi tak ada yang dibatasi mau melakukan apa, dan tak ada yang dipilih dengan standar masyarakat (01-01 09:45, 09:48, 09:50).
+  <br>❓ Belum pasti: apa yang diatur oleh tangga itu
+
+</details>
+
+---
+
+<a id="fieldguide"></a>
 
 ## Sumber daya blockchain
 

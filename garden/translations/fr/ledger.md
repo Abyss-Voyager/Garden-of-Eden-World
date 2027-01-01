@@ -1,4 +1,4 @@
-# 👑 La générosité d’un responsable commence par la transparence des comptes
+# 🪄 La générosité d’un responsable commence par la transparence des comptes
 
 [📚 Guide de lecture](guide.md) · [English](../../governance/developer-rewards/ledger/README.md) · [🌐 15](../README.md)
 
@@ -23,7 +23,7 @@ Un sponsor a versé 600 (L01) et des travaux de maintenance ont rapporté 400 (L
 | Destination | Montant | Écriture |
 | --- | ---: | --- |
 | 🍎 Deux personnes qui ont identifié et corrigé un problème | 30 + 70 | L11, L12 |
-| 👑 Responsable du projet | 40 | L16 |
+| 🪄 Responsable du projet | 40 | L16 |
 | 🌳 Communs | 120 | L14 |
 | 🛠️ Tests pour la prochaine version | 50 | L13 |
 | Service de test et frais de paiement | 80 + 10 | L07, L09 |

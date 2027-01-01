@@ -71,7 +71,7 @@ Mengajukan atau menggabungkan perubahan, menerima sponsor, atau tiba di hari pen
 [![Sumber daya · Sumber daya blockchain · Apakah memegang sertifikat saja cukup untuk bisa memakai sumber daya?](assets/go-r.png)](resources.md)
 
 - 🧰 [Sumber daya](water.md) · [Bukti kontribusi dan dependensi perangkat lunak](software.md)
-- 🧾 [👑 Kemurahan hati seorang pemimpin dimulai dengan membuka pembukuan](ledger.md) · [Bisakah satu bukti penerimaan melunasi dua janji pembayaran?](receipts.md)
+- 🧾 [🪄 Kemurahan hati seorang pemimpin dimulai dengan membuka pembukuan](ledger.md) · [Bisakah satu bukti penerimaan melunasi dua janji pembayaran?](receipts.md)
 - 🔎 [Apakah pembayarannya sudah benar? Apakah sisanya nol?](recount.md)
 
 - 📒 [Apa yang kita janjikan?](promise.md)
@@ -101,7 +101,7 @@ Mengajukan atau menggabungkan perubahan, menerima sponsor, atau tiba di hari pen
 - 🔗 [Sumber dan batasan](catalog.md)
 - 💬 [Apakah jawabannya berubah jika bahasanya berbeda?](sheets.md) · [Ketika urutan atau kode soal berubah](order.md)
 
-[![Karma · Karma · Yang sudah terjadi, sudah terjadi · Bisakah kebaikan hari ini menghapus perbuatan terdahulu?](assets/go-k.png)](karma.md)
+[![Karma · Karma · Torehan di pohon adalah cap bakar sang jiwa · Bisakah kebaikan hari ini menghapus perbuatan terdahulu?](assets/go-k.png)](karma.md)
 
 - 🔬 [Apakah sisa 30 sudah sampai?](followup.md)
 

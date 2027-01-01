@@ -71,7 +71,7 @@ Proponer o integrar un cambio, recibir patrocinio o llegar al cierre nunca activ
 [![Recursos · Recursos de la cadena de bloques · ¿Basta un certificado para usar un recurso?](assets/go-r.png)](resources.md)
 
 - 🧰 [Recursos](water.md) · [Pruebas sobre contribuciones y dependencias](software.md)
-- 🧾 [👑 La generosidad de quien lidera un proyecto empieza por mostrar las cuentas](ledger.md) · [¿Puede un solo comprobante dar por cumplidas dos promesas de pago?](receipts.md)
+- 🧾 [🪄 La generosidad de quien lidera un proyecto empieza por mostrar las cuentas](ledger.md) · [¿Puede un solo comprobante dar por cumplidas dos promesas de pago?](receipts.md)
 - 🔎 [¿El pago es correcto y el saldo es cero?](recount.md)
 
 - 📒 [¿Qué prometimos?](promise.md)
@@ -101,7 +101,7 @@ Proponer o integrar un cambio, recibir patrocinio o llegar al cierre nunca activ
 - 🔗 [Fuentes y límites](catalog.md)
 - 💬 [¿Cambia la respuesta con el idioma?](sheets.md) · [Cuando cambia el orden de las preguntas o el código](order.md)
 
-[![Karma · Karma · Lo hecho, hecho está · ¿Una buena acción borra lo que pasó antes?](assets/go-k.png)](karma.md)
+[![Karma · Karma · Las muescas del árbol son la marca a fuego del alma · ¿Una buena acción borra lo que pasó antes?](assets/go-k.png)](karma.md)
 
 - 🔬 [¿Llegaron los últimos 30?](followup.md)
 

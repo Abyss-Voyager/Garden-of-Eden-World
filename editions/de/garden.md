@@ -1,6 +1,6 @@
 # 🗺️ Gesamtkarte des Gartens
 
-[🏡 Deutsch](README.md) · [🧭 Leseweg](../../garden/translations/de/guide.md) · [🌐 15](../../LANGUAGES.md) · [📚 1,286](../../garden/INDEX.md)
+[🏡 Deutsch](README.md) · [🧭 Leseweg](../../garden/translations/de/guide.md) · [🌐 15](../../LANGUAGES.md) · [📚 1,415](../../garden/INDEX.md)
 
 [🌳 Sechs Bäume](../../garden/translations/de/garden.md) · [❓ Sechs Bäume, sechs offene Fragen](../../garden/compost/inbox/2026-12-31/questions/de.md)
 

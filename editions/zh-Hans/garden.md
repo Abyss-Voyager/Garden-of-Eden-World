@@ -1,6 +1,6 @@
 # 🗺️ 伊甸园全图
 
-[🏡 简体中文](README.md) · [🧭 伊甸园导览](../../garden/translations/zh-Hans/guide.md) · [🌐 15](../../LANGUAGES.md) · [📚 1,286](../../garden/INDEX.md)
+[🏡 简体中文](README.md) · [🧭 伊甸园导览](../../garden/translations/zh-Hans/guide.md) · [🌐 15](../../LANGUAGES.md) · [📚 1,415](../../garden/INDEX.md)
 
 [🌳 六棵树](../../garden/translations/zh-Hans/garden.md) · [❓ 六棵树，六个开放问题](../../garden/compost/inbox/2026-12-31/questions/zh-Hans.md)
 

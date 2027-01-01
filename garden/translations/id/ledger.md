@@ -1,4 +1,4 @@
-# 👑 Kemurahan hati seorang pemimpin dimulai dengan membuka pembukuan
+# 🪄 Kemurahan hati seorang pemimpin dimulai dengan membuka pembukuan
 
 [📚 Panduan membaca](guide.md) · [English](../../governance/developer-rewards/ledger/README.md) · [🌐 15](../README.md)
 
@@ -23,7 +23,7 @@ Seorang sponsor mengirim 600 (L01) dan pekerjaan pemeliharaan menghasilkan 400 (
 | Tujuan | Jumlah | Entri |
 | --- | ---: | --- |
 | 🍎 Dua orang yang menemukan dan mengatasi masalah | 30 + 70 | L11, L12 |
-| 👑 Pemimpin proyek | 40 | L16 |
+| 🪄 Pemimpin proyek | 40 | L16 |
 | 🌳 Aset bersama | 120 | L14 |
 | 🛠️ Pengujian untuk rilis berikutnya | 50 | L13 |
 | Layanan pengujian dan biaya pemrosesan pembayaran | 80 + 10 | L07, L09 |

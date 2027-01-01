@@ -1,6 +1,6 @@
 # 🗺️ 園の全体図
 
-[🏡 日本語](README.md) · [🧭 読み方ガイド](../../garden/translations/ja/guide.md) · [🌐 15](../../LANGUAGES.md) · [📚 1,286](../../garden/INDEX.md)
+[🏡 日本語](README.md) · [🧭 読み方ガイド](../../garden/translations/ja/guide.md) · [🌐 15](../../LANGUAGES.md) · [📚 1,415](../../garden/INDEX.md)
 
 [🌳 六本の木](../../garden/translations/ja/garden.md) · [❓ 六本の木、六つの問い](../../garden/compost/inbox/2026-12-31/questions/ja.md)
 

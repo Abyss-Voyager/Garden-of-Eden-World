@@ -6,9 +6,9 @@
 
 | Batch · 批次 | Focus · 先看 | Owner review · 園主篩選 |
 | --- | --- | --- |
-| [2027-01-01](2027-01-01/thought-maze/README.md) | [思想迷宮](2027-01-01/thought-maze/README.md) | 📝 園主的草稿 · 等待處理 |
-| [2027-01-01](2027-01-01/guest-counter/README.md) | [客人計數器](2027-01-01/guest-counter/README.md) | 📝 園主的草稿 · 等待處理 |
-| [2027-01-01](2027-01-01/tacit-consensus/README.md) | [默會共識](2027-01-01/tacit-consensus/README.md) · [第二段](2027-01-01/tacit-consensus/part-2.md) | 📝 園主的草稿 · 等待處理 |
+| [2027-01-01](2027-01-01/thought-maze/README.md) | [思想迷宮](2027-01-01/thought-maze/README.md) | ✅ 講定的幾句已移到六棵樹 · 其他還是草稿 |
+| [2027-01-01](2027-01-01/guest-counter/README.md) | [客人計數器](2027-01-01/guest-counter/README.md) | ✅ 謝謝客人已移到[良知樹](../../六棵樹/良知樹/README.md#leaf5) · 其他還是草稿 |
+| [2027-01-01](2027-01-01/tacit-consensus/README.md) | [默會共識還沒定的](2027-01-01/tacit-consensus/README.md) · 白皮書章節候選 | ✅ 哲學的部分已移到[哲學樹](../../六棵樹/哲學樹/README.md#root) · 其他還是草稿 |
 | [2027-01-01](2027-01-01/world-window/README.md) | 園丁、草冠、權杖，以及年輪與結算順序 | [已挑選的範圍與底稿版本](2027-01-01/world-window/README.md) · 其他段落仍待挑選 |
 | [2027-01-01](2027-01-01/honours/README.md) | [Honours · One timestamp per ring](2027-01-01/honours/README.md) · [榮譽上鏈](2027-01-01/honours/zh-Hant.md) · [🌐 15](2027-01-01/honours/README.md#languages) | 🟡 討論草稿 · Pending |
 | [2027-01-01](2027-01-01/soul-ledger/README.md) | [SBT 靈魂帳、良知樹與業力樹](2027-01-01/soul-ledger/README.md) · [省下上鏈費](2027-01-01/soul-ledger/README.md#cost) | 🟡 草稿 · 待篩選 |
@@ -17,7 +17,7 @@
 | [2027-01-01](2027-01-01/settlement-cycle/README.md) | [權杖決定結算週期與經濟學試算](2027-01-01/settlement-cycle/README.md) | 🟡 待篩選 · Pending |
 | [2026-12-31](2026-12-31/README.md) | [A–D · 四處需要留意的地方](2026-12-31/review.md) | 🟡 待篩選 · Pending |
 
-📂 [Idea blocks · 思想方塊草稿](2026-12-31/idea-blocks/README.md) · [English edition log · 英文版夜班紀錄](2027-01-01/english-edition/README.md)
+📂 [思想方塊還沒定的](2026-12-31/idea-blocks/README.md) · [English edition log · 英文版夜班紀錄](2027-01-01/english-edition/README.md)
 
 2027-01-01 · 園主指定把「同一份證據重送幾次」的例子改成一百次。[練習](../../research/outcomes/解了幾題.md)、懸賞、合約草案、六樹提問的現有 15 語版本及[測試](../../research/outcomes/ledger.test.ts)同步。僅改示範次數，其他草稿仍待挑選。[修改紀錄](../../EDITION.md#hundred)
 

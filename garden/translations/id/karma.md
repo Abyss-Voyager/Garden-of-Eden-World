@@ -2,11 +2,31 @@
 
 [Taman Eden](README.md) · [Enam pohon](garden.md) · [Buku putih](preface.md) · [Semua bahasa](../README.md)
 
+| Buka | Isinya |
+| --- | --- |
+| 👣 [**Tinggalkan catatan**](#record) | Siapa yang berbuat, dia yang mengakui |
+| 🍯 [**Dua baris bertukar tempat. Apa niatnya?**](#intent) | Umpan mengumpulkan niat |
+| 🗣️ [**Melawan konsensus**](#dissent) | Orang yang bilang pipanya akan pecah |
+| 🚩 [**Tim merah yang tak pernah mendaftar**](#redteam) | Belakangan bilang “saya cuma membantu” |
+| 📒 [**Yang sudah disepakati**](#agreed) | Ditepati, lupa, atau terlalu lama dibiarkan |
+
+<sub>Isi kotak adalah kata-kata pemilik taman sendiri, diterjemahkan dari bahasa Mandarin, lengkap dengan waktu Taipei saat diucapkan. Yang dibuang hanya kata pengisi dan pengulangan. Bagian yang dilewati ditandai …. “Belum pasti” artinya belum ada yang memutuskan. AI yang menyusun daun-daun ini, dan pemilik taman boleh memindahkannya.</sub>
+
+---
+
+<a id="record"></a>
+
 ![Karma · Karma · Catatan · Apa keputusan raja hari itu? · Contoh · Janji · 300 untuk penemu kebocoran · Keputusan · Bagian pengkritik dipotong · Hasilnya · Yang diterima hanya 0 · Kejadian baru mendapat daun baru. Catatan ini tetap ada.](assets/k.png)
 
-**Yang sudah terjadi, sudah terjadi. Ini berlaku bagi pemimpin maupun peserta.**
+**Torehan di pohon adalah cap bakar sang jiwa. Ini berlaku bagi pemimpin maupun peserta.**
 
 Neraca di pohon Hati Nurani membantu kita mawas diri. Pohon Karma mencatat apa yang dikatakan, apa yang dilakukan, dan siapa yang terdampak. Saat dampaknya terlihat, komunitas bisa menilai pilihan itu dengan hati nurani. Tindakan selanjutnya dicatat tersendiri. Keputusan terdahulu dan akibatnya tetap tercatat.
+
+> PR ini saya yang kirim, jadi saya harus menanggung sebab akibatnya.　<sub>12-31 13:38</sub>
+>
+> Kalau mau tahu sejarah yang sebenarnya, harus menciptakan mesin waktu dulu, baru tahu waktu itu Han Xin berpikir apa. Tapi sekarang kita tidak perlu menciptakan mesin waktu. Semuanya tertulis di Git. Kita akan pakai umpan untuk menguji pikiran sang raja, karena rajalah yang dapat untung paling banyak. Kita tidak akan pernah membiarkan raja menulis sejarah.　<sub>12-31 10:48</sub>
+
+<sub>Catatan: Han Xin adalah jenderal yang membantu Liu Bang merebut takhta dan mendirikan dinasti Han, lebih dari dua ribu tahun yang lalu.</sub>
 
 <a id="intent"></a>
 
@@ -35,6 +55,17 @@ Neraca di pohon Hati Nurani membantu kita mawas diri. Pohon Karma mencatat apa y
 
 [💬 Ikut diskusi terbuka · #1](https://github.com/Abyss-Voyager/Garden-of-Eden-World/issues/1) · [🍯 K-01 · EN / 繁中](../../compost/inbox/2027-01-01/intent/README.md)
 
+<details>
+<summary>🍯 Apa yang dikumpulkan umpan?</summary>
+
+> Yang dikumpulkan umpan itu niat manusia. Kalau yang salah itu AI, kita bisa memberi AI toleransi kesalahan.　<sub>12-31 13:36</sub>
+>
+> Di awal, sebisa mungkin jangan bikin karma terlalu ketat.　<sub>12-31 11:13</sub>
+
+❓ **Belum pasti:** seberapa besar toleransi kesalahan untuk AI. Cara membedakan orang-orang yang jatuh ke lubang adalah urusan tongkat kuasa (01-01 11:39).
+
+</details>
+
 ---
 
 ## Daun 1 · Apakah sang raja ingat perjanjian itu?
@@ -44,6 +75,10 @@ Neraca di pohon Hati Nurani membantu kita mawas diri. Pohon Karma mencatat apa y
 Jika kita hanya tahu bahwa seseorang tidak dibayar, jangan simpulkan alasannya. Perangkat lunak bisa membandingkan keputusan, hasil uji penerimaan, dan pembagian. Perangkat lunak tidak bisa membaca pikiran.
 
 [Pengendalian diri sang raja](philosophy.md#king)
+
+---
+
+<a id="dissent"></a>
 
 ## Daun 2 · Perbedaan pendapat
 
@@ -61,6 +96,10 @@ Jika kita hanya tahu bahwa seseorang tidak dibayar, jangan simpulkan alasannya. 
 
 ❓ Jika mayoritas keliru, siapa yang dilindungi oleh orang yang berbeda pendapat itu?
 
+---
+
+<a id="redteam"></a>
+
 ## Daun 3 · Uji tanpa mendaftar
 
 ![Karma · Pengujian tim merah · Mereka mengaku menguji untuk membantu. Apa yang sebenarnya terjadi? · Contoh · Sebelumnya · Tak mendaftar, tak berizin · Tindakan · Mengubah catatan orang lain · Dampak · Menemukan celah dan merugikan orang lain · Setelah dampaknya terlihat, komunitas bisa menilai tindakan itu.](assets/red.png)
@@ -76,6 +115,39 @@ Tim merah diundang untuk mencari risiko. Pengakuan belakangan bahwa tindakan itu
 - **Dampak**　Komunitas memastikan celah itu memang ada. Kontributor lain benar-benar kehilangan pengakuan atas karyanya dan harus meluangkan waktu untuk mendapatkannya kembali.
 
 Catat temuan itu dan kerugian yang timbul karena pelanggaran batas. Meski pengakuan dipulihkan kemudian, masa ketika orang itu kehilangan pengakuan atas karyanya tetap tercatat.
+
+<details>
+<summary>🚩 Lalu yang memang mendaftar?</summary>
+
+> Kamu mau melakukan uji peretasan, tapi tidak mendaftar ke tim merah, lalu begitu ketahuan baru bilang sedang melakukan uji peretasan. Sama saja itu.　<sub>12-31 11:36</sub>
+>
+> Pengujian tim merah tidak dihitung dalam karma.　<sub>12-31 12:59</sub>
+
+</details>
+
+---
+
+<a id="agreed"></a>
+
+## Daun 4 · Yang sudah disepakati. Lihat lagi saat siklus selesai
+
+<p align="center">
+<img width="520" alt="Yang sudah disepakati. Lihat lagi saat siklus selesai · Ditepati, Dicoret · Lupa, Masih bisa ditebus · Terlalu lama, Tak ada lagi yang dibicarakan" src="assets/leaf-agreed.png">
+</p>
+
+> Kalau dia menepati perjanjiannya, ya dicoret.　<sub>01-01 10:29</sub>
+
+<details>
+<summary>📒 Dua balok. Apa yang belum pasti?</summary>
+
+- **📅 Hari perhitungan:** Masuk buku pada hari penggabungan, lalu karmanya dihitung setelah siklusnya genap. Setiap orang bertanggung jawab atas PR-nya sendiri (01-01 09:24).
+  <br>❓ Belum pasti: cara mencatat masalah yang baru ketahuan setelah penggabungan
+- **⏳ Menebus dan membiarkan terlalu lama:** Kalau lupa sebentar, masih bisa ditebus. Kalau dibiarkan begitu lama sampai mahkota rumputnya sudah tiada dan orang sesudahnya datang menagih, tidak ada lagi yang bisa dibicarakan (01-01 10:29).
+  <br>❓ Belum pasti: berapa lama yang disebut terlalu lama
+
+</details>
+
+---
 
 <details>
 <summary>🍃 Daun berikutnya</summary>

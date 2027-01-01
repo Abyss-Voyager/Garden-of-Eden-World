@@ -2,6 +2,19 @@
 
 [Garden of Eden](../../README.md) · [Six trees](garden.md) · [White paper](preface.md) · [繁體中文](../../六棵樹/資源樹/README.md)
 
+| Open | What it is about |
+| --- | --- |
+| 💧 [**Swap one resource**](#swap) | What is usable, who may use it, what came of it |
+| 🔭 [**Look outside for public goods**](#outside) | Borrow what exists, then give back |
+| 🔄 [**Handing over, and the ladder**](#handover) | Who takes over, how it opens up |
+| 🗂️ [**Field guide to blockchain resources**](#fieldguide) | Five kinds, with sources |
+
+<sub>The boxes hold the garden owner’s own words, translated from Chinese, with the Taipei time they were spoken. Only filler words and repetition were removed. Skipped parts are marked …. “Still open” means nobody has settled it. AI sorted the leaves, and the owner may move them.</sub>
+
+---
+
+<a id="swap"></a>
+
 🟡 [Same orchard, one resource swapped](../../research/outcomes/README.md) · [More on this tree](../../trees/resources/README.md)
 
 A pump and electricity can deliver water together. A water meter and a witness can help confirm whether the water arrived. Take one of them away. Which question gets a different answer?
@@ -9,6 +22,53 @@ A pump and electricity can deliver water together. A water meter and a witness c
 🟡 [Two people each watch half the night. Can they prove there was no water all night?](../../research/outcomes/evidence.md)
 
 ![Resources tree. A usable resource is like a pump. The right to use it is like the key that starts the pump. For the outcome, look at where the water ended up.](assets/res.png)
+
+---
+
+<a id="outside"></a>
+
+## Leaf 2 · Look outside for public goods
+
+> Explore the public goods on GitHub, then bring something back to these trees.　<sub>01-01 10:39</sub>
+
+<details>
+<summary>🔭 Borrow from whom? Where do we start?</summary>
+
+> Our software is all borrowed from open source, really.　<sub>01-01 09:05</sub>
+>
+> The Garden of Eden really grows on top of the core foundations of all of GitHub.　<sub>12-31 13:32</sub>
+>
+> We take their projects, add them together and use them ourselves.　<sub>12-31 16:18</sub>
+>
+> We try it with test coins. We don’t even need to put money in.　<sub>12-31 16:18</sub>
+>
+> Solve what is closest to us first.　<sub>12-31 13:22</sub>
+
+❓ **Still open:** whose parts to borrow in the first round.
+
+</details>
+
+---
+
+<a id="handover"></a>
+
+## Leaf 3 · Handing over, and the ladder
+
+> The pyramid is a good idea, with steps like a ladder. But you can’t limit what people do.　<sub>01-01 09:48</sub>
+
+<details>
+<summary>🔄 Two blocks. What is still open?</summary>
+
+- **🔄 Change and hand over:** When conditions change, change with them. When it is time to step down, someone takes over (01-01 09:32, 09:35).
+  <br>❓ Still open: who takes over, and how
+- **🪜 The ladder:** There are steps, and things open up slowly. But nobody is limited in what they do, and nobody is picked by society’s standards (01-01 09:45, 09:48, 09:50).
+  <br>❓ Still open: what the ladder governs
+
+</details>
+
+---
+
+<a id="fieldguide"></a>
 
 ## A field guide to blockchain resources
 

@@ -1,4 +1,4 @@
-# 👑 Sự hào phóng của người đứng đầu bắt đầu từ việc công khai sổ sách
+# 🪄 Sự hào phóng của người đứng đầu bắt đầu từ việc công khai sổ sách
 
 [📚 Hướng dẫn đọc](guide.md) · [English](../../governance/developer-rewards/ledger/README.md) · [🌐 15](../README.md)
 
@@ -23,7 +23,7 @@ Một nhà tài trợ đã chuyển 600 (L01) và công việc bảo trì mang v
 | Tiền đi đâu | Số tiền | Bút toán |
 | --- | ---: | --- |
 | 🍎 Hai người đã tìm ra và khắc phục vấn đề | 30 + 70 | L11, L12 |
-| 👑 Người đứng đầu dự án | 40 | L16 |
+| 🪄 Người đứng đầu dự án | 40 | L16 |
 | 🌳 Quỹ chung | 120 | L14 |
 | 🛠️ Kiểm thử cho bản phát hành tiếp theo | 50 | L13 |
 | Dịch vụ kiểm thử và phí thanh toán | 80 + 10 | L07, L09 |

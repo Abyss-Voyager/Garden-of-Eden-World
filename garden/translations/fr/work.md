@@ -24,7 +24,7 @@ Chacun devrait pouvoir participer juste pour essayer. Si vous restez bloqué auj
 
 Lorsqu’un projet rejoint le Jardin, son responsable ouvre un registre dès le lancement, gère le portefeuille du projet et décide de l’emploi des fonds à sa disposition. **Le portefeuille reçoit et envoie des fonds. Le registre consigne la provenance et la destination de chaque paiement.** Un projet peut démarrer avant même d’avoir un premier sponsor.
 
-[👑 La générosité d’un responsable commence par la transparence des comptes](ledger.md) · [Essayer le registre en chinois traditionnel](../../governance/developer-rewards/伊甸園項目帳本.xlsx) · [Version initiale 0.1](../../governance/developer-rewards/archive/v0.1/README.md)
+[🪄 La générosité d’un responsable commence par la transparence des comptes](ledger.md) · [Essayer le registre en chinois traditionnel](../../governance/developer-rewards/伊甸園項目帳本.xlsx) · [Version initiale 0.1](../../governance/developer-rewards/archive/v0.1/README.md)
 
 ### 🟡 Un cycle de projet
 
@@ -113,7 +113,7 @@ Les preuves des résultats passés aident le développeur à négocier ses condi
 | À la récolte | Consultez séparément les preuves, l’engagement initial et le résultat effectif. Toute personne oubliée peut présenter des preuves et demander un nouvel examen. |
 | Après le départ | On peut toujours retracer le travail accompli lorsqu’une personne cesse d’assurer la maintenance d’un projet ou crée une branche. |
 
-## 👑 Biens publics et soutien financier accordé au responsable à titre personnel
+## 🪄 Biens publics et soutien financier accordé au responsable à titre personnel
 
 Les **biens publics** protègent les personnes qui ont participé de bonne foi sans recevoir de part à l’issue de la manche. Personne ne peut puiser dans les communs, pas même le responsable du projet. Une récompense individuelle exige une carte d’identité non transférable. S’il est confirmé qu’un contributeur n’a pas de carte, sa part revient aux communs.
 

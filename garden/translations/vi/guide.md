@@ -71,7 +71,7 @@ Gửi hay hợp nhất thay đổi, nhận tài trợ hoặc đến ngày quyế
 [![Tài nguyên · Tài nguyên blockchain · Chỉ cần có giấy chứng nhận là dùng được tài nguyên sao?](assets/go-r.png)](resources.md)
 
 - 🧰 [Nguồn lực](water.md) · [Bằng chứng về đóng góp và quan hệ phụ thuộc](software.md)
-- 🧾 [👑 Sự hào phóng của người đứng đầu bắt đầu từ việc công khai sổ sách](ledger.md) · [Một biên nhận có đủ chứng minh đã trả cả hai khoản như cam kết không?](receipts.md)
+- 🧾 [🪄 Sự hào phóng của người đứng đầu bắt đầu từ việc công khai sổ sách](ledger.md) · [Một biên nhận có đủ chứng minh đã trả cả hai khoản như cam kết không?](receipts.md)
 - 🔎 [Đã thanh toán đúng chưa? Số dư đã về không chưa?](recount.md)
 
 - 📒 [Chúng ta đã cam kết điều gì?](promise.md)
@@ -101,7 +101,7 @@ Gửi hay hợp nhất thay đổi, nhận tài trợ hoặc đến ngày quyế
 - 🔗 [Nguồn và giới hạn](catalog.md)
 - 💬 [Câu trả lời có thay đổi theo ngôn ngữ không?](sheets.md) · [Khi thứ tự câu hỏi hoặc mã câu thay đổi](order.md)
 
-[![Nghiệp · Nghiệp · Việc đã làm không thể xóa đi · Việc tốt về sau có xóa được việc đã làm trước đó không?](assets/go-k.png)](karma.md)
+[![Nghiệp · Nghiệp · Vết khắc trên cây là dấu nung của linh hồn · Việc tốt về sau có xóa được việc đã làm trước đó không?](assets/go-k.png)](karma.md)
 
 - 🔬 [Khoản 30 còn lại đã tới nơi chưa?](followup.md)
 

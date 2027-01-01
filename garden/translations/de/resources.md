@@ -2,7 +2,67 @@
 
 [Garten Eden](README.md) · [Sechs Bäume](garden.md) · [Whitepaper](preface.md) · [Alle Sprachen](../README.md)
 
+| Öffnen | Worum es geht |
+| --- | --- |
+| 💧 [**Eine Ressource austauschen**](#swap) | Was nutzbar ist, wer es nutzen darf, was dabei herauskam |
+| 🔭 [**Draußen nach öffentlichen Gütern suchen**](#outside) | Vorhandenes leihen, dann etwas zurückgeben |
+| 🔄 [**Übergabe und Leiter**](#handover) | Wer übernimmt, wie es sich öffnet |
+| 🗂️ [**Kleiner Führer zu Blockchain-Ressourcen**](#fieldguide) | Fünf Arten, mit Quellen |
+
+<sub>In den Kästen stehen die eigenen Worte der Person, der der Garten gehört, aus dem Chinesischen übersetzt, mit der Uhrzeit in Taipeh. Nur Füllwörter und Wiederholungen sind weggelassen. Ausgelassene Stellen sind mit … markiert. „Noch offen“ heißt, dass es noch niemand entschieden hat. AI hat die Blätter sortiert. Die Person, der der Garten gehört, kann sie umhängen.</sub>
+
+---
+
+<a id="swap"></a>
+
 ![Ressourcen · Blockchain-Ressourcen · Garantiert ein Zertifikat, dass die Pumpe läuft? · Beispiel · Ressource · Noch zwei Stunden Pumpzeit · Zugriff · Wer darf sie einschalten? · Ergebnis · Wie viele Gärten bekamen Wasser? · Ein Beleg zeigt den Rechenaufwand. Was belegt den Beitrag?](assets/res.png)
+
+---
+
+<a id="outside"></a>
+
+## Blatt 2 · Draußen nach öffentlichen Gütern suchen
+
+> Die öffentlichen Güter auf GitHub erkunden und dann diesen Bäumen etwas zurückbringen.　<sub>01-01 10:39</sub>
+
+<details>
+<summary>🔭 Von wem leihen? Wo fangen wir an?</summary>
+
+> Unsere Software ist eigentlich komplett aus Open Source geliehen.　<sub>01-01 09:05</sub>
+>
+> Der Garten Eden wächst eigentlich auf den Grundlagen von ganz GitHub.　<sub>12-31 13:32</sub>
+>
+> Wir nehmen ihre Projekte, legen sie zusammen und benutzen sie selbst.　<sub>12-31 16:18</sub>
+>
+> Wir probieren es mit Test-Coins. Wir müssen nicht mal Geld reinstecken.　<sub>12-31 16:18</sub>
+>
+> Zuerst das lösen, was uns am nächsten ist.　<sub>12-31 13:22</sub>
+
+❓ **Noch offen:** von wem wir uns in der ersten Runde Teile leihen.
+
+</details>
+
+---
+
+<a id="handover"></a>
+
+## Blatt 3 · Übergabe und Leiter
+
+> Die Pyramide ist eine gute Idee, mit Stufen wie bei einer Leiter. Aber du kannst den Leuten nicht vorschreiben, was sie tun.　<sub>01-01 09:48</sub>
+
+<details>
+<summary>🔄 Zwei Bausteine. Was ist noch offen?</summary>
+
+- **🔄 Verändern und übergeben:** Wenn sich die Umstände ändern, ändere dich mit. Wenn es Zeit ist zu gehen, übernimmt jemand (01-01 09:32, 09:35).
+  <br>❓ Noch offen: wer übernimmt und wie
+- **🪜 Die Leiter:** Es gibt Stufen, und alles öffnet sich langsam. Aber niemand wird in seinem Tun eingeschränkt, und niemand wird nach den Maßstäben der Gesellschaft ausgesucht (01-01 09:45, 09:48, 09:50).
+  <br>❓ Noch offen: was die Leiter regelt
+
+</details>
+
+---
+
+<a id="fieldguide"></a>
 
 ## Blockchain-Ressourcen
 

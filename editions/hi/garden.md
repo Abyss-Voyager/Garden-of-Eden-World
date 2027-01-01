@@ -1,6 +1,6 @@
 # 🗺️ पूरे बगीचे का नक्शा
 
-[🏡 हिन्दी](README.md) · [🧭 पठन मार्गदर्शिका](../../garden/translations/hi/guide.md) · [🌐 15](../../LANGUAGES.md) · [📚 1,286](../../garden/INDEX.md)
+[🏡 हिन्दी](README.md) · [🧭 पठन मार्गदर्शिका](../../garden/translations/hi/guide.md) · [🌐 15](../../LANGUAGES.md) · [📚 1,415](../../garden/INDEX.md)
 
 [🌳 छह पेड़](../../garden/translations/hi/garden.md) · [❓ छह पेड़, छह खुले सवाल](../../garden/compost/inbox/2026-12-31/questions/hi.md)
 

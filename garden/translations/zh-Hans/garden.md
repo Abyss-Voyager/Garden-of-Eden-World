@@ -21,7 +21,7 @@
 | [![林迪效应 · 哲学 · 哲学 · 换个角度想 · 水管没破，算有功吗？](assets/go-p.png)](philosophy.md) | [![顶端待定 · 数学 · 数学 · 改一个条件 · 供水方式变了，12 颗怎么分？](assets/go-m.png)](mathematics.md) |
 | --- | --- |
 | [![顶端待定 · 经济 · 经济 · 看果实去哪里 · 没卡的那一份，留给谁？](assets/go-e.png)](economy.md) | [![良知 · 良知 · 良知 · 只记因果 · 怎么记下发生的事？](assets/go-c.png)](conscience.md) |
-| [![资源 · 区块链资源图鉴 · 有一张凭证，就一定有资源可以用吗？](assets/go-r.png)](resources.md) | [![业力 · 业力 · 做了，就是做了 · 后来做了好事，当时的事还在吗？](assets/go-k.png)](karma.md) |
+| [![资源 · 区块链资源图鉴 · 有一张凭证，就一定有资源可以用吗？](assets/go-r.png)](resources.md) | [![业力 · 业力 · 树上的刻痕，是灵魂的烙印 · 后来做了好事，当时的事还在吗？](assets/go-k.png)](karma.md) |
 
 ## 试做第一题
 

@@ -10,7 +10,7 @@
 - 📒 [何時回頭看成果](../scepter/quotes.md?plain=1#L52-L53) · [贊助給誰](../scepter/quotes.md?plain=1#L57)
 - [權杖加草冠](../scepter/quotes.md?plain=1#L103-L105) · [關鍵時刻才出手](../scepter/quotes.md?plain=1#L92)
 
-同日的整理稿另記了[倉庫地圖](../scepter/README.md?plain=1#L69-L72)、[誰使用 AI，誰負責](../scepter/README.md?plain=1#L98-L102)、[送審時怎麼說明](../scepter/README.md?plain=1#L130-L138)與[從草冠中找人](../scepter/README.md?plain=1#L198)。
+同日的整理稿另記了[倉庫地圖](../scepter/README.md?plain=1#L59-L62)、[誰使用 AI，誰負責](../scepter/README.md?plain=1#L88-L92)、[送審時怎麼說明](../scepter/README.md?plain=1#L120-L128)與[從草冠中找人](../scepter/README.md?plain=1#L188)。
 
 ## 通話後的文字補充
 
