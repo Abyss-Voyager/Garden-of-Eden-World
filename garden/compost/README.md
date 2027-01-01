@@ -8,11 +8,28 @@
 
 AI drafts, experiments and translations start here. The owner decides which parts belong in the garden.
 
-## 🍃 Browse the drafts · 依題目找草稿
+## 🗺️ Compost map · 肥料區地圖
 
 🟡 The notes below include earlier proposals. The [selected symbols and settlement order](../../README.md#ring) take precedence where the wording changed. No payment is triggered here.
 
 🟡 早期稿保留當時的說法。現在[園丁是任何人，草冠是貢獻者，權杖是控制權](../../README.zh-Hant.md#ring)。握杖者定週期，先記經過，最後才談分配。
+
+![Compost map. Five main lines: people and the sceptre, records and time, labels and PRs, tokens and formulas, philosophy and practice. 19 idea blocks](map.png)
+
+📝 Draft　✅ The owner has picked a part　🔁 A newer block takes over　中 Page in Chinese, many with a short English summary
+
+| Main line | Blocks |
+| --- | --- |
+| **1. 🪄 People and the sceptre** | 🔁 [Crown and grass crown](inbox/2026-12-31/crowns/README.md) 中<br>📝 [Sceptre and grass crown](inbox/2026-12-31/scepter/README.md) 中<br>📝 [Who should hold the sceptre next?](inbox/2026-12-31/project-cycle/README.md)<br>✅ [Gardener, grass crown, sceptre: the three symbols](inbox/2027-01-01/gardeners/README.md) 中 |
+| **2. 🪵 Records and time** | ✅ [Growth rings](inbox/2026-12-31/growth-rings/README.md) 中<br>✅ [Settlement cycle](inbox/2027-01-01/settlement-cycle/README.md) 中<br>📝 [SBT soul ledger](inbox/2027-01-01/soul-ledger/README.md) 中<br>📝 [Honours on chain, one timestamp per ring](inbox/2027-01-01/honours/README.md) |
+| **3. 🏷️ Labels and PRs** | 📝 [Value labels and the PR ledger](inbox/2027-01-01/contribution-ledger/README.md) 中<br>📝 [Thought maze](inbox/2027-01-01/thought-maze/README.md) 中<br>📝 [Guest counter](inbox/2027-01-01/guest-counter/README.md) 中 |
+| **4. 🪙 Tokens and formulas** | 📝 [Token pyramid](inbox/2026-12-31/token-pyramid/README.md) 中<br>📝 [Theory to math](inbox/2026-12-31/theory-to-math/README.md) 中 |
+| **5. 🍯 Philosophy and practice** | 📝 [Idea blocks](inbox/2026-12-31/idea-blocks/README.md) 中<br>📝 [Tacit consensus](inbox/2027-01-01/tacit-consensus/README.md) 中<br>✅ [Intent sample K-01](inbox/2027-01-01/intent/README.md)<br>📝 [Six trees, six open questions](inbox/2026-12-31/questions/README.md)<br>📝 [The proofreader’s half hour](inbox/2026-12-31/two-trees/README.md)<br>📝 [Verse: looking for the tree planters](inbox/2026-12-31/verse/README.md) 中 |
+
+The crown is now called the sceptre, so start with “Sceptre and grass crown”. The five lines are a first sort by AI, and the owner may change them.
+
+<details>
+<summary>🔎 More pages by topic · 依題目找更多頁</summary>
 
 | Topic · 主題 | Open a page · 點開一頁 |
 | --- | --- |
@@ -24,6 +41,8 @@ AI drafts, experiments and translations start here. The owner decides which part
 | 🧮 Models · 試算 | [Eight formulas · 八個算式](inbox/2026-12-31/theory-to-math/README.md) · [Order · 落地順序](inbox/2026-12-31/theory-to-math/order.md) · [Pyramid · 代幣金字塔](inbox/2026-12-31/token-pyramid/README.md) |
 | 🔍 Research · 研究 | [27 rounds · 逐輪](inbox/2026-12-31/rounds.md) · [By tree · 按樹](inbox/2026-12-31/questions/rounds-by-tree.md) · [Limits · 過度擬合](inbox/2026-12-31/review.md) |
 | 🌐 Editions · 版本 | [Selection · 園主挑選紀錄](inbox/2027-01-01/world-window/README.md) · [All files · 全部檔案](../INDEX.md) |
+
+</details>
 
 ## Reading list · 原始索引
 
