@@ -6,6 +6,8 @@
 
 [Filosofía](#philosophy) · [Matemáticas](#mathematics) · [Economía](#economy) · [Conciencia](#conscience) · [Recursos](#resources) · [Karma](#karma)
 
+Respuestas públicas · Para responder en un hilo, pulsa Comment (comentar). Escribe en tu idioma. Omite datos personales y secretos.
+
 <a id="philosophy"></a>
 
 ## Filosofía
@@ -13,6 +15,8 @@
 La tubería resistió todo el invierno. Tal vez ayudó el protector o quizá la presión era baja. El efecto Lindy invita a observar lo que perdura.
 
 ❓ **¿Qué pruebas permitirían reconocer el trabajo que evitó una rotura?**
+
+[💬 Leer la conversación](https://github.com/Abyss-Voyager/Garden-of-Eden-World/issues?q=is%3Aissue%20in%3Atitle%20%22Eden%20philosophy%22) · [✍️ Abrir un tema](https://github.com/Abyss-Voyager/Garden-of-Eden-World/issues/new?title=%5BEden%20philosophy%5D%20Filosof%C3%ADa&body=%3E%20%C2%BFQu%C3%A9%20pruebas%20permitir%C3%ADan%20reconocer%20el%20trabajo%20que%20evit%C3%B3%20una%20rotura%3F%0A%0Ahttps%3A%2F%2Fgithub.com%2FAbyss-Voyager%2FGarden-of-Eden-World%2Fblob%2Fmain%2Feditions%2Fes%2Ftrees.md%23philosophy%0A%0AResponder%20a%20esta%20pregunta%0A%0A%C2%BFQu%C3%A9%20queda%20por%20saber%3F%0A%0A%3C!--%20Escribe%20en%20tu%20idioma.%20Omite%20datos%20personales%20y%20secretos.%20--%3E)
 
 <a id="mathematics"></a>
 
@@ -22,6 +26,8 @@ Para cosechar 12 frutos hacen falta siembra y agua. Suponemos que basta con la t
 
 ❓ **¿Qué cifras podemos defender si nunca se probó el riego solo con cubos?**
 
+[💬 Leer la conversación](https://github.com/Abyss-Voyager/Garden-of-Eden-World/issues?q=is%3Aissue%20in%3Atitle%20%22Eden%20mathematics%22) · [✍️ Abrir un tema](https://github.com/Abyss-Voyager/Garden-of-Eden-World/issues/new?title=%5BEden%20mathematics%5D%20Matem%C3%A1ticas&body=%3E%20%C2%BFQu%C3%A9%20cifras%20podemos%20defender%20si%20nunca%20se%20prob%C3%B3%20el%20riego%20solo%20con%20cubos%3F%0A%0Ahttps%3A%2F%2Fgithub.com%2FAbyss-Voyager%2FGarden-of-Eden-World%2Fblob%2Fmain%2Feditions%2Fes%2Ftrees.md%23mathematics%0A%0AResponder%20a%20esta%20pregunta%0A%0A%C2%BFQu%C3%A9%20queda%20por%20saber%3F%0A%0A%3C!--%20Escribe%20en%20tu%20idioma.%20Omite%20datos%20personales%20y%20secretos.%20--%3E)
+
 <a id="economy"></a>
 
 ## Economía
@@ -29,6 +35,8 @@ Para cosechar 12 frutos hacen falta siembra y agua. Suponemos que basta con la t
 En otro ejemplo, quien tiene tarjeta recibe 8 frutos. Si se confirma que la otra persona no tiene tarjeta, los 4 restantes pasan al fondo común. Si el registro está incompleto, quedan pendientes.
 
 ❓ **¿Cómo distinguir entre no encontrar la tarjeta y confirmar que no existe?**
+
+[💬 Leer la conversación](https://github.com/Abyss-Voyager/Garden-of-Eden-World/issues?q=is%3Aissue%20in%3Atitle%20%22Eden%20economy%22) · [✍️ Abrir un tema](https://github.com/Abyss-Voyager/Garden-of-Eden-World/issues/new?title=%5BEden%20economy%5D%20Econom%C3%ADa&body=%3E%20%C2%BFC%C3%B3mo%20distinguir%20entre%20no%20encontrar%20la%20tarjeta%20y%20confirmar%20que%20no%20existe%3F%0A%0Ahttps%3A%2F%2Fgithub.com%2FAbyss-Voyager%2FGarden-of-Eden-World%2Fblob%2Fmain%2Feditions%2Fes%2Ftrees.md%23economy%0A%0AResponder%20a%20esta%20pregunta%0A%0A%C2%BFQu%C3%A9%20queda%20por%20saber%3F%0A%0A%3C!--%20Escribe%20en%20tu%20idioma.%20Omite%20datos%20personales%20y%20secretos.%20--%3E)
 
 <a id="conscience"></a>
 
@@ -38,6 +46,8 @@ Con la misma presión, la tubería pierde cuatro cubos de agua sin protector y n
 
 ❓ **Si también cambió la presión, ¿qué efecto podemos atribuir al protector?**
 
+[💬 Leer la conversación](https://github.com/Abyss-Voyager/Garden-of-Eden-World/issues?q=is%3Aissue%20in%3Atitle%20%22Eden%20conscience%22) · [✍️ Abrir un tema](https://github.com/Abyss-Voyager/Garden-of-Eden-World/issues/new?title=%5BEden%20conscience%5D%20Conciencia&body=%3E%20Si%20tambi%C3%A9n%20cambi%C3%B3%20la%20presi%C3%B3n%2C%20%C2%BFqu%C3%A9%20efecto%20podemos%20atribuir%20al%20protector%3F%0A%0Ahttps%3A%2F%2Fgithub.com%2FAbyss-Voyager%2FGarden-of-Eden-World%2Fblob%2Fmain%2Feditions%2Fes%2Ftrees.md%23conscience%0A%0AResponder%20a%20esta%20pregunta%0A%0A%C2%BFQu%C3%A9%20queda%20por%20saber%3F%0A%0A%3C!--%20Escribe%20en%20tu%20idioma.%20Omite%20datos%20personales%20y%20secretos.%20--%3E)
+
 <a id="resources"></a>
 
 ## Recursos
@@ -46,6 +56,8 @@ Un vale permite usar una máquina dos horas. La máquina funciona una. Anotamos 
 
 ❓ **¿Qué registro demuestra que una persona recién llegada pudo terminar la prueba que tenía bloqueada?**
 
+[💬 Leer la conversación](https://github.com/Abyss-Voyager/Garden-of-Eden-World/issues?q=is%3Aissue%20in%3Atitle%20%22Eden%20resources%22) · [✍️ Abrir un tema](https://github.com/Abyss-Voyager/Garden-of-Eden-World/issues/new?title=%5BEden%20resources%5D%20Recursos&body=%3E%20%C2%BFQu%C3%A9%20registro%20demuestra%20que%20una%20persona%20reci%C3%A9n%20llegada%20pudo%20terminar%20la%20prueba%20que%20ten%C3%ADa%20bloqueada%3F%0A%0Ahttps%3A%2F%2Fgithub.com%2FAbyss-Voyager%2FGarden-of-Eden-World%2Fblob%2Fmain%2Feditions%2Fes%2Ftrees.md%23resources%0A%0AResponder%20a%20esta%20pregunta%0A%0A%C2%BFQu%C3%A9%20queda%20por%20saber%3F%0A%0A%3C!--%20Escribe%20en%20tu%20idioma.%20Omite%20datos%20personales%20y%20secretos.%20--%3E)
+
 <a id="karma"></a>
 
 ## Karma
@@ -53,6 +65,8 @@ Un vale permite usar una máquina dos horas. La máquina funciona una. Anotamos 
 Una persona encargada del proyecto rechazó una corrección. Otra versión la incorporó después. Conservamos ambas decisiones y sus efectos. Si desconocemos los motivos, dejamos ese espacio en blanco.
 
 ❓ **¿Qué pruebas de cada decisión deberían quedar para quien tome el relevo?**
+
+[💬 Leer la conversación](https://github.com/Abyss-Voyager/Garden-of-Eden-World/issues?q=is%3Aissue%20in%3Atitle%20%22Eden%20karma%22) · [✍️ Abrir un tema](https://github.com/Abyss-Voyager/Garden-of-Eden-World/issues/new?title=%5BEden%20karma%5D%20Karma&body=%3E%20%C2%BFQu%C3%A9%20pruebas%20de%20cada%20decisi%C3%B3n%20deber%C3%ADan%20quedar%20para%20quien%20tome%20el%20relevo%3F%0A%0Ahttps%3A%2F%2Fgithub.com%2FAbyss-Voyager%2FGarden-of-Eden-World%2Fblob%2Fmain%2Feditions%2Fes%2Ftrees.md%23karma%0A%0AResponder%20a%20esta%20pregunta%0A%0A%C2%BFQu%C3%A9%20queda%20por%20saber%3F%0A%0A%3C!--%20Escribe%20en%20tu%20idioma.%20Omite%20datos%20personales%20y%20secretos.%20--%3E)
 
 ---
 

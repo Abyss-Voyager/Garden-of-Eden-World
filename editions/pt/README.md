@@ -6,6 +6,32 @@ Acompanhamos uma contribuição desde o primeiro relato do problema até o dia e
 
 [🎯 Uma correção e 100 relatos](#try) · [🚆 Testar o exemplo do trem (EN)](../../examples/train/README.md) · [🌱 Primeira contribuição (EN)](../../CONTRIBUTING.md)
 
+<a id="ring"></a>
+
+<p align="center">
+<img width="396" alt="Três símbolos do jardim · Jardineiro — Qualquer pessoa · Coroa de capim — Quem contribui · Cetro — Controle do projeto" src="art/symbols.png">
+<img width="396" alt="Um anel de crescimento · 1 Definir o ciclo — Quem tem o cetro define as datas. · 2 Registrar o percurso — Quem viu o problema, resolveu ou usou a solução? · 3 Rever no fechamento — O que mudou? Quem ajudou? · 4 A divisão vem por último — Verificar impacto, produtividade e ganhos reais." src="art/ring.png">
+</p>
+
+<details>
+<summary>Como funciona um ciclo?</summary>
+
+Cada anel registra um ciclo do projeto. Quem tem o cetro define o início e a data de fechamento. Ao longo do ciclo, registramos quem percebeu o problema, quem o resolveu, quem usou a solução e o que mudou.
+
+Só no fechamento analisamos os resultados e as contribuições pela ótica da economia. Quem tem o cetro e o algoritmo definem o valor e sua distribuição. A palavra final é de quem tem o cetro, que exerce esse poder conforme a própria consciência.
+
+**Só se discute a distribuição ao fim do ciclo, quando há impacto social visível, produtividade suficiente e ganhos reais confirmados.**
+
+Propor ou incorporar uma alteração, receber patrocínio ou chegar à data de fechamento não gera pagamento automático. Mesmo com tokens de computação, é preciso completar o ciclo e verificar se a alteração continua útil.
+
+</details>
+
+**Que pequena correção se revelou essencial anos depois?**
+
+[💬 Ler a conversa](https://github.com/Abyss-Voyager/Garden-of-Eden-World/issues) · [✍️ Compartilhar um exemplo](https://github.com/Abyss-Voyager/Garden-of-Eden-World/issues/new?title=%5BEden%20ring%5D%20Uma%20contribui%C3%A7%C3%A3o%20que%20ganhou%20import%C3%A2ncia%20com%20o%20tempo&body=%3E%20Que%20pequena%20corre%C3%A7%C3%A3o%20se%20revelou%20essencial%20anos%20depois%3F%0A%0Ahttps%3A%2F%2Fgithub.com%2FAbyss-Voyager%2FGarden-of-Eden-World%2Fblob%2Fmain%2Feditions%2Fpt%2FREADME.md%23ring%0A%0AO%20que%20aconteceu%20no%20in%C3%ADcio%3F%0A%0AO%20que%20mudou%20depois%3F%20Se%20poss%C3%ADvel%2C%20inclua%20um%20link%20p%C3%BAblico.%0A%0AO%20que%20ainda%20n%C3%A3o%20sabemos%3F%0A%0A%3C!--%20Escreva%20no%20seu%20idioma.%20Omita%20dados%20pessoais%20e%20sigilosos.%20--%3E) · [Ver alterações propostas](https://github.com/Abyss-Voyager/Garden-of-Eden-World/pulls)
+
+Respostas públicas · Para responder em uma conversa, use Comment (comentar). Escreva no seu idioma. Omita dados pessoais e sigilosos.
+
 [![Éden · Prefácio · Até darmos sentido à nossa vida, · todos caminhamos pelo abismo.](art/preface.png)](preface.md)
 
 > Tenho medo de deixar alguém de fora. Há dez anos, quase sem dar importância ao assunto, essa pessoa resolveu um problema que mal chamava a atenção. Levamos dez anos para perceber que todo o jardim dependia daquela solução. Será que ainda vamos conseguir encontrar essa pessoa?

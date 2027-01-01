@@ -24,6 +24,14 @@ A train runs. A program runs. In [the train example](examples/train/README.md), 
 
 </details>
 
+## Join the conversation
+
+1. Look in [Issues](https://github.com/Abyss-Voyager/Garden-of-Eden-World/issues) for a related topic. Open it, write a reply and select **Comment** to post it publicly.
+2. To start a thread, select **Share an example** on the [home page](README.md#ring) or **Start a new topic** under one of the [six questions](editions/en/trees.md). The form includes the question and a public link. You can edit the title. Select **Submit new issue** to publish it.
+3. For a change to the text, artwork or code, open a **pull request** and link the conversation. You can also [review proposed changes](https://github.com/Abyss-Voyager/Garden-of-Eden-World/pulls).
+
+Use your own language. What was difficult, who used the solution and what changed? Say what you still do not know. Include only material you can share publicly.
+
 ## Where to leave it
 
 Keep the four lines with you, or use **Issues → New issue** in this repository to share a pair. [GitHub’s guide](https://docs.github.com/en/issues/tracking-your-work-with-issues/using-issues/creating-an-issue) shows the steps. Give it a title you can find tomorrow and save the link. A reviewer should be able to reproduce the difference and check the sentence you want to protect. If something is unclear, leave the original example visible and add what would settle it.

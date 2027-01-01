@@ -6,6 +6,32 @@ Kami menelusuri satu kontribusi sejak masalah pertama kali dilaporkan sampai sol
 
 [🎯 Satu perbaikan dan 100 laporan](#try) · [🚆 Coba contoh kereta (EN)](../../examples/train/README.md) · [🌱 Kontribusi pertama (EN)](../../CONTRIBUTING.md)
 
+<a id="ring"></a>
+
+<p align="center">
+<img width="396" alt="Tiga lambang di kebun · Pekebun — Siapa saja · Mahkota rumput — Orang yang berkontribusi · Tongkat kuasa — Kendali atas proyek" src="art/symbols.png">
+<img width="396" alt="Satu lingkar tumbuh · 1 Tentukan siklus — Pemegang tongkat menentukan tanggal. · 2 Catat prosesnya — Siapa menemukan masalah, mengatasinya, atau memakai solusinya? · 3 Tinjau saat penutupan — Apa yang berubah? Siapa yang membantu? · 4 Pembagian paling akhir — Cek dampak, produktivitas, dan manfaat nyata." src="art/ring.png">
+</p>
+
+<details>
+<summary>Bagaimana satu siklus berjalan?</summary>
+
+Satu lingkar tumbuh mencatat satu siklus proyek. Pemegang tongkat menentukan tanggal mulai dan penutupan. Catat siapa yang menemukan masalah, siapa yang menyelesaikannya, siapa yang memakai solusinya, dan apa yang berubah.
+
+Baru pada hari penutupan, hasil dan kontribusi ditinjau dari sudut pandang ekonomi. Pemegang tongkat bersama algoritme menentukan nilai dan pembagiannya. Keputusan akhir ada pada pemegang tongkat, yang bertindak sesuai hati nurani.
+
+**Pembagian baru dibahas setelah siklus selesai, dampak sosial terlihat, produktivitas memadai, dan manfaat nyata dipastikan.**
+
+Mengajukan atau menggabungkan perubahan, menerima sponsor, atau tiba di hari penutupan tidak memicu pembayaran otomatis. Bahkan pembayaran dengan token komputasi memerlukan satu siklus penuh dan bukti bahwa perubahan masih berguna.
+
+</details>
+
+**Perbaikan kecil apa yang ternyata penting bertahun-tahun kemudian?**
+
+[💬 Baca percakapan](https://github.com/Abyss-Voyager/Garden-of-Eden-World/issues) · [✍️ Bagikan contoh](https://github.com/Abyss-Voyager/Garden-of-Eden-World/issues/new?title=%5BEden%20ring%5D%20Kontribusi%20yang%20baru%20terasa%20penting%20di%20kemudian%20hari&body=%3E%20Perbaikan%20kecil%20apa%20yang%20ternyata%20penting%20bertahun-tahun%20kemudian%3F%0A%0Ahttps%3A%2F%2Fgithub.com%2FAbyss-Voyager%2FGarden-of-Eden-World%2Fblob%2Fmain%2Feditions%2Fid%2FREADME.md%23ring%0A%0AApa%20yang%20terjadi%20pada%20awalnya%3F%0A%0AApa%20yang%20berubah%20kemudian%3F%20Sertakan%20tautan%20publik%20bila%20ada.%0A%0AApa%20yang%20belum%20diketahui%3F%0A%0A%3C!--%20Gunakan%20bahasa%20Anda.%20Jangan%20cantumkan%20data%20pribadi%20atau%20rahasia.%20--%3E) · [Lihat usulan perubahan](https://github.com/Abyss-Voyager/Garden-of-Eden-World/pulls)
+
+Tanggapan publik · Gunakan Comment (komentar) untuk membalas topik yang ada. Gunakan bahasa Anda. Jangan cantumkan data pribadi atau rahasia.
+
 [![Eden · Prakata · Sebelum hidup kita bermakna, · kita semua berjalan di dalam jurang.](art/preface.png)](preface.md)
 
 > Ada seseorang yang saya khawatirkan akan luput dari perhatian kita. Sepuluh tahun lalu, sambil lalu ia memecahkan masalah yang nyaris tak diperhatikan siapa pun. Butuh sepuluh tahun bagi kita untuk menyadari bahwa seluruh taman ini bergantung pada solusi itu. Saat itu, masih bisakah kita menemukannya?

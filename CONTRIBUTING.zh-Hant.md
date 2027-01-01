@@ -24,6 +24,14 @@
 
 </details>
 
+## 回應世界版
+
+1. 先到 [Issues（意見箱）](https://github.com/Abyss-Voyager/Garden-of-Eden-World/issues) 看有沒有人在談同一件事。點標題，在下方寫回應，按 **Comment（留言）** 就會公開回覆。
+2. 想帶來不同的例子，從[首頁](README.zh-Hant.md#ring)點 **分享例子**，或在[六棵樹](editions/zh-Hant/trees.md)選 **開新話題**。原題和出處已填好，可以改標題。按 **Submit new issue（送出新議題）** 才會公開。
+3. 想改文字、圖卡或程式，請送 **Pull request（送審）**，附上原來的討論。可以先看[大家送審的修改](https://github.com/Abyss-Voyager/Garden-of-Eden-World/pulls)。
+
+用自己的語言就好。說說當時卡在哪裡、後來誰用上、結果有什麼差別。還不確定的部分就寫「不知道」。只貼可以公開的資料。
+
 ## 紙條放哪裡？
 
 你可以先留在手上。想分享時，在倉庫上方找 **Issues（意見箱）**，按 **New issue（新增問題）**，會進入填寫畫面。若有範本可選，按 **Get started（開始填寫）**，就能用範本。取個明天找得到的標題，貼上四行。按 **Submit new issue（送出新問題）** 後，能讀這個倉庫的人就能看見。收好網址，隔天能沿原路回來。[GitHub 官方圖解](https://docs.github.com/en/issues/tracking-your-work-with-issues/using-issues/creating-an-issue)

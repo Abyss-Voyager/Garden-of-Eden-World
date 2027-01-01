@@ -6,6 +6,32 @@
 
 [🎯 一次修复，100 份报告](#try) · [🚆 试跑列车案例 (EN)](../../examples/train/README.md) · [🌱 第一次参与 (EN)](../../CONTRIBUTING.md)
 
+<a id="ring"></a>
+
+<p align="center">
+<img width="396" alt="园里的三个记号 · 园丁 — 任何人 · 草冠 — 贡献者 · 权杖 — 项目的控制权" src="art/symbols.png">
+<img width="396" alt="一圈年轮 · 1 定周期 — 持杖者定起点和结算日 · 2 记经过 — 谁发现、谁解决、谁用上？ · 3 结算日回头看 — 哪些成果留下来？谁有功？ · 4 最后才谈分配 — 看影响力、生产力和实际收益" src="art/ring.png">
+</p>
+
+<details>
+<summary>一圈年轮怎么算？</summary>
+
+一圈年轮记录一个项目周期。持杖者决定从哪天算起、哪天结算。平时记下谁发现问题、谁解决、谁用上，以及后来有什么改变。
+
+到了结算日，才用经济学回顾成果与功勋。权杖和算法共同定义、分配价值。持杖者有最终决定权，怎么用这份权力，取决于良知。
+
+**走完周期，看见社会影响力、生产力达到一定程度，并确认实际收益，最后才谈分配。**
+
+提交修改、合并、收到赞助或到了结算日，都不会自动付款。即使用算力代币，也要走完周期，验证这份修改是否仍然有用。
+
+</details>
+
+**哪个当年不起眼的修复，后来成了关键？**
+
+[💬 看大家怎么说](https://github.com/Abyss-Voyager/Garden-of-Eden-World/issues) · [✍️ 分享例子](https://github.com/Abyss-Voyager/Garden-of-Eden-World/issues/new?title=%5BEden%20ring%5D%20%E5%90%8E%E6%9D%A5%E6%89%8D%E7%9C%8B%E8%A7%81%E7%9A%84%E8%B4%A1%E7%8C%AE&body=%3E%20%E5%93%AA%E4%B8%AA%E5%BD%93%E5%B9%B4%E4%B8%8D%E8%B5%B7%E7%9C%BC%E7%9A%84%E4%BF%AE%E5%A4%8D%EF%BC%8C%E5%90%8E%E6%9D%A5%E6%88%90%E4%BA%86%E5%85%B3%E9%94%AE%EF%BC%9F%0A%0Ahttps%3A%2F%2Fgithub.com%2FAbyss-Voyager%2FGarden-of-Eden-World%2Fblob%2Fmain%2Feditions%2Fzh-Hans%2FREADME.md%23ring%0A%0A%E5%BD%93%E6%97%B6%E5%8F%91%E7%94%9F%E4%BA%86%E4%BB%80%E4%B9%88%EF%BC%9F%0A%0A%E5%90%8E%E6%9D%A5%E6%9C%89%E4%BB%80%E4%B9%88%E5%8F%98%E5%8C%96%EF%BC%9F%E6%9C%89%E5%85%AC%E5%BC%80%E5%87%BA%E5%A4%84%E5%8F%AF%E4%BB%A5%E9%99%84%E4%B8%8A%E3%80%82%0A%0A%E5%93%AA%E9%87%8C%E8%BF%98%E4%B8%8D%E6%B8%85%E6%A5%9A%EF%BC%9F%0A%0A%3C!--%20%E7%94%A8%E4%BD%A0%E4%B9%A0%E6%83%AF%E7%9A%84%E8%AF%AD%E8%A8%80%EF%BC%8C%E8%AF%B7%E7%95%A5%E5%8E%BB%E4%B8%AA%E4%BA%BA%E4%BF%A1%E6%81%AF%E5%92%8C%E6%9C%BA%E5%AF%86%E3%80%82%20--%3E) · [看修改提案](https://github.com/Abyss-Voyager/Garden-of-Eden-World/pulls)
+
+公开回应 · 已有话题就按 Comment（留言）接着聊。用你习惯的语言，请略去个人信息和机密。
+
 [![伊甸园　序 · 创造人生价值以前， · 我们都是在深渊漫步。](art/preface.png)](preface.md)
 
 > 有一种人，我怕漏了他。十年前，他随手解了一个不起眼的问题。十年后，才发现那是整座伊甸园的命脉。到时候，还找得到他吗？

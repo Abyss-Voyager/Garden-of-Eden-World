@@ -6,6 +6,32 @@ Trace an open-source fix. Who spotted the problem, who solved it and who made su
 
 [🎯 One repair, 100 reports](#try) · [🚆 Run the train example](examples/train/README.md) · [🔍 Who gets missed?](examples/roles/README.md) · [🌱 First contribution](CONTRIBUTING.md)
 
+<a id="ring"></a>
+
+<p align="center">
+<img width="396" alt="Three symbols · Gardener — Anyone · Grass crown — A contributor · Sceptre — Control of the project" src="editions/en/art/symbols.png">
+<img width="396" alt="One growth ring · 1 Set the cycle — The sceptre holder sets the start and settlement dates. · 2 Keep a record — Who found the problem? Who fixed it? Who used the fix? · 3 Review at settlement — What changed? Who helped? · 4 Discuss shares last — Check impact, productivity and gains." src="editions/en/art/ring.png">
+</p>
+
+<details>
+<summary>How does a cycle work?</summary>
+
+One growth ring records one project cycle. The sceptre holder chooses the start and settlement dates. During the cycle, trace who noticed the problem, who solved it, who used the solution and what changed.
+
+On the settlement date, look back at the outcomes and assess each contribution using economics. The sceptre holder and the algorithm determine value and how to share it. The holder has the final say, guided by conscience.
+
+**Only discuss distribution after the cycle ends, social impact is visible, productivity is high enough and real gains are confirmed.**
+
+Submitting or merging a change, receiving sponsorship or reaching the settlement date never triggers an automatic payout. Even compute tokens require a full cycle and evidence that the change still works.
+
+</details>
+
+**Which small fix turned out to matter years later?**
+
+[💬 Read the conversation](https://github.com/Abyss-Voyager/Garden-of-Eden-World/issues) · [✍️ Share an example](https://github.com/Abyss-Voyager/Garden-of-Eden-World/issues/new?title=%5BEden%20ring%5D%20A%20contribution%20that%20mattered%20later&body=%3E%20Which%20small%20fix%20turned%20out%20to%20matter%20years%20later%3F%0A%0Ahttps%3A%2F%2Fgithub.com%2FAbyss-Voyager%2FGarden-of-Eden-World%2Fblob%2Fmain%2FREADME.md%23ring%0A%0AWhat%20happened%20at%20first%3F%0A%0AWhat%20changed%20later%3F%20Add%20a%20public%20link%20if%20you%20can.%0A%0AWhat%20is%20still%20unknown%3F%0A%0A%3C!--%20Write%20in%20your%20language.%20Leave%20out%20personal%20details%20and%20secrets.%20--%3E) · [Review proposed changes](https://github.com/Abyss-Voyager/Garden-of-Eden-World/pulls)
+
+Public replies · Use Comment to join an existing thread. Write in your language. Leave out personal details and secrets.
+
 [![Preface to the Garden of Eden white paper. A mountain path, one person walking, and a tree in fruit on the far side of the abyss. Until we give our lives meaning, we all walk in the abyss.](editions/en/art/preface.png)](editions/en/preface.md)
 
 > There is one kind of person I am afraid of leaving out. Ten years ago, in passing, they solved a problem nobody thought much of. Ten years on, we discover that it was the lifeline of the whole garden. When that day comes, will we still be able to find them?
