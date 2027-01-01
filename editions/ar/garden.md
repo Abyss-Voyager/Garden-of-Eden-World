@@ -2,7 +2,7 @@
 
 # 🗺️ خريطة الحديقة الكاملة
 
-[🏡 العربية](README.md) · [🧭 دليل القراءة](../../garden/translations/ar/guide.md) · [🌐 15](../../LANGUAGES.md) · [📚 1,269](../../garden/INDEX.md)
+[🏡 العربية](README.md) · [🧭 دليل القراءة](../../garden/translations/ar/guide.md) · [🌐 15](../../LANGUAGES.md) · [📚 1,286](../../garden/INDEX.md)
 
 [🌳 ست شجرات](../../garden/translations/ar/garden.md) · [❓ ست أشجار وستة أسئلة مفتوحة](../../garden/compost/inbox/2026-12-31/questions/ar.md)
 
@@ -20,6 +20,7 @@
 
 - [🧱 ٢٨ فكرة](../../garden/compost/inbox/2026-12-31/idea-blocks/blocks.md) · [🌳 ٢٧ جولة بحث](../../garden/compost/inbox/2026-12-31/questions/rounds-by-tree.md)
 - [سجلّ طلبات الدمج (繁中)](../../garden/compost/inbox/2027-01-01/contribution-ledger/pr-ledger.md) · [بطاقة SBT وعواقب الأفعال (繁中)](../../garden/compost/inbox/2027-01-01/soul-ledger/README.md) · [دورة التسوية (繁中)](../../garden/compost/inbox/2027-01-01/settlement-cycle/README.md)
+- [🟡 سجلّ التكريم · ختم زمني واحد لكل حلقة نمو](../../garden/compost/inbox/2027-01-01/honours/ar.md)
 - [🍯 النيّة · K-01](../../garden/compost/inbox/2027-01-01/intent/README.md) · [🟡 نصف ساعة للمراجعة](../../garden/compost/inbox/2026-12-31/two-trees/ar.md)
 
 ## 📒 السجلّات والتمارين

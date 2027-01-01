@@ -1,6 +1,6 @@
 # 🗺️ 정원 전체 지도
 
-[🏡 한국어](README.md) · [🧭 읽기 안내](../../garden/translations/ko/guide.md) · [🌐 15](../../LANGUAGES.md) · [📚 1,269](../../garden/INDEX.md)
+[🏡 한국어](README.md) · [🧭 읽기 안내](../../garden/translations/ko/guide.md) · [🌐 15](../../LANGUAGES.md) · [📚 1,286](../../garden/INDEX.md)
 
 [🌳 여섯 그루의 나무](../../garden/translations/ko/garden.md) · [❓ 여섯 그루의 나무, 여섯 가지 열린 질문](../../garden/compost/inbox/2026-12-31/questions/ko.md)
 
@@ -18,6 +18,7 @@
 
 - [🧱 아이디어 28개](../../garden/compost/inbox/2026-12-31/idea-blocks/blocks.md) · [🌳 연구 27회](../../garden/compost/inbox/2026-12-31/questions/rounds-by-tree.md)
 - [PR 활동 기록 (繁中)](../../garden/compost/inbox/2027-01-01/contribution-ledger/pr-ledger.md) · [SBT와 행동의 결과 (繁中)](../../garden/compost/inbox/2027-01-01/soul-ledger/README.md) · [정산 주기 (繁中)](../../garden/compost/inbox/2027-01-01/settlement-cycle/README.md)
+- [🟡 기여 기록에 나이테마다 한 번씩 시간 도장 찍기](../../garden/compost/inbox/2027-01-01/honours/ko.md)
 - [🍯 의도 · K-01](../../garden/compost/inbox/2027-01-01/intent/README.md) · [🟡 교정 담당자의 30분](../../garden/compost/inbox/2026-12-31/two-trees/ko.md)
 
 ## 📒 장부와 연습

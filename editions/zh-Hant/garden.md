@@ -18,6 +18,7 @@
 
 - [🧱 28 塊思想積木](../../garden/compost/inbox/2026-12-31/idea-blocks/blocks.md) · [🌳 27 輪研究](../../garden/compost/inbox/2026-12-31/questions/rounds-by-tree.md)
 - [PR 行為帳本](../../garden/compost/inbox/2027-01-01/contribution-ledger/pr-ledger.md) · [SBT 靈魂帳](../../garden/compost/inbox/2027-01-01/soul-ledger/README.md) · [結算週期](../../garden/compost/inbox/2027-01-01/settlement-cycle/README.md)
+- [🟡 榮譽上鏈 · 一圈年輪蓋一次章](../../garden/compost/inbox/2027-01-01/honours/zh-Hant.md)
 - [🍯 意圖 · K-01](../../garden/compost/inbox/2027-01-01/intent/README.md) · [🟡 校對的半小時](../../garden/compost/inbox/2026-12-31/two-trees/zh-Hant.md)
 
 ## 📒 帳本與練習

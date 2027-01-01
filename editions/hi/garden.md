@@ -1,6 +1,6 @@
 # 🗺️ पूरे बगीचे का नक्शा
 
-[🏡 हिन्दी](README.md) · [🧭 पठन मार्गदर्शिका](../../garden/translations/hi/guide.md) · [🌐 15](../../LANGUAGES.md) · [📚 1,269](../../garden/INDEX.md)
+[🏡 हिन्दी](README.md) · [🧭 पठन मार्गदर्शिका](../../garden/translations/hi/guide.md) · [🌐 15](../../LANGUAGES.md) · [📚 1,286](../../garden/INDEX.md)
 
 [🌳 छह पेड़](../../garden/translations/hi/garden.md) · [❓ छह पेड़, छह खुले सवाल](../../garden/compost/inbox/2026-12-31/questions/hi.md)
 
@@ -18,6 +18,7 @@
 
 - [🧱 28 विचार](../../garden/compost/inbox/2026-12-31/idea-blocks/blocks.md) · [🌳 शोध के 27 दौर](../../garden/compost/inbox/2026-12-31/questions/rounds-by-tree.md)
 - [PR की गतिविधियाँ (繁中)](../../garden/compost/inbox/2027-01-01/contribution-ledger/pr-ledger.md) · [SBT और काम के नतीजे (繁中)](../../garden/compost/inbox/2027-01-01/soul-ledger/README.md) · [हिसाब का चक्र (繁中)](../../garden/compost/inbox/2027-01-01/settlement-cycle/README.md)
+- [🟡 योगदान का सम्मान · हर वलय पर एक समय-मुहर](../../garden/compost/inbox/2027-01-01/honours/hi.md)
 - [🍯 इरादा · K-01](../../garden/compost/inbox/2027-01-01/intent/README.md) · [🟡 जाँच करने वाले का आधा घंटा](../../garden/compost/inbox/2026-12-31/two-trees/hi.md)
 
 ## 📒 खाते और अभ्यास

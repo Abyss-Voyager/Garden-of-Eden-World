@@ -1,6 +1,6 @@
 # 🗺️ Bản đồ toàn khu vườn
 
-[🏡 Tiếng Việt](README.md) · [🧭 Hướng dẫn đọc](../../garden/translations/vi/guide.md) · [🌐 15](../../LANGUAGES.md) · [📚 1,269](../../garden/INDEX.md)
+[🏡 Tiếng Việt](README.md) · [🧭 Hướng dẫn đọc](../../garden/translations/vi/guide.md) · [🌐 15](../../LANGUAGES.md) · [📚 1,286](../../garden/INDEX.md)
 
 [🌳 Sáu cây](../../garden/translations/vi/garden.md) · [❓ Sáu cây, sáu câu hỏi mở](../../garden/compost/inbox/2026-12-31/questions/vi.md)
 
@@ -18,6 +18,7 @@
 
 - [🧱 28 ý tưởng](../../garden/compost/inbox/2026-12-31/idea-blocks/blocks.md) · [🌳 27 vòng nghiên cứu](../../garden/compost/inbox/2026-12-31/questions/rounds-by-tree.md)
 - [Nhật ký PR (繁中)](../../garden/compost/inbox/2027-01-01/contribution-ledger/pr-ledger.md) · [SBT và hệ quả (繁中)](../../garden/compost/inbox/2027-01-01/soul-ledger/README.md) · [Chu kỳ quyết toán (繁中)](../../garden/compost/inbox/2027-01-01/settlement-cycle/README.md)
+- [🟡 Ghi nhận công lao · Mỗi vòng sinh trưởng một dấu thời gian](../../garden/compost/inbox/2027-01-01/honours/vi.md)
 - [🍯 Ý định · K-01](../../garden/compost/inbox/2027-01-01/intent/README.md) · [🟡 Nửa giờ của người soát lại](../../garden/compost/inbox/2026-12-31/two-trees/vi.md)
 
 ## 📒 Sổ sách và bài tập

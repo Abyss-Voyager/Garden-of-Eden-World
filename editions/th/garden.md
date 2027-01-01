@@ -1,6 +1,6 @@
 # 🗺️ แผนที่ทั้งสวน
 
-[🏡 ไทย](README.md) · [🧭 คู่มือการอ่าน](../../garden/translations/th/guide.md) · [🌐 15](../../LANGUAGES.md) · [📚 1,269](../../garden/INDEX.md)
+[🏡 ไทย](README.md) · [🧭 คู่มือการอ่าน](../../garden/translations/th/guide.md) · [🌐 15](../../LANGUAGES.md) · [📚 1,286](../../garden/INDEX.md)
 
 [🌳 ต้นไม้หกต้น](../../garden/translations/th/garden.md) · [❓ ต้นไม้หกต้น คำถามปลายเปิดหกข้อ](../../garden/compost/inbox/2026-12-31/questions/th.md)
 
@@ -18,6 +18,7 @@
 
 - [🧱 แนวคิด 28 ชิ้น](../../garden/compost/inbox/2026-12-31/idea-blocks/blocks.md) · [🌳 การศึกษา 27 รอบ](../../garden/compost/inbox/2026-12-31/questions/rounds-by-tree.md)
 - [บันทึกกิจกรรม PR (繁中)](../../garden/compost/inbox/2027-01-01/contribution-ledger/pr-ledger.md) · [SBT และผลของการกระทำ (繁中)](../../garden/compost/inbox/2027-01-01/soul-ledger/README.md) · [รอบการชำระบัญชี (繁中)](../../garden/compost/inbox/2027-01-01/settlement-cycle/README.md)
+- [🟡 บันทึกเกียรติคุณ · หนึ่งวงปี หนึ่งตราประทับเวลา](../../garden/compost/inbox/2027-01-01/honours/th.md)
 - [🍯 เจตนา · K-01](../../garden/compost/inbox/2027-01-01/intent/README.md) · [🟡 ครึ่งชั่วโมงของคนตรวจทาน](../../garden/compost/inbox/2026-12-31/two-trees/th.md)
 
 ## 📒 บัญชีและแบบฝึกหัด

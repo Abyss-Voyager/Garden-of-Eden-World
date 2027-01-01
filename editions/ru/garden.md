@@ -1,6 +1,6 @@
 # 🗺️ Карта всего сада
 
-[🏡 Русский](README.md) · [🧭 Путеводитель](../../garden/translations/ru/guide.md) · [🌐 15](../../LANGUAGES.md) · [📚 1,269](../../garden/INDEX.md)
+[🏡 Русский](README.md) · [🧭 Путеводитель](../../garden/translations/ru/guide.md) · [🌐 15](../../LANGUAGES.md) · [📚 1,286](../../garden/INDEX.md)
 
 [🌳 Шесть деревьев](../../garden/translations/ru/garden.md) · [❓ Шесть деревьев, шесть открытых вопросов](../../garden/compost/inbox/2026-12-31/questions/ru.md)
 
@@ -18,6 +18,7 @@
 
 - [🧱 28 идей](../../garden/compost/inbox/2026-12-31/idea-blocks/blocks.md) · [🌳 27 раундов исследования](../../garden/compost/inbox/2026-12-31/questions/rounds-by-tree.md)
 - [История PR (繁中)](../../garden/compost/inbox/2027-01-01/contribution-ledger/pr-ledger.md) · [SBT и последствия (繁中)](../../garden/compost/inbox/2027-01-01/soul-ledger/README.md) · [Расчётный цикл (繁中)](../../garden/compost/inbox/2027-01-01/settlement-cycle/README.md)
+- [🟡 Признание вклада · Одна метка времени на кольцо](../../garden/compost/inbox/2027-01-01/honours/ru.md)
 - [🍯 Намерение · K-01](../../garden/compost/inbox/2027-01-01/intent/README.md) · [🟡 Полчаса на проверку](../../garden/compost/inbox/2026-12-31/two-trees/ru.md)
 
 ## 📒 Учёт и упражнения

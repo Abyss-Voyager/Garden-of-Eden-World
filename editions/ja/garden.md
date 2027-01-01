@@ -1,6 +1,6 @@
 # 🗺️ 園の全体図
 
-[🏡 日本語](README.md) · [🧭 読み方ガイド](../../garden/translations/ja/guide.md) · [🌐 15](../../LANGUAGES.md) · [📚 1,269](../../garden/INDEX.md)
+[🏡 日本語](README.md) · [🧭 読み方ガイド](../../garden/translations/ja/guide.md) · [🌐 15](../../LANGUAGES.md) · [📚 1,286](../../garden/INDEX.md)
 
 [🌳 六本の木](../../garden/translations/ja/garden.md) · [❓ 六本の木、六つの問い](../../garden/compost/inbox/2026-12-31/questions/ja.md)
 
@@ -18,6 +18,7 @@
 
 - [🧱 28 のアイデア](../../garden/compost/inbox/2026-12-31/idea-blocks/blocks.md) · [🌳 全 27 回の検討](../../garden/compost/inbox/2026-12-31/questions/rounds-by-tree.md)
 - [PR の記録 (繁中)](../../garden/compost/inbox/2027-01-01/contribution-ledger/pr-ledger.md) · [SBT と行動の結果 (繁中)](../../garden/compost/inbox/2027-01-01/soul-ledger/README.md) · [精算周期 (繁中)](../../garden/compost/inbox/2027-01-01/settlement-cycle/README.md)
+- [🟡 貢献の記録に年輪ごとに一つのタイムスタンプ](../../garden/compost/inbox/2027-01-01/honours/ja.md)
 - [🍯 意図 · K-01](../../garden/compost/inbox/2027-01-01/intent/README.md) · [🟡 校正担当の30分](../../garden/compost/inbox/2026-12-31/two-trees/ja.md)
 
 ## 📒 台帳と練習

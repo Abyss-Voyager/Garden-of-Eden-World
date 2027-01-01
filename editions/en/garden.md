@@ -18,6 +18,7 @@
 
 - [🧱 28 idea blocks](../../garden/compost/inbox/2026-12-31/idea-blocks/blocks.md) · [🌳 27 research rounds](../../garden/compost/inbox/2026-12-31/questions/rounds-by-tree.md)
 - [PR activity (繁中)](../../garden/compost/inbox/2027-01-01/contribution-ledger/pr-ledger.md) · [SBT and consequences (繁中)](../../garden/compost/inbox/2027-01-01/soul-ledger/README.md) · [Settlement cycle (繁中)](../../garden/compost/inbox/2027-01-01/settlement-cycle/README.md)
+- [🟡 Honours · One timestamp per ring](../../garden/compost/inbox/2027-01-01/honours/README.md)
 - [🍯 Intent · K-01](../../garden/compost/inbox/2027-01-01/intent/README.md) · [🟡 The proofreader’s half hour](../../garden/compost/inbox/2026-12-31/two-trees/README.md)
 
 ## 📒 Records and examples

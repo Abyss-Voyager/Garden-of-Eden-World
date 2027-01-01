@@ -1,6 +1,6 @@
 # 🗺️ Peta lengkap taman
 
-[🏡 Bahasa Indonesia](README.md) · [🧭 Panduan membaca](../../garden/translations/id/guide.md) · [🌐 15](../../LANGUAGES.md) · [📚 1,269](../../garden/INDEX.md)
+[🏡 Bahasa Indonesia](README.md) · [🧭 Panduan membaca](../../garden/translations/id/guide.md) · [🌐 15](../../LANGUAGES.md) · [📚 1,286](../../garden/INDEX.md)
 
 [🌳 Enam pohon](../../garden/translations/id/garden.md) · [❓ Enam pohon, enam pertanyaan terbuka](../../garden/compost/inbox/2026-12-31/questions/id.md)
 
@@ -18,6 +18,7 @@
 
 - [🧱 28 gagasan](../../garden/compost/inbox/2026-12-31/idea-blocks/blocks.md) · [🌳 27 putaran riset](../../garden/compost/inbox/2026-12-31/questions/rounds-by-tree.md)
 - [Kegiatan PR (繁中)](../../garden/compost/inbox/2027-01-01/contribution-ledger/pr-ledger.md) · [SBT dan akibat tindakan (繁中)](../../garden/compost/inbox/2027-01-01/soul-ledger/README.md) · [Siklus penyelesaian (繁中)](../../garden/compost/inbox/2027-01-01/settlement-cycle/README.md)
+- [🟡 Penghargaan · Satu stempel waktu per lingkar tumbuh](../../garden/compost/inbox/2027-01-01/honours/id.md)
 - [🍯 Niat · K-01](../../garden/compost/inbox/2027-01-01/intent/README.md) · [🟡 Setengah jam untuk pemeriksaan akhir](../../garden/compost/inbox/2026-12-31/two-trees/id.md)
 
 ## 📒 Catatan dan latihan

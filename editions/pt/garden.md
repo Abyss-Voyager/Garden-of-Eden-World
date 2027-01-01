@@ -1,6 +1,6 @@
 # 🗺️ Mapa completo do jardim
 
-[🏡 Português](README.md) · [🧭 Guia de leitura](../../garden/translations/pt/guide.md) · [🌐 15](../../LANGUAGES.md) · [📚 1,269](../../garden/INDEX.md)
+[🏡 Português](README.md) · [🧭 Guia de leitura](../../garden/translations/pt/guide.md) · [🌐 15](../../LANGUAGES.md) · [📚 1,286](../../garden/INDEX.md)
 
 [🌳 Seis árvores](../../garden/translations/pt/garden.md) · [❓ Seis árvores, seis perguntas abertas](../../garden/compost/inbox/2026-12-31/questions/pt.md)
 
@@ -18,6 +18,7 @@
 
 - [🧱 28 ideias](../../garden/compost/inbox/2026-12-31/idea-blocks/blocks.md) · [🌳 27 rodadas de pesquisa](../../garden/compost/inbox/2026-12-31/questions/rounds-by-tree.md)
 - [Atividade das PRs (繁中)](../../garden/compost/inbox/2027-01-01/contribution-ledger/pr-ledger.md) · [SBT e consequências (繁中)](../../garden/compost/inbox/2027-01-01/soul-ledger/README.md) · [Ciclo de acerto de contas (繁中)](../../garden/compost/inbox/2027-01-01/settlement-cycle/README.md)
+- [🟡 Reconhecimento · Um carimbo do tempo por anel](../../garden/compost/inbox/2027-01-01/honours/pt.md)
 - [🍯 Intenção · K-01](../../garden/compost/inbox/2027-01-01/intent/README.md) · [🟡 A meia hora da revisão](../../garden/compost/inbox/2026-12-31/two-trees/pt.md)
 
 ## 📒 Registros e exercícios

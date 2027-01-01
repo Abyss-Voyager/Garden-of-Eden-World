@@ -1,6 +1,6 @@
 # 🗺️ 伊甸园全图
 
-[🏡 简体中文](README.md) · [🧭 伊甸园导览](../../garden/translations/zh-Hans/guide.md) · [🌐 15](../../LANGUAGES.md) · [📚 1,269](../../garden/INDEX.md)
+[🏡 简体中文](README.md) · [🧭 伊甸园导览](../../garden/translations/zh-Hans/guide.md) · [🌐 15](../../LANGUAGES.md) · [📚 1,286](../../garden/INDEX.md)
 
 [🌳 六棵树](../../garden/translations/zh-Hans/garden.md) · [❓ 六棵树，六个开放问题](../../garden/compost/inbox/2026-12-31/questions/zh-Hans.md)
 
@@ -18,6 +18,7 @@
 
 - [🧱 28 块思想积木](../../garden/compost/inbox/2026-12-31/idea-blocks/blocks.md) · [🌳 27 轮研究](../../garden/compost/inbox/2026-12-31/questions/rounds-by-tree.md)
 - [PR 行为账本 (繁中)](../../garden/compost/inbox/2027-01-01/contribution-ledger/pr-ledger.md) · [SBT 灵魂账 (繁中)](../../garden/compost/inbox/2027-01-01/soul-ledger/README.md) · [结算周期 (繁中)](../../garden/compost/inbox/2027-01-01/settlement-cycle/README.md)
+- [🟡 荣誉上链 · 一圈年轮盖一次章](../../garden/compost/inbox/2027-01-01/honours/zh-Hans.md)
 - [🍯 意图 · K-01](../../garden/compost/inbox/2027-01-01/intent/README.md) · [🟡 校对的半小时](../../garden/compost/inbox/2026-12-31/two-trees/zh-Hans.md)
 
 ## 📒 账本与练习

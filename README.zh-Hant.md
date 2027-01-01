@@ -70,4 +70,6 @@
 
 [🧱 28 塊思想積木](garden/compost/inbox/2026-12-31/idea-blocks/blocks.md) · [👣 PR 行為帳](garden/compost/inbox/2027-01-01/contribution-ledger/pr-ledger.md) · [🪪 SBT 靈魂帳](garden/compost/inbox/2027-01-01/soul-ledger/README.md) · [🗓️ 結算週期](garden/compost/inbox/2027-01-01/settlement-cycle/README.md)
 
-[📚 全部 1,269 份園內檔案](garden/INDEX.md) · [🏡 繁中內容](garden/README.zh-Hant.md) · [🧰 GitHub 第一課](garden/學習筆記/我的%20GitHub%20學習筆記.md)
+[🟡 榮譽上鏈 · 一圈年輪蓋一次章](garden/compost/inbox/2027-01-01/honours/zh-Hant.md) · [🌐 15](garden/compost/inbox/2027-01-01/honours/README.md#languages)
+
+[📚 全部 1,286 份園內檔案](garden/INDEX.md) · [🏡 繁中內容](garden/README.zh-Hant.md) · [🧰 GitHub 第一課](garden/學習筆記/我的%20GitHub%20學習筆記.md)

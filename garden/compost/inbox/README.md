@@ -7,6 +7,7 @@
 | Batch · 批次 | Focus · 先看 | Owner review · 園主篩選 |
 | --- | --- | --- |
 | [2027-01-01](2027-01-01/world-window/README.md) | 園丁、草冠、權杖，以及年輪與結算順序 | [已挑選的範圍與底稿版本](2027-01-01/world-window/README.md) · 其他段落仍待挑選 |
+| [2027-01-01](2027-01-01/honours/README.md) | [Honours · One timestamp per ring](2027-01-01/honours/README.md) · [榮譽上鏈](2027-01-01/honours/zh-Hant.md) · [🌐 15](2027-01-01/honours/README.md#languages) | 🟡 討論草稿 · Pending |
 | [2027-01-01](2027-01-01/soul-ledger/README.md) | [SBT 靈魂帳、良知樹與業力樹](2027-01-01/soul-ledger/README.md) · [省下上鏈費](2027-01-01/soul-ledger/README.md#cost) | 🟡 草稿 · 待篩選 |
 | [2027-01-01](2027-01-01/contribution-ledger/README.md) | [標籤定義](2027-01-01/contribution-ledger/README.md) · [PR 行為帳本](2027-01-01/contribution-ledger/pr-ledger.md) · [經濟樹](2027-01-01/contribution-ledger/economics.md) | 🟡 草稿 · 待篩選 |
 | [2027-01-01](2027-01-01/gardeners/README.md) | [園丁、草冠、權杖](2027-01-01/gardeners/README.md) | 園主原話 · ❓ 六個問題待挑選 |

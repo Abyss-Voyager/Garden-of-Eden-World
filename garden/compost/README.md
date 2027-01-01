@@ -2,6 +2,8 @@
 
 🍯 [K-01 · Intent on the Karma tree · 業力樹的意圖樣本](inbox/2027-01-01/intent/README.md) · [💬 Community discussion · 社群討論](https://github.com/Abyss-Voyager/Garden-of-Eden-World/issues/1)
 
+🟡 [One timestamp per growth ring](inbox/2027-01-01/honours/README.md) · [榮譽上鏈 · 一圈年輪蓋一次章](inbox/2027-01-01/honours/zh-Hant.md) · [🌐 15](inbox/2027-01-01/honours/README.md#languages)
+
 **Waiting for the owner's review · 等園主親自挑選**
 
 AI drafts, experiments and translations start here. The owner decides which parts belong in the garden.

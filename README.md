@@ -70,4 +70,6 @@ Rain is computing power. Fruit is the reward. These are exercises. No rewards ar
 
 [🧱 28 ideas](garden/compost/inbox/2026-12-31/idea-blocks/blocks.md) · [👣 PR activity](garden/compost/inbox/2027-01-01/contribution-ledger/pr-ledger.md) · [🪪 SBT](garden/compost/inbox/2027-01-01/soul-ledger/README.md) · [🗓️ Settlement cycle](garden/compost/inbox/2027-01-01/settlement-cycle/README.md)　(繁中)
 
-[📚 All 1,269 garden files](garden/INDEX.md) · [🏡 Full collection](garden/README.md) · [🗓️ Source notes](garden/EDITION.md)
+[🟡 Honours · One timestamp per ring](garden/compost/inbox/2027-01-01/honours/README.md) · [🌐 15](garden/compost/inbox/2027-01-01/honours/README.md#languages)
+
+[📚 All 1,286 garden files](garden/INDEX.md) · [🏡 Full collection](garden/README.md) · [🗓️ Source notes](garden/EDITION.md)

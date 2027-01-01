@@ -2,9 +2,9 @@
 
 [🌍 World Edition](../README.md) · [🗺️ 伊甸園全圖](../editions/zh-Hant/garden.md) · [🌐 15](../LANGUAGES.md) · [🌱 Compost · 肥料區](compost/README.md)
 
-**1,269 files · 2027-01-01**　Open a section to see its files. The counts include translations, images, data and code. An example with many translations still counts as one example.
+**1,286 files · 2027-01-01**　Open a section to see its files. The counts include translations, images, data and code. An example with many translations still counts as one example.
 
-**1,269 個檔案**　點開一疊，直接看原文、圖檔、試算或程式。這裡按檔案計數，同一個例子譯成多種語言，仍然是一個例子。
+**1,286 個檔案**　點開一疊，直接看原文、圖檔、試算或程式。這裡按檔案計數，同一個例子譯成多種語言，仍然是一個例子。
 
 [🍯 K-01](六棵樹/業力樹/README.md#intent) · [🧱 28 ideas · 思想積木](compost/inbox/2026-12-31/idea-blocks/blocks.md) · [🗓️ 27 rounds · 研究](compost/inbox/2026-12-31/rounds.md) · [📒 PR](compost/inbox/2027-01-01/contribution-ledger/pr-ledger.md) · [🪪 SBT](compost/inbox/2027-01-01/soul-ledger/README.md) · [📑 Source notes · 版本說明](EDITION.md)
 
@@ -389,13 +389,30 @@
 </details>
 
 <details>
-<summary>Roles, the ledger and intent · 角色、帳本和意圖　(11)</summary>
+<summary>Roles, the ledger, honours and intent · 角色、帳本、榮譽和意圖　(28)</summary>
 
 - [contribution-ledger/README.md](compost/inbox/2027-01-01/contribution-ledger/README.md)
 - [contribution-ledger/economics.md](compost/inbox/2027-01-01/contribution-ledger/economics.md)
 - [contribution-ledger/pr-ledger.md](compost/inbox/2027-01-01/contribution-ledger/pr-ledger.md)
 - [english-edition/README.md](compost/inbox/2027-01-01/english-edition/README.md)
 - [gardeners/README.md](compost/inbox/2027-01-01/gardeners/README.md)
+- [honours/README.md](compost/inbox/2027-01-01/honours/README.md)
+- [honours/ar.md](compost/inbox/2027-01-01/honours/ar.md)
+- [honours/de.md](compost/inbox/2027-01-01/honours/de.md)
+- [honours/es.md](compost/inbox/2027-01-01/honours/es.md)
+- [honours/fr.md](compost/inbox/2027-01-01/honours/fr.md)
+- [honours/hi.md](compost/inbox/2027-01-01/honours/hi.md)
+- [honours/id.md](compost/inbox/2027-01-01/honours/id.md)
+- [honours/ja.md](compost/inbox/2027-01-01/honours/ja.md)
+- [honours/ko.md](compost/inbox/2027-01-01/honours/ko.md)
+- [honours/pt.md](compost/inbox/2027-01-01/honours/pt.md)
+- [honours/ru.md](compost/inbox/2027-01-01/honours/ru.md)
+- [honours/stamp.html](compost/inbox/2027-01-01/honours/stamp.html)
+- [honours/stamp.png](compost/inbox/2027-01-01/honours/stamp.png)
+- [honours/th.md](compost/inbox/2027-01-01/honours/th.md)
+- [honours/vi.md](compost/inbox/2027-01-01/honours/vi.md)
+- [honours/zh-Hans.md](compost/inbox/2027-01-01/honours/zh-Hans.md)
+- [honours/zh-Hant.md](compost/inbox/2027-01-01/honours/zh-Hant.md)
 - [intent/README.md](compost/inbox/2027-01-01/intent/README.md)
 - [intent/fruit.png](compost/inbox/2027-01-01/intent/fruit.png)
 - [intent/k01.html](compost/inbox/2027-01-01/intent/k01.html)
