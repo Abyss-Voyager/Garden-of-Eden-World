@@ -6,6 +6,7 @@
 
 | Batch · 批次 | Focus · 先看 | Owner review · 園主篩選 |
 | --- | --- | --- |
+| [2027-01-02](2027-01-02/aesthetics/README.md) | [The Hillside Workshop · 山坡上的工作屋](2027-01-02/aesthetics/README.md#zh-hant) | 🟡 Offline game draft · 美學樹單機試玩 |
 | [2027-01-01](2027-01-01/thought-maze/README.md) | [思想迷宮](2027-01-01/thought-maze/README.md) | ✅ 講定的幾句已移到六棵樹 · 其他還是草稿 |
 | [2027-01-01](2027-01-01/guest-counter/README.md) | [客人計數器](2027-01-01/guest-counter/README.md) | ✅ 謝謝客人已移到[良知樹](../../六棵樹/良知樹/README.md#leaf5) · 其他還是草稿 |
 | [2027-01-01](2027-01-01/tacit-consensus/README.md) | [默會共識還沒定的](2027-01-01/tacit-consensus/README.md) · 白皮書章節候選 | ✅ 哲學的部分已移到[哲學樹](../../六棵樹/哲學樹/README.md#root) · 其他還是草稿 |

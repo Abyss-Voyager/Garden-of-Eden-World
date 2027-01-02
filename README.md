@@ -6,6 +6,8 @@ Trace an open-source fix. Who spotted the problem, who solved it and who made su
 
 [🎯 One repair, 100 reports](#try) · [🚆 Run the train example](examples/train/README.md) · [🔍 Who gets missed?](examples/roles/README.md) · [🌱 First contribution](CONTRIBUTING.md)
 
+🎮 [The Hillside Workshop](garden/compost/inbox/2027-01-02/aesthetics/README.md) · Play through three real pull requests in an offline game. Draft with a Traditional Chinese interface.
+
 [🗺️ Full garden map](editions/en/garden.md) · [🌱 Compost · Drafts](garden/compost/README.md) · [🍯 K-01 · Intent](garden/translations/en/karma.md#intent) · [💬 #1](https://github.com/Abyss-Voyager/Garden-of-Eden-World/issues/1)
 
 <a id="ring"></a>

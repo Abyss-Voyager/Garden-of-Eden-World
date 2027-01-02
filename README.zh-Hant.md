@@ -6,6 +6,8 @@
 
 [🎯 一次修補，100 份報告](#try) · [🚆 試跑火車案例](examples/train/README.zh-Hant.md) · [🔍 漏掉誰了？](examples/roles/README.zh-Hant.md) · [🌱 第一次參與](CONTRIBUTING.zh-Hant.md)
 
+🎮 [山坡上的工作屋](garden/compost/inbox/2027-01-02/aesthetics/README.md#zh-hant) · 跟著白信鴿送三封信，看懂三份真實的 PR。繁中單機遊戲草稿。
+
 [🗺️ 伊甸園全圖](editions/zh-Hant/garden.md) · [🌱 肥料區 · 草稿](garden/compost/README.md) · [🍯 K-01 · 意圖](garden/六棵樹/業力樹/README.md#intent) · [💬 #1](https://github.com/Abyss-Voyager/Garden-of-Eden-World/issues/1)
 
 <a id="ring"></a>

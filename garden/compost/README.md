@@ -1,5 +1,7 @@
 # 🌱 Compost · 肥料區
 
+🎮 [The Hillside Workshop · 山坡上的工作屋](inbox/2027-01-02/aesthetics/README.md) · Offline game draft · 美學樹單機遊戲草稿
+
 🍯 [K-01 · Intent on the Karma tree · 業力樹的意圖樣本](inbox/2027-01-01/intent/README.md) · [💬 Community discussion · 社群討論](https://github.com/Abyss-Voyager/Garden-of-Eden-World/issues/1)
 
 🟡 [One timestamp per growth ring](inbox/2027-01-01/honours/README.md) · [榮譽上鏈 · 一圈年輪蓋一次章](inbox/2027-01-01/honours/zh-Hant.md) · [🌐 15](inbox/2027-01-01/honours/README.md#languages)
